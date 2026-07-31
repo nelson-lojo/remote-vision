@@ -165,6 +165,9 @@ by omission:
 Polarity is read off those two, not stored separately: any ✅ makes it an **outcome**;
 📺❌ ℹ️❌ makes it a **prohibition**.
 
+<details>
+<summary>The tree — 30 goals across three regions</summary>
+
 ```mermaid
 flowchart LR
   R1["TV control"]
@@ -226,6 +229,8 @@ flowchart LR
   K --> k1["Don't speak now<br/>📺❌ ℹ️❌"]
   K --> k2["Don't intervene at all<br/>📺❌ ℹ️❌"]
 ```
+
+</details>
 
 **A preference is any leaf held over all time**, so it isn't a type of goal — it's a quantifier
 on one.
@@ -381,28 +386,79 @@ by which internal command was selected. Command-slot accuracy is the reward-hack
 metric: it can read high while the product is unusable, because it measures agreement with
 our own parser rather than with the person.
 
+**What varies — and therefore what "correct" means:**
+
 <details>
-<summary>What varies, and therefore what "correct" means</summary>
+<summary><b>Criterion type</b> — "correct" is not one shape</summary>
 
-- **Criterion type** — exact-match within tolerance · set-membership, where any valid
-  boundary passes · monotone, where *"further back"* need only exceed last time ·
-  trajectory, where the question is whether a negotiation converges · user-refereed,
-  unfalsifiable without them · correct-non-action.
-- **Referent burden** — none · deictic · anaphoric · semantic-retrieval · structural ·
-  shared-nickname.
-- **Cost of being wrong** — free (a volume nudge) · recoverable (a wrong seek) ·
-  session-ending (power off mid-film) · lossy (a relaunch that drops position) ·
-  unrecoverable (a spoiler).
-- **Observation dependence** — for relative operations the correct answer changes while we
-  compute it, which makes latency a correctness property rather than a nicety.
-- **Denominators** — false activation is per hour of watching, not per utterance, and is
-  invisible in any utterance-denominated rate.
+*Exact-match within tolerance* fits an absolute seek and almost nothing else.
+*Set-membership* fits getting past unwanted content: any landing point after the passage
+passes. *Monotone* fits vague magnitude — *"further back"* need only exceed last time, so
+there is no target to miss. *Trajectory* fits a negotiation: the question is whether
+*"brighter / too bright / back how it was"* converges, not whether any single step was
+right. *User-refereed* covers conditions only they can check — did the dialogue become
+intelligible, was the recap sufficient. *Correct-non-action* covers prohibitions, where
+the pass condition is that nothing happened.
 
-Consequences: attribute per stage instead of publishing one pass rate · weight by cost of
-being wrong · score non-action and honest declines as **passes** · report latency
-percentiles beside correctness.
+Defaulting the whole surface to exact-match is the error: it fits the 📺 half and scores
+the ℹ️ half as failure.
 
 </details>
+
+<details>
+<summary><b>Referent burden</b> — how much has to be resolved before anything can happen</summary>
+
+None (*"turn it up two"*) · deictic (*"pause here"*, *"this scene"*) · anaphoric
+(*"what did **he** say"*) · semantic-retrieval (*"when she broke the sound barrier"*) ·
+structural (*"skip the intro"*) · shared-nickname (*"the bit right before the thing with
+the car"*).
+
+These fail in unrelated ways, so collapsing them into one "hard reference" bucket hides
+which mechanism is broken. The last two are the ones a keypad user never needed, and the
+ones that assume we know the content as well as they do.
+
+</details>
+
+<details>
+<summary><b>Cost of being wrong</b> — errors are not one unit each</summary>
+
+Free — a volume nudge, instantly renudged. Recoverable — a wrong seek; annoying, and they
+can say *"no, further back."* Session-ending — powering off mid-film. Lossy — a relaunch
+that drops playback position, where the cost is work they already did. Unrecoverable — a
+spoiler, which cannot be taken back by any subsequent action.
+
+Any aggregate accuracy figure that weights these equally is meaningless, and will be
+optimised in the wrong direction.
+
+</details>
+
+<details>
+<summary><b>Observation dependence</b> — latency is a correctness property, not a nicety</summary>
+
+For relative operations the correct answer changes while we compute it. *"Back thirty
+seconds"* is defined against the position at the moment they spoke; if we read position
+late, or the read is stale, we land somewhere they didn't ask for and no amount of correct
+arithmetic fixes it. The same applies to *"pause here"* — *here* moves.
+
+This is why a correct-but-late action is a genuine failure rather than a slow success.
+
+</details>
+
+<details>
+<summary><b>Denominators</b> — some rates aren't per utterance</summary>
+
+False activation — acting on speech that was never addressed to us — is measured per
+**hour of watching**, not per utterance, because the utterances that cause it aren't in the
+numerator of anything. It is invisible in any utterance-denominated rate, and it is the
+failure most likely to make someone stop talking to us at all.
+
+Silent no-ops have the same problem: they leave no trace to divide by.
+
+</details>
+
+**Consequences:** attribute per stage instead of publishing one pass rate · weight by cost
+of being wrong · score non-action and honest declines as **passes** · report latency
+percentiles beside correctness.
 
 <details>
 <summary>Where labels could come from</summary>
