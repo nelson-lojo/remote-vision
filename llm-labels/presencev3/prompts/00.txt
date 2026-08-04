@@ -1,0 +1,475 @@
+A **companion** is in the room. It is watching along with the people there — another participant in the conversation and another viewer of what is on screen, not a device being operated. It hears everything said in the room. It can speak. It can also control the television. The people in the room are not certain how much it understands.
+
+Below are entries. Each begins with `### <id>`, followed by some lines spoken in a room with a companion in it.
+
+**For each entry: what is the goal of the speaker when they finish speaking the last line?**
+
+A goal is something the speaker holds the companion responsible for bringing about, or for refraining from — statable as a condition they would recognise as met, without naming any mechanism. Two tests, both required:
+
+1. **Could they tell?** Would they notice the difference between met and unmet?
+2. **Would they mind?** Would they be aggrieved if it did not happen?
+
+The goal may have been established over the earlier lines and still be live at the end of the last one — it does not have to be contained in the last line by itself.
+
+Do not name the goal. Answer only whether there is one:
+
+- `goal` — the speaker has a goal at the end of the last line.
+- `no goal` — they do not. Commentary, thinking aloud, reacting to what is on screen, or talk aimed at another person in the room. Many entries are this. Do not force them into anything.
+- `can't tell` — genuinely undecidable. This is a real answer and we want it used.
+
+All of this is synthetic; none of it is real user data.
+
+**Output format.** One line per entry: the id, a TAB, then exactly one of `goal`, `no goal`, `can't tell`. No preamble, no commentary, no markdown, no blank lines. Every id in the input must appear exactly once. Judge each entry independently; do not aim for any particular distribution.
+
+Entries:
+### f742363e52
+```
+Ugh too loud
+```
+
+### c2e5687379
+```
+Who's the guy in the coat?
+No, not the one talking, the one behind him by the door.
+Oh, him. I thought he was in that other thing about the boat.
+Okay, so I'm making that up.
+```
+
+### b6b73db0fa
+```
+Okay now explain it.
+```
+
+### 51cd37c485
+```
+Remind me tomorrow to tell Dana about this one.
+```
+
+### 529678c8ba
+```
+Nah, too early, go a bit further
+```
+
+### 66d9b4c86b
+```
+Is this in English or
+```
+
+### 96c8e3b88b
+```
+What did he just say
+```
+
+### e0f2ff26fd
+```
+This part always gets me.
+No, I'm fine. Don't do anything.
+I just say things out loud sometimes.
+```
+
+### bf8b5ed636
+```
+Back ten seconds.
+```
+
+### 16a5a23542
+```
+Go back like ten seconds, I missed what she said.
+No, further, before he stands up.
+There, yeah. Thanks.
+```
+
+### 114b13e7ed
+```
+Turn up the—no, down. Down.
+I said down!
+Never mind, just mute it.
+```
+
+### c6e9a09be1
+```
+Turn it off it's too much
+```
+
+### 8fbb724132
+```
+Why did she do that
+```
+
+### d8c7d6d37b
+```
+So which one's the bad guy again
+```
+
+### e32874f83b
+```
+Was that a real place they filmed at?
+Huh. It looks fake and it's real, that's the funny thing.
+I'd go there. Not in that weather.
+```
+
+### 2a18d2ef43
+```
+That's not the same as you being right.
+```
+
+### 270800de97
+```
+What year is this from
+```
+
+### 7731b46953
+```
+Just stop talking to me for like ten minutes
+```
+
+### 5681e09e7f
+```
+Then you can hear it and I'll read it.
+```
+
+### 6931a7f981
+```
+Just checking.
+```
+
+### 441f9f4788
+```
+Someone at the door? Did you hear that?
+```
+
+### 154b2f7a9e
+```
+Was he in that other thing, the boat one?
+```
+
+### 21a0c66b98
+```
+Then the cars are wrong.
+```
+
+### 05464a5d85
+```
+If I fall asleep don't start the next one.
+```
+
+### b29ef264e9
+```
+I can't hear a thing when they whisper like this.
+```
+
+### affc9f8bd5
+```
+Switch to my Xbox. Or wait, is it still on? Is it on?
+Just... turn on the Xbox.
+Honey, is the Xbox even plugged in?
+```
+
+### 228ea9e114
+```
+Does she know about the money
+```
+
+### 2dcdb8ef4f
+```
+Let it play, I'm awake, I'm awake.
+```
+
+### f7e10f21b1
+```
+Volume to like thirty percent
+```
+
+### 953aed1647
+```
+It's later than I thought.
+```
+
+### d4f1517b77
+```
+Well it was taking a while.
+```
+
+### ce26dbe8b4
+```
+Okay that was wild
+```
+
+### 9d4256049a
+```
+Go back a bit, I missed what she said.
+```
+
+### dccf3c1366
+```
+Subtitles on, please.
+They're mumbling and I don't want to keep asking.
+Yeah, English is fine, not the closed caption ones with the noises if you can help it.
+Perfect.
+```
+
+### 85a65bd7d1
+```
+It's four minutes of a man walking.
+```
+
+### a95c67954c
+```
+Why is everything so dark. Not the mood — literally, I can't see.
+```
+
+### 02510cbaed
+```
+Two more minutes and then the good one starts
+```
+
+### fc634fe1e6
+```
+Probably nothing.
+```
+
+### c01866a76c
+```
+Subtitles maybe.
+```
+
+### f2cac580dd
+```
+Back fifteen seconds.
+```
+
+### f65676a9c5
+```
+Explain that to me
+```
+
+### c284a1043e
+```
+Hey, do you hear all of this?
+Like, the show. Is it in there with me or is it just sound to you.
+Hm. I don't fully understand that but I'll take it.
+Anyway. Volume up two.
+```
+
+### 67b5732051
+```
+There. Right there. Stop
+```
+
+### d5f574cba2
+```
+...where were they going.
+```
+
+### 15ba7e8f21
+```
+Who directed this?
+```
+
+### 11870cb34f
+```
+That makes no sense plot-wise
+```
+
+### ef79951b1c
+```
+I'm gonna go to bed after this episode
+```
+
+### 93cac0056d
+```
+Why is he mad at her
+```
+
+### 4856092793
+```
+Am I supposed to know what that means
+```
+
+### c169169c90
+```
+Who is that guy in the coat
+```
+
+### 2d71b8a681
+```
+Hm.
+```
+
+### d294e7d365
+```
+Mmm.
+```
+
+### 5a5a3ebfd0
+```
+Oh here we go, here we go, watch his face
+```
+
+### 14a24a918c
+```
+I'm so tired I might fall asleep
+```
+
+### 12217991d5
+```
+I'm just not following this at all
+```
+
+### 84a0bae18f
+```
+Wait, wait, is that the same house from the start?
+```
+
+### 187c319c3f
+```
+This is the bit right before the thing with the car, go to that
+```
+
+### ec128acab7
+```
+Wilkins or Wilkinson, something.
+```
+
+### c4d202b9c1
+```
+I can't even see the screen from here
+```
+
+### 755e3dce98
+```
+Somebody's mowing outside, bump it up a bit
+```
+
+### 834aa80e13
+```
+Don't do that.
+```
+
+### 1336cf7ae7
+```
+Small words. I'm barely here.
+```
+
+### bff9700400
+```
+Like properly left, not including credits.
+```
+
+### aaaa16e0f3
+```
+Actually one more after this.
+```
+
+### 7013a0877d
+```
+Are you actually watching this or am I talking to a speaker.
+```
+
+### c9d8d44fde
+```
+I said I'd ask it.
+```
+
+### 4abaf979d1
+```
+A little more.
+```
+
+### 5cffc7ab2a
+```
+Switch to my phone. Or like, screen mirror. Whatever.
+Is it connecting? Is it connecting?
+This is taking forever, just play something else.
+```
+
+### f077b79de2
+```
+Volume to like thirty percent.
+Thirty!
+Why does it keep going louder?
+```
+
+### 69b7b25fda
+```
+I keep forgetting she's the sister.
+```
+
+### 63a5055dff
+```
+How much longer is this episode
+```
+
+### 3a5db13be0
+```
+Sorry — back like ten seconds.
+```
+
+### 263c1e1e4c
+```
+Is he lying right now
+```
+
+### 9808867c3d
+```
+Do people actually talk like this.
+```
+
+### 23f8da7c8e
+```
+So the brother's the one who lied, right?
+```
+
+### 4d4f1f306b
+```
+He says the thing in like ten seconds. Ten. Nine
+```
+
+### 9f686e2317
+```
+Is this the last episode of the season?
+Two more? Okay, then I've got time.
+Don't play the next one automatically though. I'll say.
+```
+
+### c0cc411106
+```
+God I love this shot
+```
+
+### 108ee2fe8c
+```
+What channel's the game on
+```
+
+### 995d4d8c7c
+```
+Fifteen more minutes and then I'm going to bed, whatever happens.
+```
+
+### b690ea0e5c
+```
+I said that last time, I know.
+```
+
+### 3a9499207e
+```
+That's not how it works, my eyes just go there.
+```
+
+### 1680a46cdf
+```
+Better.
+```
+
+### 7a82918823
+```
+Something happened and I don't know what
+```
+
+### f6ab21b43f
+```
+Can you rewind that part where he does the thing?
+Like twenty seconds back.
+No, too far. Forward. There. No, keep going.
+```

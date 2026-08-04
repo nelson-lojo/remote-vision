@@ -1,0 +1,324 @@
+{
+ "granularity": "raw",
+ "categories": [
+  {
+   "name": "Mutate watching experience",
+   "instances": 58,
+   "leaves": [
+    {
+     "name": "adjust volume",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 32,
+     "from": [
+      "adjust volume"
+     ],
+     "held": false
+    },
+    {
+     "name": "subtitles setting (player state edit)",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 13,
+     "from": [
+      "subtitles setting (player state edit)"
+     ],
+     "held": false
+    },
+    {
+     "name": "adjust device setting",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 2,
+     "from": [
+      "adjust device setting"
+     ],
+     "held": false
+    },
+    {
+     "name": "adjust brightness (adjust device setting)",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 11,
+     "from": [
+      "adjust brightness (adjust device setting)"
+     ],
+     "held": false
+    }
+   ]
+  },
+  {
+   "name": "Navigation",
+   "instances": 136,
+   "leaves": [
+    {
+     "name": "meta nav",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 17,
+     "from": [
+      "meta nav"
+     ],
+     "held": false
+    },
+    {
+     "name": "timeline nav",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 80,
+     "from": [
+      "timeline nav"
+     ],
+     "held": false
+    },
+    {
+     "name": "cross-device nav",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 3,
+     "from": [
+      "cross-device nav"
+     ],
+     "held": false
+    },
+    {
+     "name": "content discovery",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 14,
+     "from": [
+      "content discovery"
+     ],
+     "held": false
+    },
+    {
+     "name": "scheduled player mutation",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 2,
+     "from": [
+      "scheduled player mutation"
+     ],
+     "held": false
+    },
+    {
+     "name": "scheduled player/meta nav",
+     "tv": true,
+     "info": false,
+     "sched": 0,
+     "n": 20,
+     "from": [
+      "scheduled player/meta nav"
+     ],
+     "held": false
+    }
+   ]
+  },
+  {
+   "name": "Question while watching",
+   "instances": 87,
+   "leaves": [
+    {
+     "name": "film level factual query",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 16,
+     "from": [
+      "film level factual query"
+     ],
+     "held": false
+    },
+    {
+     "name": "story factual query",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 3,
+     "from": [
+      "story factual query"
+     ],
+     "held": false
+    },
+    {
+     "name": "actor identification",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 11,
+     "from": [
+      "actor identification"
+     ],
+     "held": false
+    },
+    {
+     "name": "immediate factual question",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 20,
+     "from": [
+      "immediate factual question"
+     ],
+     "held": false
+    },
+    {
+     "name": "out-of-film factual question",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 18,
+     "from": [
+      "out-of-film factual question"
+     ],
+     "held": false
+    },
+    {
+     "name": "recap or explanation",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 12,
+     "from": [
+      "recap or explanation"
+     ],
+     "held": false
+    },
+    {
+     "name": "player info",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 7,
+     "from": [
+      "player info"
+     ],
+     "held": false
+    }
+   ]
+  },
+  {
+   "name": "Companion-ness",
+   "instances": 50,
+   "leaves": [
+    {
+     "name": "viewpoint query",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 13,
+     "from": [
+      "viewpoint query"
+     ],
+     "held": false
+    },
+    {
+     "name": "invitation to perception",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 5,
+     "from": [
+      "invitation to perception"
+     ],
+     "held": false
+    },
+    {
+     "name": "rumi capabilities query",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 6,
+     "from": [
+      "rumi capabilities query"
+     ],
+     "held": false
+    },
+    {
+     "name": "speech style",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 1,
+     "from": [
+      "speech style"
+     ],
+     "held": false
+    },
+    {
+     "name": "embodiment/perception query",
+     "tv": false,
+     "info": true,
+     "sched": 0,
+     "n": 10,
+     "from": [
+      "embodiment/perception query"
+     ],
+     "held": false
+    },
+    {
+     "name": "external mutation",
+     "tv": false,
+     "info": false,
+     "sched": 0,
+     "n": 6,
+     "from": [
+      "external mutation"
+     ],
+     "held": false
+    },
+    {
+     "name": "scheduled external mutation",
+     "tv": false,
+     "info": false,
+     "sched": 0,
+     "n": 9,
+     "from": [
+      "scheduled external mutation"
+     ],
+     "held": false
+    }
+   ]
+  },
+  {
+   "name": "Avoid doing something",
+   "instances": 20,
+   "leaves": [
+    {
+     "name": "shut up",
+     "tv": false,
+     "info": false,
+     "sched": 0,
+     "n": 11,
+     "from": [
+      "shut up"
+     ],
+     "held": false
+    },
+    {
+     "name": "don't mutate tv",
+     "tv": false,
+     "info": false,
+     "sched": 0,
+     "n": 9,
+     "from": [
+      "don't mutate tv"
+     ],
+     "held": false
+    }
+   ]
+  }
+ ],
+ "unfiled": [
+  "viewpoint query || story factual query"
+ ]
+}

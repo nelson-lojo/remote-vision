@@ -1,0 +1,449 @@
+b6b73db0fa	recap or explanation
+bf8b5ed636	timeline nav
+f742363e52	adjust volume
+96c8e3b88b	immediate factual question
+529678c8ba	timeline nav
+66d9b4c86b	immediate factual question
+c6e9a09be1	adjust device setting
+51cd37c485	none fit
+d8c7d6d37b	story factual query
+270800de97	film level factual query
+7731b46953	shut up
+2a18d2ef43	no goal
+8fbb724132	recap or explanation
+b29ef264e9	immediate factual question
+154b2f7a9e	actor identification
+228ea9e114	story factual query
+21a0c66b98	no goal
+6931a7f981	none fit
+f7e10f21b1	adjust volume
+9d4256049a	timeline nav
+ce26dbe8b4	no goal
+953aed1647	no goal
+05464a5d85	scheduled player/meta nav
+a95c67954c	adjust brightness (adjust device setting)
+fc634fe1e6	no goal
+f2cac580dd	timeline nav
+c01866a76c	subtitles setting (player state edit)
+67b5732051	no goal
+f65676a9c5	recap or explanation
+441f9f4788	invitation to perception
+15ba7e8f21	film level factual query
+11870cb34f	no goal
+d5f574cba2	story factual query
+ef79951b1c	no goal
+d4f1517b77	no goal
+02510cbaed	timeline nav
+93cac0056d	story factual query
+4856092793	recap or explanation
+c169169c90	immediate factual question
+2d71b8a681	subtitles setting (player state edit)
+d294e7d365	timeline nav
+14a24a918c	no goal
+85a65bd7d1	timeline nav
+5a5a3ebfd0	no goal
+187c319c3f	timeline nav
+12217991d5	recap or explanation
+755e3dce98	adjust volume
+c4d202b9c1	no goal
+84a0bae18f	immediate factual question
+5681e09e7f	subtitles setting (player state edit)
+bff9700400	player info
+834aa80e13	none fit
+1336cf7ae7	speech style
+4abaf979d1	adjust volume
+2dcdb8ef4f	adjust brightness (adjust device setting)
+7013a0877d	rumi capabilities query
+69b7b25fda	story factual query
+63a5055dff	player info
+3a5db13be0	timeline nav
+c9d8d44fde	no goal
+aaaa16e0f3	scheduled player mutation
+263c1e1e4c	immediate factual question
+23f8da7c8e	story factual query
+c0cc411106	timeline nav
+b690ea0e5c	no goal
+995d4d8c7c	no goal
+1680a46cdf	no goal
+9808867c3d	no goal
+7a82918823	recap or explanation
+0763cc903f	timeline nav
+108ee2fe8c	out-of-film factual question
+0f37ef8eb0	no goal
+a0cdd9952f	invitation to perception
+9a21b46be9	immediate factual question
+17ada76bde	subtitles setting (player state edit)
+3a9499207e	subtitles setting (player state edit)
+c6db2724ff	immediate factual question
+7a059552f5	no goal
+17a617a5e3	no goal
+ec128acab7	actor identification
+1a879b37e0	scheduled external mutation
+efddf44ffa	immediate factual question
+ae54023a1a	immediate factual question
+8dc64673aa	subtitles setting (player state edit)
+ff60652cc8	no goal
+0c7e989798	no goal
+fd00958a8a	timeline nav
+8c938bd76f	no goal
+ce343b5293	subtitles setting (player state edit)
+932c0bc073	story factual query
+0ffa4672ea	recap or explanation
+778f7d3ce2	shut up
+247971de0e	scheduled player mutation
+e6fd3e011b	scheduled player/meta nav
+a8cd4bc79b	story factual query
+f6304758a7	timeline nav
+423f379c34	no goal
+d08ffcb3a3	timeline nav
+99d5311bba	adjust volume
+587ac93225	adjust volume
+46b3d7eb09	adjust volume
+d2a11da0f4	story factual query
+08dd2a3ab3	story factual query
+eb5c6b35fa	no goal
+8a828a6e33	no goal
+9c7d5dbe44	timeline nav
+2a408506e2	immediate factual question
+07d7bab6b9	subtitles setting (player state edit)
+2e202a1fb6	timeline nav
+195e366c2b	scheduled player/meta nav
+6210097632	timeline nav
+976fde7fac	timeline nav
+a58f1fb556	invitation to perception
+7a0cb69e4a	timeline nav
+422c7e45ef	shut up
+b4a511ac6c	timeline nav
+f6d903b960	no goal
+0728a771c5	adjust brightness (adjust device setting)
+3420051af9	scheduled player mutation
+c497d5ba77	no goal
+c19a1b4aad	recap or explanation
+8b4cae4bef	shut up
+9a4b4a4821	actor identification
+b697af76ea	content discovery
+e0af2dad5c	meta nav
+e58681b062	out-of-film factual question
+b067947cb1	no goal
+c83d481932	no goal
+fa47758c96	shut up
+a3998e83ec	no goal
+a8bee592e2	no goal
+91621520e4	no goal
+42a835fa9e	out-of-film factual question
+80652c66aa	adjust volume
+2c36c0eb68	content discovery
+7ee22f0100	timeline nav
+fe990e68ee	scheduled player/meta nav
+607ebd83a7	timeline nav
+e415d0cc9e	none fit
+868cb2c3f0	no goal
+c93f9ba2c3	no goal
+a45ff13fcf	film level factual query
+549bdac7ba	immediate factual question
+89ec466fce	recap or explanation
+ee1db2fb26	timeline nav
+41c72fb2e0	no goal
+f6ba79a723	timeline nav
+277809013c	story factual query
+a3700f1888	no goal
+fcd972aa23	adjust volume
+bc032188c4	story factual query
+57ed1299b4	immediate factual question
+56fc535f21	scheduled external mutation
+e6e251abdd	story factual query
+6ea9cd3e68	actor identification
+1aeb593902	recap or explanation
+20969865c4	scheduled player mutation
+bb16b6f035	external mutation
+112a74ba3d	adjust volume
+2616fff5e8	no goal
+9172bb7c2b	immediate factual question
+2b22e4a3dd	rumi capabilities query
+9398356f11	no goal
+3cfc7f2f2a	recap or explanation
+7c353cc2d4	timeline nav
+d578f431b9	story factual query
+7061a7eeaf	none fit
+be97cb7a34	none fit
+3ca5e5a734	actor identification
+8d05e22fd5	timeline nav
+a0a0d40c86	timeline nav
+7b6a06617b	no goal
+79092f8821	actor identification
+bccc5e1ac9	meta nav
+e059b7426f	timeline nav
+4e3e2f3675	no goal
+bb1181f8f7	no goal
+4b9ea7d7cd	recap or explanation
+ea9d243d37	no goal
+01b8d389f6	subtitles setting (player state edit)
+591159caac	timeline nav
+0189624612	story factual query
+7a0c7b31ab	scheduled player/meta nav
+65dbe3b25d	adjust device setting
+9cfa8989f9	no goal
+3efa377932	no goal
+1db275f256	adjust brightness (adjust device setting)
+004efc1e3c	player info
+8624513e47	immediate factual question
+0dc12ada65	recap or explanation
+9e409b58ce	no goal
+1394a685b7	out-of-film factual question
+b835fe6b03	adjust volume
+0071967233	timeline nav
+5b5b7c5b53	no goal
+1dc43e7008	recap or explanation
+bab2b3d0b5	shut up
+189793623a	none fit
+69a78137c6	immediate factual question
+eee33860c1	timeline nav
+2f244ba929	story factual query
+b4c3c1c526	can't tell
+9a8d364a14	timeline nav
+4acf822f68	recap or explanation
+b06928e280	no goal
+a4c1b06053	timeline nav
+b0e7c38fd0	timeline nav
+11be0e8cc0	none fit
+7acdd8e2f8	out-of-film factual question
+b9898c00f3	scheduled player mutation
+3d0dd28afc	recap or explanation
+07c2333aa4	film level factual query
+047634f702	no goal
+a328ee2a72	immediate factual question
+f916e5e0bc	recap or explanation
+a70ed30775	recap or explanation
+1d4e312f42	no goal
+d7917e569e	scheduled external mutation
+88cc38d112	scheduled player mutation
+69dfb96061	immediate factual question
+808319716a	scheduled player mutation
+df4dbca9e7	actor identification
+49d925c1e4	scheduled external mutation
+b765fffc4b	recap or explanation
+e030a56ba9	no goal
+ec911939f3	recap or explanation
+6cbe37d794	no goal
+b17ea229b3	timeline nav
+1094237d70	no goal
+72eac86add	no goal
+cd41994205	timeline nav
+6a0232b9da	timeline nav
+3cce693431	timeline nav
+48f74093f8	subtitles setting (player state edit)
+3d30b4289a	none fit
+b83cfda340	recap or explanation
+db7b4bb56f	out-of-film factual question
+ae89e058a9	recap or explanation
+3c2400a42e	external mutation
+9bc211c1a5	recap or explanation
+54881e0ad5	timeline nav
+8b3925d9e1	story factual query
+ba04673785	adjust volume
+23d5fa34f6	none fit
+97f462baa4	recap or explanation
+ba8f00d10d	timeline nav
+6058e5f08a	shut up
+32d2bfb867	timeline nav
+f3bde99b50	no goal
+a5a41bf896	timeline nav
+06e5c0ecb7	timeline nav
+daa7920d6f	no goal
+ac5c62ba81	immediate factual question
+c91a1b1df5	no goal
+30d75f3721	adjust volume
+2a9eeb770b	story factual query
+1101f4b311	no goal
+3499f62a5e	subtitles setting (player state edit)
+347f89e0c2	none fit
+5c7a46682b	story factual query
+96e609bfa7	timeline nav
+4c0a337781	scheduled external mutation
+616f914be4	adjust brightness (adjust device setting)
+2e1c875123	story factual query
+1b4dca7455	none fit
+533141addb	none fit
+0bb78b1900	no goal
+731ef25e39	none fit
+47ee3f841c	timeline nav
+c915866aef	no goal
+6fc3df43ab	no goal
+ff1f20aad6	timeline nav
+45bb3c4aa1	content discovery
+e1356bcd59	timeline nav
+b46af29d72	no goal
+33fc7073f6	immediate factual question
+a137ddd215	recap or explanation
+35bf9efbe0	scheduled player mutation
+c6ad07dc3b	scheduled player mutation
+11745006ea	scheduled player mutation
+959f70a699	immediate factual question
+521b4124ea	external mutation
+db7bda9671	timeline nav
+68e9b59ea3	no goal
+062b61ca59	no goal
+5cd708cf0d	scheduled player mutation
+671f55f22e	recap or explanation
+59a16ef364	recap or explanation
+dfbabef640	no goal
+de7fe4ec87	no goal
+d4a981f31c	recap or explanation
+90fd1c059a	story factual query
+cbab7beef5	adjust volume
+b621ac8869	timeline nav
+0454c7827a	adjust volume
+e76ae6fc95	recap or explanation
+ea214c113c	recap or explanation
+b7c5c01a0a	no goal
+79d1f55cdb	no goal
+9573177913	adjust volume
+79f9f90170	shut up
+cf4d23029b	immediate factual question
+9e647dba7f	scheduled player mutation
+129bbbaf12	adjust volume
+6fc5144c0b	no goal
+a0c0e8dd04	adjust brightness (adjust device setting)
+67e205cc2d	adjust brightness (adjust device setting)
+8192f12061	content discovery
+41fb47953f	timeline nav
+ff473d6e00	story factual query
+b61bace106	no goal
+b50091e2a5	immediate factual question
+d596e3ca14	film level factual query
+820812caf2	scheduled player mutation
+b03dd9fd44	no goal
+9324fd4ac3	no goal
+516e9adc76	immediate factual question
+615ada0298	story factual query
+4ce1741718	timeline nav
+fa3a55e0d6	shut up
+ae1b026ea7	story factual query
+738b13a17f	no goal
+d123589bb6	immediate factual question
+a6ea497fa3	subtitles setting (player state edit)
+7770e0b045	story factual query
+63d466e30c	immediate factual question
+c6e226403b	timeline nav
+ea9328386a	no goal
+eab9e82e51	none fit
+c83fe42ed1	recap or explanation
+264372498a	out-of-film factual question
+549129b49e	none fit
+108f7474eb	recap or explanation
+c7318f51ce	recap or explanation
+3353177caf	out-of-film factual question
+9d30caefcf	invitation to perception
+2c5f71affd	no goal
+ae3a1d65fd	no goal
+fb41fe7a17	story factual query
+abd73e6b0e	no goal
+f97cb03fbe	no goal
+a9bdde078d	timeline nav
+60d57ba12c	no goal
+3534646d33	immediate factual question
+67bbe1fc3f	no goal
+9f7f9ce8fb	no goal
+a72a0b3238	no goal
+c89de8429b	no goal
+49b38bcee8	out-of-film factual question
+1679ef756d	adjust volume
+5735b7af50	viewpoint query
+9483e550f2	recap or explanation
+52b2aba0f6	adjust volume
+7dab3b4953	no goal
+9e07473ed2	no goal
+ec92a5f1dc	recap or explanation
+92bef9f327	story factual query
+ed039d334c	out-of-film factual question
+6e1f90cebc	immediate factual question
+022875795d	timeline nav
+69b178fab5	timeline nav
+c8aab5b763	actor identification
+127d3132bb	story factual query
+e06e8a0a20	no goal
+abe2bf81ed	timeline nav
+badb3c0521	recap or explanation
+0537b7e4ea	no goal
+ee3ab3346b	player info
+dff146f958	no goal
+7fabcd1364	player info
+d0f07970a3	no goal
+4389473c6b	scheduled player mutation
+a64f155fbd	no goal
+4677cd81f4	story factual query
+e34e2f2185	no goal
+172b801dee	no goal
+de867a6856	recap or explanation
+016223c7ed	timeline nav
+e5db01f120	timeline nav
+288d178f96	none fit
+de90481b3f	player info
+6d0ddb36e8	adjust brightness (adjust device setting)
+de4590664b	content discovery
+4993e291ec	immediate factual question
+209f4f76ab	adjust volume
+b8297e0d33	actor identification
+05e2b5ff81	no goal
+32a29b976c	shut up
+c6a02116ea	timeline nav
+30d3434dcf	adjust volume
+4cdbeaf582	adjust volume
+f66588811d	out-of-film factual question
+9e7f1a2413	no goal
+b6e802bf1e	no goal
+c7ff920420	recap or explanation
+cff3647050	immediate factual question
+0c2f230a74	recap or explanation
+723fe69052	none fit
+b3b2dcdfdf	scheduled player mutation
+c20784ae1c	player info
+d4fd5d7e62	scheduled player mutation
+9e92472419	no goal
+894600e59c	scheduled player mutation
+809737c1f2	external mutation
+bfec1424e1	no goal
+59f39f3ea7	recap or explanation
+d3ca9adce8	timeline nav
+d3c1e6f2b2	no goal
+25b2292f98	recap or explanation
+084068dd15	scheduled player mutation
+d3193cc960	adjust volume
+559fa21d1e	no goal
+1f10fa44e6	actor identification
+249e091db8	viewpoint query
+759ad915bf	shut up
+d6dba0a5b6	no goal
+dd02aaa1fa	story factual query
+8f272250cc	no goal
+359fe7db41	no goal
+b576aee33a	immediate factual question
+7e37389b6a	story factual query
+0bc703c31a	none fit
+9ecc96a99b	shut up
+63d569f8fa	timeline nav
+154c9128ba	film level factual query
+0b694dd7e7	scheduled player mutation
+7bd7f62bed	immediate factual question
+cb623b8ad6	out-of-film factual question
+f283c35ab9	adjust volume
+a1e5f7b83d	shut up
+ce1f6d168b	recap or explanation
+e890a7147f	content discovery
+138c9a8ae1	recap or explanation
+60664ba013	recap or explanation
+6a09b60b11	no goal
+fb960bb008	adjust volume
+f848d51697	recap or explanation
+33036b1f3b	none fit
+1b750f7562	recap or explanation
+2df204a373	scheduled player mutation
+c3e3af90ee	meta nav
+70de3e37a6	story factual query
+96147fd981	scheduled player mutation
+cd9a8de6f9	timeline nav
+4d4f1f306b	don't mutate tv
+c19a1e8f2b	don't mutate tv
+e107f2e717	don't mutate tv
+ee69fcbae8	don't mutate tv
+9f351bee0b	don't mutate tv

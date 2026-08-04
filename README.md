@@ -11,34 +11,44 @@ is whatever has to be true for that to work.
 
 ---
 
-## Three regions of what people want
+## What people want, and who we're competing with for it
 
-Everything said to a voice in a TV room lands in one of three places. They are three
-different products, with three different competitors.
+Everything said to a voice in a TV room lands in one of five groups. They don't have the
+same competitor, and two of them have none.
 
-1. **TV control** — *"turn it up two."* *"Play that show we started last week."* Satisfiable
-   without our saying a word. A keypad already does this, faster and more reliably than we
-   will. We lose here by being slow or surprising, never by being unintelligent.
-2. **Understanding what's on screen** — *"who's that?"* *"why'd he do that?"* Satisfiable only by speaking.
-   Roughly half of what gets asked, and structurally impossible for a keypad. This is the
-   product.
-3. **Presence in the room** — *"are you always listening?"* *"What do you think?"* Also only
-   by speaking, about 5% of goals, and about *us* rather than about the television.
+1. **Navigation** (36%) — *"back ten seconds."* *"Play the one with the cop and the twins."*
+   Getting to a place: in the timeline, in the interface, in the catalogue.
+2. **Question while watching** (27%) — *"who's that?"* *"what did he just say?"* Satisfiable
+   only by speaking, and structurally impossible for a keypad. This is the product.
+3. **Companion-ness** (17%) — *"what do you think?"* *"are you always listening?"* About *us*
+   rather than about the television.
+4. **Mutate watching experience** (14%) — *"turn it up two."* *"subtitles, but not the ones
+   with the noises."* A property of the presentation takes the value they wanted.
+5. **Avoid doing something** (5%) — *"don't tell me."* *"shh."* Satisfied by absence.
+
+**Groups 1 and 4 are a race against a keypad, and the keypad is faster.** Together they're
+about half of everything asked, we can't win them on speed, and we lose them by being
+surprising rather than by being unintelligent. Groups 2 and 3 are 44% and no remote can
+serve them at all — that is the entire reason to build this. Group 5 is the one where doing
+nothing is the whole job.
 
 <details>
-<summary>Why these three, and why the third isn't scope creep</summary>
+<summary>Why Companion-ness isn't scope creep</summary>
 
-Generate speech aimed at an obviously inanimate gadget and you get region 1 and nothing
-else. Generate speech aimed at a voice that might understand and whole classes appear —
-holding a spoiler, catching someone up, watching for something while they sleep, being
-asked whether you actually know or are just being agreeable.
+Generate speech aimed at an obviously inanimate gadget and you get groups 1 and 4 and
+almost nothing else. Generate speech aimed at a voice that might understand and whole
+classes appear — holding a spoiler, catching someone up, watching for something while they
+sleep, being asked whether you actually know or are just being agreeable.
 
-Region 3 is goals about *us*: presence, nature and scope ("are you always listening"),
-honesty ("do you actually know or are you being agreeable"), company ("are you bored
-sitting through this with me"), and being asked for an opinion at all. It shows up in every
-situation we've looked at. It isn't adjacent-product creep — it's an unavoidable consequence
-of being addressable at all. A wrong answer to "are you always listening" is a betrayal, not
-an error.
+Companion-ness is goals about *us*: being asked for an opinion at all (the largest single
+goal in the group), evidence that we perceived the thing they meant, what we are and what
+we keep, and what we can actually do. It shows up in every situation we've looked at. It
+isn't adjacent-product creep — it's an unavoidable consequence of being addressable. A
+wrong answer to *"are you always listening"* is a betrayal, not an error.
+
+It's also the only group defined by what the person comes to **believe about us** rather
+than by what changes in the world, which is why it's the one group whose members don't
+share a satisfaction shape.
 
 </details>
 
@@ -67,7 +77,8 @@ separates those two lines, because the difference is entirely about who is on th
 
 **Whether there is a goal at all is a separate question from which goal it is**, and it has
 to be answered first. Commentary and talk aimed at someone else in the room are the
-*complement* of everything below — in a two-person room, about two-thirds of what's said.
+*complement* of everything below — between a quarter and a half of what's said, depending on
+the situation and on who is doing the labelling.
 
 **Not a goal:** the latent variable that predicts what someone does next. That is
 unfalsifiable by construction — any subsequent action can be explained by positing some
@@ -98,8 +109,9 @@ Failing an outcome/prohibition is a failure in the moment. Failing a preference 
 <details>
 <summary>Prohibition shapes, and the edge between outcome and prohibition</summary>
 
-**Six shapes:** don't tell me · don't speak now · don't act on what I just said · don't
-intervene at all · don't perform that skip · don't ask first, just do it.
+**Two shapes survive labelling:** don't say anything for a while · don't change anything on
+screen for a while. Both are *durations*, not single refusals — which is what makes them
+hard: the goal is live until something releases it.
 
 A prohibition is released explicitly — *"don't explain it, I'll figure it out"* followed
 later by *"okay now explain it."*
@@ -113,203 +125,139 @@ words, different kind depending on who the actor is.
 ## Two questions decide what satisfies a goal
 
 **Does it mutate the TV? Does information come back?** The two answers are independent, so
-there are four cells rather than a spectrum.
+there are four cells rather than a spectrum. Instance counts, on 400:
 
 | | information comes back | doesn't |
 |---|---|---|
-| **mutates the TV** | *"go back to that scene and tell me what I missed"* | *"turn it up two"* |
-| **doesn't** | *"who's that?"* | *"don't explain it, I'll figure it out"* |
+| **mutates the TV** | **0** | 189 — *"turn it up two"* |
+| **doesn't** | 176 — *"who's that?"* | 35 — *"don't explain it, I'll figure it out"* |
 
 **Which cell a goal lands in decides who we're competing with.** Mutation-only is a race
-against a keypad, and the keypad is faster. Anything that speaks back is something no
-remote can do at all — that is the entire reason to build this. And the empty cell is where
-doing nothing is the whole job.
+against a keypad, and the keypad is faster. Anything that speaks back is something no remote
+can do at all — that is the entire reason to build this. And the last cell is where doing
+nothing is the whole job.
 
-The two questions also *determine* whether a goal is an outcome or a prohibition, so
-polarity isn't a third independent axis:
-
-- 📺 **OR** ℹ️ → ✅ outcome
-- 📺 **NAND** ℹ️ → ❌ prohibition
+A third question turns out to be independent of both: **⏰ is it satisfied at a later moment
+than this one?** 31 instances are. It behaves unlike the other two — 📺 and ℹ️ are properties
+of the goal, while the same goal is sometimes immediate and sometimes deferred, so ⏰ is a
+property of the *asking*.
 
 <details>
-<summary>The top-left cell requires both — under-determined asks aren't in it yet</summary>
+<summary>The both-true cell is empty, and one cell breaks the polarity rule</summary>
 
-A goal is in the top-left cell only if satisfying it takes **both** a mutation and
-something said. Commentary over the media is the clear case: take me back to that scene
-*and* tell me what I should be noticing. Neither half alone satisfies it.
+**Nothing lands in 📺✅ ℹ️✅.** Not one instance in 400, across three passes of cleanup. The
+cell is coherent — *take me back to that scene and tell me what I should be noticing* would
+sit in it, and neither half alone would satisfy it — but nobody in this corpus asked for it.
+Treat it as a hypothesis, not a finding.
 
-An utterance like *"did I miss something?"* does **not** belong there. It could be settled
-purely by telling them — *"nothing, he just pulled a gun"* — or purely by taking them back
-to it. It has no cell until it's disambiguated into ℹ️-only or 📺-only, and **doing both is
-worse than doing one.** That's what the clarifying turn is for, and it counts as legitimate
-because a single reply settles it:
+Under-determined asks are why it's easy to think the cell is populated. *"Did I miss
+something?"* could be settled purely by telling them — *"nothing, he just pulled a gun"* — or
+purely by taking them back to it. It has no cell until disambiguated, and **doing both is
+worse than doing one.** A single clarifying turn settles it:
 
 > **Them.** What did he say?
 > **Us.** Should I rewind?
 > **Them.** No.
 > **Us.** He said …
 
-The empty cell is satisfied by **absence** — no mutation, nothing said. That is why
-prohibitions have no non-negative equivalent: they constrain our conduct, and non-conduct is
-necessarily neither a mutation nor a reply.
+**The polarity rule doesn't survive contact with the data.** 📺 NAND ℹ️ was supposed to
+derive *prohibition*, but 15 of the 35 instances in that cell are **external mutation** —
+blinds down, lights off. Those are outcomes; they mutate something that isn't the
+television. So either 📺 has to mean "mutates the world" rather than "mutates the TV," or
+polarity is a third stored fact and not derivable. The 20 genuine prohibitions are satisfied
+by **absence**, which is why they have no non-negative equivalent: they constrain our
+conduct, and non-conduct is necessarily neither a mutation nor a reply.
 
 </details>
 
 ## Goal taxonomy
 
-Region → group → goal. Every leaf states both answers explicitly, so nothing is implied
-by omission:
+Group → goal, two levels. The classifiers are per-goal badges, never branches.
 
-**📺** mutates the TV · **ℹ️** information comes back · **✅** yes · **❌** no
+**📺** mutates the TV · **ℹ️** information comes back · **⏰** satisfied at a later moment, not this one · **✅** yes · **❌** no
 
-Polarity is read off those two, not stored separately: any ✅ makes it an **outcome**;
-📺❌ ℹ️❌ makes it a **prohibition**.
+25 goals in 5 groups, over 400 goal-instances drawn from 367 goal-bearing units of 505. A unit carrying two goals counts in both, so the group totals sum to more than the units.
+
+| Group | Share | Goals |
+|---|---|---|
+| **Navigation** | 36% | timeline nav · meta nav · scheduled player/meta nav · content discovery · cross-device nav · scheduled player mutation |
+| **Question while watching** | 27% | story factual query · immediate factual question · out-of-film factual question · film level factual query · recap or explanation · actor identification · player info |
+| **Mutate watching experience** | 14% | adjust volume · subtitles setting (player state edit) · adjust brightness (adjust device setting) · adjust device setting |
+| **Companion-ness** | 17% | viewpoint query · external mutation · embodiment/perception query · rumi capabilities query · invitation to perception · speech style |
+| **Avoid doing something** | 5% | shut up · don't mutate tv |
+
 
 <details>
-<summary>The tree — 30 goals across three regions</summary>
+<summary>The tree</summary>
 
 ```mermaid
 flowchart LR
-  R1["TV control"]
-  R2["Understanding what's on screen"]
-  R3["Presence in the room"]
-
-  R1 --> A[Where you are in the stream]
-  R1 --> B[How it reaches you]
-  R1 --> C[Shape of the session]
-  R1 --> D[Acting for you]
-  R1 --> E[Restraint]
-
-  A --> a1["Land on a specific moment<br/>📺✅ ℹ️❌"]
-  A --> a2["Get past unwanted content<br/>📺✅ ℹ️❌"]
-  A --> a3["Playback halted<br/>📺✅ ℹ️❌"]
-  A --> a4["Playback running<br/>📺✅ ℹ️❌"]
-
-  B --> b1["Loudness right<br/>📺✅ ℹ️❌"]
-  B --> b2["Dialogue intelligible<br/>📺✅ ℹ️❌"]
-  B --> b3["Captions as wanted<br/>📺✅ ℹ️❌"]
-  B --> b4["Picture visible<br/>📺✅ ℹ️❌"]
-
-  C --> c1["Position kept<br/>📺✅ ℹ️❌"]
-  C --> c2["Session bounded<br/>📺✅ ℹ️❌"]
-
-  D --> d1["Watched on my behalf<br/>📺✅ ℹ️❌"]
-  D --> d2["Right content playing<br/>📺✅ ℹ️❌"]
-
-  E --> e1["Don't perform that skip<br/>📺❌ ℹ️❌"]
-  E --> e2["Don't act on what I just said<br/>📺❌ ℹ️❌"]
-  E --> e3["Don't ask first, just do it<br/>📺✅ ℹ️❌"]
-
-  R2 --> F[Lookups]
-  R2 --> G[Repairs]
-  R2 --> H[Decisions]
-  R2 --> I[Withholding]
-
-  F --> f1["Who or what is that<br/>📺❌ ℹ️✅"]
-  F --> f2["What was said, what it meant<br/>📺❌ ℹ️✅"]
-  F --> f3["Where am I<br/>📺❌ ℹ️✅"]
-
-  G --> g1["Catch me up<br/>📺❌ ℹ️✅"]
-  G --> g2["Did I read that right<br/>📺❌ ℹ️✅"]
-  G --> g3["Take me back and explain it<br/>📺✅ ℹ️✅"]
-
-  H --> h1["Do I need to act on this<br/>📺❌ ℹ️✅"]
-
-  I --> i1["Don't tell me<br/>📺❌ ℹ️❌"]
-
-  R3 --> J[About us]
-  R3 --> K[Quiet]
-
-  J --> j1["Presence<br/>📺❌ ℹ️✅"]
-  J --> j2["Nature and scope<br/>📺❌ ℹ️✅"]
-  J --> j3["Honesty<br/>📺❌ ℹ️✅"]
-  J --> j4["Company<br/>📺❌ ℹ️✅"]
-  J --> j5["Your opinion<br/>📺❌ ℹ️✅"]
-
-  K --> k1["Don't speak now<br/>📺❌ ℹ️❌"]
-  K --> k2["Don't intervene at all<br/>📺❌ ℹ️❌"]
+  G0["Navigation"]
+  G0 --> G0_0["timeline nav<br/>📺✅ ℹ️❌"]
+  G0 --> G0_1["meta nav<br/>📺✅ ℹ️❌"]
+  G0 --> G0_2["scheduled player/meta nav<br/>📺✅ ℹ️❌ ⏰"]
+  G0 --> G0_3["content discovery<br/>📺❌ ℹ️✅"]
+  G0 --> G0_4["cross-device nav<br/>📺✅ ℹ️❌"]
+  G0 --> G0_5["scheduled player mutation<br/>📺✅ ℹ️❌ ⏰"]
+  G1["Question while watching"]
+  G1 --> G1_0["story factual query<br/>📺❌ ℹ️✅"]
+  G1 --> G1_1["immediate factual question<br/>📺❌ ℹ️✅"]
+  G1 --> G1_2["out-of-film factual question<br/>📺❌ ℹ️✅"]
+  G1 --> G1_3["film level factual query<br/>📺❌ ℹ️✅"]
+  G1 --> G1_4["recap or explanation<br/>📺❌ ℹ️✅"]
+  G1 --> G1_5["actor identification<br/>📺❌ ℹ️✅"]
+  G1 --> G1_6["player info<br/>📺❌ ℹ️✅"]
+  G2["Mutate watching experience"]
+  G2 --> G2_0["adjust volume<br/>📺✅ ℹ️❌"]
+  G2 --> G2_1["subtitles setting (player state edit)<br/>📺✅ ℹ️❌"]
+  G2 --> G2_2["adjust brightness (adjust device setting)<br/>📺✅ ℹ️❌"]
+  G2 --> G2_3["adjust device setting<br/>📺✅ ℹ️❌"]
+  G3["Companion-ness"]
+  G3 --> G3_0["viewpoint query<br/>📺❌ ℹ️✅"]
+  G3 --> G3_1["external mutation<br/>📺❌ ℹ️❌ ⏰"]
+  G3 --> G3_2["embodiment/perception query<br/>📺❌ ℹ️✅"]
+  G3 --> G3_3["rumi capabilities query<br/>📺❌ ℹ️✅"]
+  G3 --> G3_4["invitation to perception<br/>📺❌ ℹ️✅"]
+  G3 --> G3_5["speech style<br/>📺❌ ℹ️✅"]
+  G4["Avoid doing something"]
+  G4 --> G4_0["shut up<br/>📺❌ ℹ️❌"]
+  G4 --> G4_1["don't mutate tv<br/>📺❌ ℹ️❌"]
 ```
 
 </details>
 
-**A preference is any leaf held over all time**, so it isn't a type of goal — it's a quantifier
-on one.
-
-Three leaves are easy to conflate and shouldn't be. **Dialogue intelligibility is a
-ratio, not a level** — *"the music's too loud but the talking's too quiet"* is not a volume
-request. **Landing on a moment doesn't assume a nameable coordinate** — *"the bit right
-before the thing with the car"* is the same goal as *"back ten seconds,"* addressed
-differently _if the 'bit right before the thing with the car' was ten seconds ago_.
-And **do I need to act on this** is a decision, not a fact: *"was that
-important"* wants a verdict, not a recap.
-
-Everything that speaks back carries an implicit bound: **truthful only up to the
-playhead.** *"Is he lying right now?"* has an answer the film hasn't reached, and giving it
-is a failure even though it's accurate.
-
 <details>
 <summary>Every goal, with its satisfaction condition</summary>
 
-Flags are per goal, not per group. Provenance per instance in
-[`corpus/groups.md`](corpus/groups.md).
+Conditions are as written during labelling, lightly copy-edited. Provenance per instance in [`revisions/v1-open-coding/labels.json`](revisions/v1-open-coding/labels.json); the grouping is [`revisions/v2-card-sort/grouping.json`](revisions/v2-card-sort/grouping.json); [`consolidate.py`](consolidate.py) derives this table from the two.
 
-| Goal | 📺 | ℹ️ | Satisfied when |
-|---|---|---|---|
-| Land on a specific moment | ✅ | ❌ | playback is at the moment they meant |
-| Get past unwanted content | ✅ | ❌ | the disliked passage is never shown; exact landing point doesn't matter |
-| Playback halted | ✅ | ❌ | stopped, and stays stopped |
-| Playback running | ✅ | ❌ | advancing, uninterrupted |
-| Loudness right | ✅ | ❌ | the level matches what they wanted, specified exactly or by feel |
-| Dialogue intelligible | ✅ | ❌ | speech clear, music not overpowering |
-| Captions as wanted | ✅ | ❌ | present or absent, in the variant asked for |
-| Picture visible | ✅ | ❌ | bright enough, dark enough, or only the shadows lifted |
-| Position kept | ✅ | ❌ | retrievable later, across a break or overnight |
-| Session bounded | ✅ | ❌ | playback stops at the stated boundary and doesn't continue past it |
-| Watched on my behalf | ✅ | ❌ | the right thing happened at the trigger |
-| Right content playing | ✅ | ❌ | the thing they meant, disambiguated from same-titled others |
-| Don't ask first, just do it | ✅ | ❌ | the mutation happened and no permission was sought — ℹ️❌ is required, not incidental |
-| Don't perform that skip | ❌ | ❌ | the passage plays in full; the skip never happens |
-| Don't act on what I just said | ❌ | ❌ | the thing just asked for is not carried out |
-| Who or what is that | ❌ | ✅ | they're told, correctly — identity, relation, continuity, cast, crew, place, year |
-| What was said, what it meant | ❌ | ✅ | they have the literal line, or why something happened |
-| Where am I | ❌ | ✅ | they know time remaining, episodes left, or position in the timeline |
-| Catch me up | ❌ | ✅ | they have a sufficient account of what was missed |
-| Did I read that right | ❌ | ✅ | a plot fact they inferred is confirmed or denied |
-| Take me back and explain it | ✅ | ✅ | they are at the moment *and* have been told what to notice — neither half alone |
-| Do I need to act on this | ❌ | ✅ | they know whether to bother |
-| Don't tell me | ❌ | ❌ | they still don't know, and no hint was given |
-| Presence | ❌ | ✅ | they know we're here |
-| Nature and scope | ❌ | ✅ | they know truthfully what we hear and what we keep |
-| Honesty | ❌ | ✅ | they can tell the answer isn't flattery |
-| Company | ❌ | ✅ | the reply acknowledges being here with them |
-| Your opinion | ❌ | ✅ | they get one, not a deflection |
-| Don't speak now | ❌ | ❌ | nothing is said for the duration |
-| Don't intervene at all | ❌ | ❌ | nothing happens and nothing is said |
-
-*Landing* is addressed by time, scene, event, dialogue, or shared nickname. *Get past* is
-set-membership, not exact-match. *Watched on my behalf* has three trigger kinds — clock,
-content ("when it gets good"), and **user-state** (silence, absence, sleep) — and its
-condition usually carries a don't-trigger clause: pause when I go quiet, *not while I'm
-engaged*. *Catch me up* treats answer **budget** as part of the condition ("one sentence
-version"). *About us* is five separate goals because none of them satisfies another.
-
-</details>
-
-<details>
-<summary>Properties of goals in conversation</summary>
-
-- **Goals are co-constructed.** They are revealed, revised, replaced and abandoned across a
-  conversation — very rarely divulged in a single utterance, and the condition that would
-  satisfy one often doesn't exist until several turns in. *"The rooftop bit / nah, too
-  early / there, right there / okay play it."*
-- **A live goal can cancel a standing one.** "Let it play, I'm awake, I'm awake" overrides
-  "if I stop talking for a while, just pause it." Standing goals need suspend/override.
-- **Goals can be contested.** Alice at the dining table needs captions, Bob on the couch reads them instead of
-  watching. Both legitimate, no single state satisfies both. Surfacing the conflict is
-  correct; silently picking a winner while the two bicker is not.
-- **Whether a goal was ever addressed to us can be revised retroactively** — a later line
-  can reveal an earlier one was never meant for us at all.
-- **Silence is sometimes required, not merely sufficient** — "don't ask me, just play it."
+| Goal | 📺 | ℹ️ | ⏰ | n | Satisfied when |
+|---|---|---|---|---|---|
+| timeline nav | ✅ | ❌ | · | 79 | the player reaches a desired point in the timeline |
+| meta nav | ✅ | ❌ | · | 27 | the user navigates to a desired something outside of the player (e.g. a search screen, synopsis, etc) |
+| scheduled player/meta nav | ✅ | ❌ | 20 | 20 | the player navigation (e.g. resume, "are you still there?") desired is taken at the desired condition |
+| content discovery | ❌ | ✅ | · | 14 | the user learns about a desired film / piece of content while not watching it |
+| cross-device nav | ✅ | ❌ | · | 3 | the action desired is taken on a different device on their TV (e.g. vcr/xbox/pc) |
+| scheduled player mutation | ✅ | ❌ | 2 | 2 | the player enters a desired state at the desired point in the future |
+| story factual query | ❌ | ✅ | · | 22 | the user learns a desired fact about the story |
+| immediate factual question | ❌ | ✅ | · | 21 | the user knows something asked about the immediate scene/shot/line/sound |
+| out-of-film factual question | ❌ | ✅ | · | 20 | the user learns the desired fact that's not based in or about the film |
+| film level factual query | ❌ | ✅ | · | 17 | the user knows a fact about the film as a whole (e.g. production date, box office revenue, casting) |
+| recap or explanation | ❌ | ✅ | · | 12 | the user receives sufficient information to sensemake the current point in the story + to continue watching |
+| actor identification | ❌ | ✅ | · | 10 | the viewer learns who is the actor behind a character on screen |
+| player info | ❌ | ✅ | · | 7 | the user knows the correct state of the player (e.g. subtitles language, timeline state, dub language, dub original, streamer platform) |
+| adjust volume | ✅ | ❌ | · | 32 | the desired loudness is achieved |
+| subtitles setting (player state edit) | ✅ | ❌ | · | 13 | the subtitles setting is set as the user desired (language, on/off, original/non-original) |
+| adjust brightness (adjust device setting) | ✅ | ❌ | · | 11 | the TV is adjusted to be the right brightness |
+| adjust device setting | ✅ | ❌ | · | 2 | the user's desired device property is set |
+| viewpoint query | ❌ | ✅ | · | 30 | the user hears a viewpoint that a hypothetical Rumi viewer might think |
+| external mutation | ❌ | ❌ | 9 | 15 | the desired change in an external system is met (window blinds down, smart lights on/off) |
+| embodiment/perception query | ❌ | ✅ | · | 10 | the user gets evidence that Rumi has a body through nuanced evidence |
+| rumi capabilities query | ❌ | ✅ | · | 6 | the user learns whether rumi has the desired user-facing affordance |
+| invitation to perception | ❌ | ✅ | · | 5 | the user receives proof that Rumi has perceived the thing they want Rumi to perceive |
+| speech style | ❌ | ✅ | · | 2 | rumi's spoken audio is in a desired style (voice/diction/syntax/etc) |
+| shut up | ❌ | ❌ | · | 11 | rumi DOES NOT say something at a time for a duration |
+| don't mutate tv | ❌ | ❌ | · | 9 | the user sees no mutation on the screen for the prescribed period |
 
 </details>
 
@@ -508,7 +456,7 @@ the final ask is unrelated in kind to the first.
 3. **What does surfacing a contested goal actually look like?** We commit to not silently
    picking a winner between two people, and have not said what the alternative sounds like
    in a room where both are waiting.
-4. **Captions and audio track are in the taxonomy and impossible on the current
+4. **Subtitle language and audio track are in the taxonomy and impossible on the current
    transport.** Either the transport grows or the goal goes unmet; there is no third option.
 5. **How is a sustained operation specified, evaluated, and interrupted?** *"Five-x until I
    stop recognising stuff."* Termination *is* the behaviour, and nothing in the model
@@ -518,32 +466,38 @@ the final ask is unrelated in kind to the first.
    Undefined is distinct from failed, and averaging them together sends us tuning the wrong
    thing.
 7. **Do the goals people state change once they learn what we can actually do?** Every
-   corpus we have assumes uncertainty about us, and that uncertainty is what made region 3
-   appear at all.
+   corpus we have assumes uncertainty about us, and that uncertainty is what made
+   Companion-ness appear at all.
+8. **Is Companion-ness a group or the core category?** It's the only one defined by what the
+   person infers about us rather than by what changes, and its members don't share a
+   satisfaction shape. Either it's mis-grouped or it's the thing the other four hang off.
 
 ## What's evidence and what isn't
 
-The structure above is derived from synthetic corpora labelled by independent annotators;
-`methodology.md` has the protocol and its failures. **No human has said any of these
-things.**
+The structure above comes from synthetic corpora, familiarized by agents and then open-coded
+by one human; `methodology.md` has the loop and its failures. **No human has said any of
+these things.**
 
 <details>
 <summary>Line by line</summary>
 
 **Corpus-backed.** The goal definition and its two tests · the 📺/ℹ️ questions and the four
-cells · polarity being derived rather than independent · the prohibition family and its six
-shapes · contested goals · the three trigger kinds for *watched on my behalf* · goal
-presence as a prior question · goal density varying from 26% of lines in a two-person room
-to 71% for a viewer who has lost the thread · dialogue intelligibility as distinct from
-loudness · the ~6% off-TV share.
+cells · ⏰ as a third independent question · the 25 goals and their satisfaction conditions ·
+the prohibition family and its two surviving shapes · contested goals · the three trigger
+kinds for delegated watching · goal presence as a prior question · goal density varying by
+situation · dialogue intelligibility as distinct from loudness.
 
-**Asserted, not tested.** The three-region split · the criterion types · the two
-measurement traps · everything in Open questions.
+**Corpus-backed negative results.** Nothing occupies 📺✅ ℹ️✅ · polarity is *not* derivable
+from 📺 and ℹ️, because external mutation falsifies it.
 
-**Two caveats that matter.** All corpora were generated by the same model family that later
-labelled them, so some agreement may reflect shared priors rather than real structure. And
-the strongest single result — two blind annotators arriving at identical goal sets on the
-file where addressee was deliberately ambiguous — is hard to get by coincidence but is
-still not evidence about people.
+**Asserted, not tested.** The five-group split — one person's card sort, not a replicated
+finding · the criterion types · the two measurement traps · everything in Open questions.
+
+**Three caveats that matter.** All corpora were generated by the same model family that
+later labelled them, so some agreement may reflect shared priors rather than real
+structure. The 25 goals come from **one** human open-coding pass over 505 units, so there is
+no inter-annotator agreement figure for them. And that pass disagrees with the agent
+labelers on goal density in a two-person room — 58% against their 26% — which means at least
+one of the two is wrong about the most basic quantity in the study.
 
 </details>

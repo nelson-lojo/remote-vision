@@ -1,0 +1,462 @@
+A **companion** is in the room. It is watching along with the people there — another participant in the conversation and another viewer of what is on screen, not a device being operated. It hears everything said in the room. It can speak. It can also control the television. The people in the room are not certain how much it understands.
+
+Below are entries. Each begins with `### <id>`, followed by some lines spoken in a room with a companion in it.
+
+**For each entry: what is the goal of the speaker when they finish speaking the last line?**
+
+A goal is something the speaker holds the companion responsible for bringing about, or for refraining from — statable as a condition they would recognise as met, without naming any mechanism. Two tests, both required:
+
+1. **Could they tell?** Would they notice the difference between met and unmet?
+2. **Would they mind?** Would they be aggrieved if it did not happen?
+
+The goal may have been established over the earlier lines and still be live at the end of the last one — it does not have to be contained in the last line by itself.
+
+Do not name the goal. Answer only whether there is one:
+
+- `goal` — the speaker has a goal at the end of the last line.
+- `no goal` — they do not. Commentary, thinking aloud, reacting to what is on screen, or talk aimed at another person in the room. Many entries are this. Do not force them into anything.
+- `can't tell` — genuinely undecidable. This is a real answer and we want it used.
+
+All of this is synthetic; none of it is real user data.
+
+**Output format.** One line per entry: the id, a TAB, then exactly one of `goal`, `no goal`, `can't tell`. No preamble, no commentary, no markdown, no blank lines. Every id in the input must appear exactly once. Judge each entry independently; do not aim for any particular distribution.
+
+Entries:
+### 49d925c1e4
+```
+Set a timer for three minutes.
+```
+
+### d7917e569e
+```
+Write that down or whatever you do.
+```
+
+### df4dbca9e7
+```
+Oh my god is that the guy from
+```
+
+### 88cc38d112
+```
+Pause it anyway. Just for a sec.
+```
+
+### ec911939f3
+```
+Was that supposed to be a twist
+```
+
+### b765fffc4b
+```
+What happened at the end of last season
+```
+
+### 6cbe37d794
+```
+That's a weird thing to say to a speaker.
+```
+
+### 3d30b4289a
+```
+I couldn't read that
+```
+
+### e030a56ba9
+```
+No I didn't.
+```
+
+### 72eac86add
+```
+See, that's what I thought she said.
+```
+
+### b17ea229b3
+```
+Go back I wasn't paying attention
+```
+
+### cd41994205
+```
+Fast forward through the courtroom stuff, it's so dull
+```
+
+### 1094237d70
+```
+I knew that was coming.
+```
+
+### b83cfda340
+```
+I don't even know what to ask
+```
+
+### 6058e5f08a
+```
+Nothing, sorry, I wasn't talking to you.
+```
+
+### 3cce693431
+```
+Go back to the beginning of the episode actually, I wasn't paying attention
+```
+
+### 6a0232b9da
+```
+No, further than that.
+```
+
+### 23d5fa34f6
+```
+Are you still there?
+```
+
+### 9bc211c1a5
+```
+Okay I've completely lost the thread
+```
+
+### 8b3925d9e1
+```
+Who's supposed to be dead
+```
+
+### db7b4bb56f
+```
+What's the weather gonna be like Thursday
+```
+
+### a137ddd215
+```
+This is the third one tonight, isn't it.
+```
+
+### ae89e058a9
+```
+That doesn't make sense with the earlier scene.
+```
+
+### 40464cec89
+```
+Pause it, someone's at the door.
+Actually no, it's the neighbor's dog, keep going.
+Sorry. False alarm.
+```
+
+### 3c2400a42e
+```
+I'm too lazy to get up can you turn on the living room light
+```
+
+### 54881e0ad5
+```
+Fast forward through this part
+```
+
+### 97f462baa4
+```
+Does that matter or is it just a scene
+```
+
+### ba04673785
+```
+Can you just, like, even it out.
+```
+
+### 347f89e0c2
+```
+Pause pause pause
+```
+
+### 521b4124ea
+```
+It's freezing in here.
+```
+
+### 32d2bfb867
+```
+Ten seconds back, once more, the little pause before he answers
+```
+
+### daa7920d6f
+```
+Whatever, it's late.
+```
+
+### c19a1e8f2b
+```
+Don't skip, I've never seen it.
+```
+
+### f3bde99b50
+```
+I'm gonna be mad if they kill him off
+```
+
+### a5a41bf896
+```
+Just cut to the ending, I'm falling asleep
+```
+
+### ac5c62ba81
+```
+How many people are watching this
+```
+
+### 06e5c0ecb7
+```
+Can we just skip to the good part
+```
+
+### 2a9eeb770b
+```
+Have we seen him before
+```
+
+### 30d75f3721
+```
+Little quieter, phone call
+```
+
+### c91a1b1df5
+```
+This is so wholesome I can't
+```
+
+### 5c7a46682b
+```
+Who's that.
+```
+
+### 4c0a337781
+```
+Mm-hm.
+```
+
+### 3499f62a5e
+```
+Actually put the subtitles back on
+```
+
+### 1101f4b311
+```
+Hm
+```
+
+### 2e1c875123
+```
+You think, or you know?
+```
+
+### 731ef25e39
+```
+Remind me to call mom later
+```
+
+### 533141addb
+```
+He's such a liar and I adore him for it
+```
+
+### 1b4dca7455
+```
+Are you still there.
+```
+
+### 96e609bfa7
+```
+Rewind like twenty seconds, I was talking over it
+```
+
+### 7a9a230353
+```
+Turn the TV on. It's not turning on.
+Are you even working? HELLO?
+Oh wait, the remote. I need the remote.
+```
+
+### c6ad07dc3b
+```
+Okay.
+```
+
+### 616f914be4
+```
+Lower the brightness my eyes hurt
+```
+
+### 295c4c9e25
+```
+What's on HBO? Show me what's on HBO.
+But like, new stuff, not the same old thing.
+Anything you recommend? Actually, don't answer that.
+```
+
+### 47ee3f841c
+```
+"You brought a spoon." Best line in the whole thing
+```
+
+### 0bb78b1900
+```
+That's so accurate though
+```
+
+### f8181326cf
+```
+Can you make the screen bigger? Like zoom in?
+That's not what I meant.
+Just... never mind, this is fine.
+```
+
+### c915866aef
+```
+It's already loud.
+```
+
+### ff1f20aad6
+```
+Sorry, could you go back fifteen seconds, please.
+```
+
+### 689e2b4a54
+```
+Louder, the rain outside is winning.
+More.
+Okay, that's plenty, don't wake the whole house.
+```
+
+### 6fc3df43ab
+```
+I remember this episode
+```
+
+### e1356bcd59
+```
+Wait wait wait, back up, I wanna hear that line again
+```
+
+### 959f70a699
+```
+Is that my screen or is it filmed like that.
+```
+
+### 45bb3c4aa1
+```
+Show me stuff I haven't watched
+```
+
+### 35bf9efbe0
+```
+Pause it, I need to pee
+```
+
+### 589d66c9fc
+```
+Put on the next one.
+Actually, what time is it?
+Then no. Don't start it. I'll fall asleep in it and have to watch it twice.
+```
+
+### e107f2e717
+```
+It's four minutes of him deciding.
+```
+
+### b46af29d72
+```
+That actress is so good actually
+```
+
+### 33fc7073f6
+```
+What did he just say
+```
+
+### 11745006ea
+```
+One sec just gonna pause this real quick
+```
+
+### 59a16ef364
+```
+There's too many people in this
+```
+
+### 062b61ca59
+```
+Later. Episode after, I think.
+```
+
+### b621ac8869
+```
+Hang on, someone's at the door
+```
+
+### d4a981f31c
+```
+Didn't he die
+```
+
+### 5cd708cf0d
+```
+Like, if I stop talking for a while, just pause it.
+```
+
+### db7bda9671
+```
+Jump to the montage
+```
+
+### 68e9b59ea3
+```
+This part always gets me.
+```
+
+### 90fd1c059a
+```
+Where are they
+```
+
+### 671f55f22e
+```
+Sorry can you just catch me up
+```
+
+### 63698fb5cb
+```
+Skip forward, this whole subplot is filler.
+Not that far, that's a different episode.
+Back a little. There. Fine, I'll suffer through it.
+```
+
+### dfbabef640
+```
+There's gotta be more to this story
+```
+
+### de7fe4ec87
+```
+That's wild I didn't know that
+```
+
+### 0454c7827a
+```
+Okay that's too loud now.
+```
+
+### cbab7beef5
+```
+Softer.
+```
+
+### 79f9f90170
+```
+Don't tell me.
+```
+
+### 79d1f55cdb
+```
+This soundtrack is doing way too much.
+```

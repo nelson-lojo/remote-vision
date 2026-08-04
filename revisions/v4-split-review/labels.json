@@ -1,0 +1,15 @@
+{
+ "meta": {
+  "version": 4,
+  "name": "trace-review-split",
+  "date": "2026-08-03",
+  "instrument": "traces.html, 'raters split (no answer >=7)' filter",
+  "what": "Continuation of round two over entries where the raters did not converge, rather than entries where they converged against the author. Different selection criterion from v3, so kept as its own layer: v3 sampled author-vs-consensus, v4 sampled genuine rater disagreement.",
+  "supersedes": 3,
+  "n": 2
+ },
+ "labels": {
+  "9ecc96a99b": "shut up",
+  "a137ddd215": "immediate factual question"
+ }
+}

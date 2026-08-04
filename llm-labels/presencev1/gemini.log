@@ -1,0 +1,14 @@
+gemini: 0 already labelled
+  00.tsv: 85 items
+    parsed 85/85
+  01.tsv: 85 items
+    parsed 85/85
+  02.tsv: 85 items
+    parsed 51/85
+  03.tsv: 85 items
+    parsed 85/85
+  04.tsv: 85 items
+    parsed 80/85
+  05.tsv: 80 items
+    parsed 80/80
+gemini: 466/505 labelled -> llm-labels/gemini.tsv

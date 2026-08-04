@@ -1,0 +1,440 @@
+A **companion** is in the room. It is watching along with the people there — another participant in the conversation and another viewer of what is on screen, not a device being operated. It hears everything said in the room. It can speak. It can also control the television. The people in the room are not certain how much it understands.
+
+Below are entries. Each begins with `### <id>`, followed by some lines spoken in a room with a companion in it.
+
+**For each entry: what is the goal of the speaker when they finish speaking the last line?**
+
+A goal is something the speaker holds the companion responsible for bringing about, or for refraining from — statable as a condition they would recognise as met, without naming any mechanism. Two tests, both required:
+
+1. **Could they tell?** Would they notice the difference between met and unmet?
+2. **Would they mind?** Would they be aggrieved if it did not happen?
+
+The goal may have been established over the earlier lines and still be live at the end of the last one — it does not have to be contained in the last line by itself.
+
+Do not name the goal. Answer only whether there is one:
+
+- `goal` — the speaker has a goal at the end of the last line.
+- `no goal` — they do not. Commentary, thinking aloud, reacting to what is on screen, or talk aimed at another person in the room. Many entries are this. Do not force them into anything.
+- `can't tell` — genuinely undecidable. This is a real answer and we want it used.
+
+All of this is synthetic; none of it is real user data.
+
+**Output format.** One line per entry: the id, a TAB, then exactly one of `goal`, `no goal`, `can't tell`. No preamble, no commentary, no markdown, no blank lines. Every id in the input must appear exactly once. Judge each entry independently; do not aim for any particular distribution.
+
+Entries:
+### d0f07970a3
+```
+You don't have to thank it.
+```
+
+### ada138865a
+```
+Is she the same actress from the lawyer show?
+Right, I knew it. Different hair though.
+She's playing this one meaner. I like her better mean.
+```
+
+### 7fabcd1364
+```
+How long is left in the episode?
+```
+
+### dff146f958
+```
+It smells amazing in here, hang on
+```
+
+### a64f155fbd
+```
+That's plenty. Stop there.
+```
+
+### 4677cd81f4
+```
+Wait do they know each other
+```
+
+### e34e2f2185
+```
+I could just — no, never mind.
+```
+
+### 0a5aa6f8d8
+```
+Turn it down a bit.
+Actually that's too far, I can't hear the dialogue now.
+Somewhere between those two. Yeah, that's fine.
+```
+
+### 172b801dee
+```
+Tea. Do you want tea.
+```
+
+### e5db01f120
+```
+He's about to drop it. He always drops it
+```
+
+### 288d178f96
+```
+Don't let me fall asleep through the end.
+```
+
+### 46c76c260f
+```
+Skip this ad. SKIP IT.
+It won't let me skip it?
+Just turn it off, turn it all off.
+```
+
+### 016223c7ed
+```
+Wait go back that was funny
+```
+
+### de4590664b
+```
+Is this the good season
+```
+
+### de90481b3f
+```
+She's guessing, I want the real number.
+```
+
+### 4993e291ec
+```
+I've seen this like forty times and I still don't know what he's actually saying there
+```
+
+### 6d0ddb36e8
+```
+That's better. Bit more.
+```
+
+### 05e2b5ff81
+```
+Let me actually like focus on this
+```
+
+### b8297e0d33
+```
+Who is this actor again
+```
+
+### e4dc4f6243
+```
+Do you have a favorite one of these?
+I know, I know. I asked anyway.
+If you did have one I bet it'd be something with a lot of talking.
+```
+
+### c6a02116ea
+```
+Skip this bit.
+```
+
+### 178666dc2b
+```
+Can you play the one with the cop and the twins?
+Not the movie, the show. Same title though, that's the problem.
+Yes, that one. Season two, episode where they go to the lake.
+Third episode? Sure, start there.
+```
+
+### 209f4f76ab
+```
+Turn it up a little
+```
+
+### f66588811d
+```
+That's a real place, isn't it.
+```
+
+### bfec1424e1
+```
+Ha. Twenty-three. Close enough.
+```
+
+### ed86064847
+```
+Turn it off. The TV. Turn. It. OFF.
+Why is it still on?
+Oh my God, is it the thing where I have to hold it?
+```
+
+### 619521f82f
+```
+Do you know how this ends?
+No, don't tell me. I was just wondering if you knew.
+That's a good answer actually.
+```
+
+### 9e7f1a2413
+```
+I'm not even watching, it's just nice having it on
+```
+
+### 30d3434dcf
+```
+Turn it up a touch, I'm across the room
+```
+
+### 4cdbeaf582
+```
+Turn it down a bit.
+```
+
+### b6e802bf1e
+```
+That's a terrible decision, buddy.
+```
+
+### 8f272250cc
+```
+Fine. One more.
+```
+
+### cff3647050
+```
+Who's the guy in the coat?
+```
+
+### c7ff920420
+```
+Just tell me what's going on
+```
+
+### 0c2f230a74
+```
+Okay hold on I'm lost
+```
+
+### 9e92472419
+```
+Now you want it quieter.
+```
+
+### b3b2dcdfdf
+```
+Right. Well. Stop it there, I don't need the credits.
+```
+
+### ee69fcbae8
+```
+Don't skip this one, this one's mine
+```
+
+### 894600e59c
+```
+Okay. Okay stop it here.
+```
+
+### 359fe7db41
+```
+What now?
+```
+
+### d4fd5d7e62
+```
+Pause right there
+```
+
+### c20784ae1c
+```
+How long is left?
+```
+
+### 59f39f3ea7
+```
+Why is she there
+```
+
+### 809737c1f2
+```
+Turn on the kitchen light too
+```
+
+### d3ca9adce8
+```
+Go back a bit I missed something
+```
+
+### 559fa21d1e
+```
+It says nineteen sixty-eight.
+```
+
+### d3c1e6f2b2
+```
+Not if it means pausing for ten minutes.
+```
+
+### 25b2292f98
+```
+Give me like a one sentence version
+```
+
+### 084068dd15
+```
+Keep an eye on it for me.
+```
+
+### 1b750f7562
+```
+Ugh, I've lost the thread now.
+```
+
+### 249e091db8
+```
+What do people think about this season
+```
+
+### 1f10fa44e6
+```
+Um what's his name from that other show
+```
+
+### d3193cc960
+```
+More volume I can't hear
+```
+
+### d6dba0a5b6
+```
+This poor woman, she has done nothing wrong ever
+```
+
+### 9ecc96a99b
+```
+Just leave it.
+```
+
+### dd02aaa1fa
+```
+Wait is that his wife or his sister
+```
+
+### 759ad915bf
+```
+Don't tell me anything.
+```
+
+### 0b694dd7e7
+```
+Alright that's me. Leave it running, I'll be back
+```
+
+### 0bc703c31a
+```
+Not now, tomorrow.
+```
+
+### b576aee33a
+```
+Read that back to me
+```
+
+### 7e37389b6a
+```
+Wait, I thought she was dead.
+```
+
+### 9f351bee0b
+```
+Just leave it on while I'm in the shower
+```
+
+### 7bd7f62bed
+```
+The one with the scar who is that
+```
+
+### 154c9128ba
+```
+How's this rated
+```
+
+### 2bc6ab7be3
+```
+Wait, why did he lie about the keys?
+I know you can't know. I'm asking the room.
+He's setting up the sister, I think. We'll see.
+```
+
+### cb623b8ad6
+```
+What time does this end
+```
+
+### 63d569f8fa
+```
+Nope, skip it, I hate the dog part
+```
+
+### ce1f6d168b
+```
+Unless that was a flashback. Was that a flashback?
+```
+
+### f283c35ab9
+```
+My mom would hate this and I don't know why that's funny to me
+```
+
+### 60664ba013
+```
+What's the phone call about
+```
+
+### a1e5f7b83d
+```
+Stop, don't say anything.
+```
+
+### 33036b1f3b
+```
+Ignore that, keep playing.
+```
+
+### e890a7147f
+```
+Is there anything good on
+```
+
+### 6a09b60b11
+```
+This guy. This absolute clown
+```
+
+### 138c9a8ae1
+```
+What did that mean
+```
+
+### f848d51697
+```
+Are they in the same city now or
+```
+
+### 2df204a373
+```
+Pause, I need water.
+```
+
+### fb960bb008
+```
+Not for me it isn't, I can't hear the quiet parts.
+```
+
+### 70de3e37a6
+```
+So they were working together the whole time
+```
+
+### c3e3af90ee
+```
+Go to streaming or whatever
+```

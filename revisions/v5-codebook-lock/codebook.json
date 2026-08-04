@@ -1,0 +1,239 @@
+{
+ "meta": {
+  "codebook": "v2",
+  "date": "2026-08-03",
+  "locked": true,
+  "n_leaves": 25,
+  "n_categories": 5,
+  "changes_from_v1": {
+   "struck": [
+    "speech style"
+   ],
+   "renamed": {
+    "immediate factual question": "immediate factual query",
+    "out-of-film factual question": "out-of-film factual query"
+   },
+   "conditions_rewritten": [
+    "content discovery",
+    "film level factual query",
+    "immediate factual query",
+    "meta nav",
+    "out-of-film factual query",
+    "recap or explanation",
+    "story factual query",
+    "viewpoint query"
+   ]
+  },
+  "note": "Locked before the round-three rater pass. v1 was the codebook as it came out of open coding and the card sort; v2 adds one struck leaf, two renames for consistency (three leaves said 'query', two said 'question'), and eight rewritten conditions. The query family was rewritten as a set: four factual leaves form a scope ladder and the axis against `viewpoint query` is falsifiable fact versus subjective determination.",
+  "version": 5
+ },
+ "categories": [
+  "Avoid doing something",
+  "Companion-ness",
+  "Mutate watching experience",
+  "Navigation",
+  "Question while watching"
+ ],
+ "leaves": [
+  {
+   "name": "don't mutate tv",
+   "category": "Avoid doing something",
+   "condition": "The user sees no mutation on the screen for the prescribed period",
+   "tv": false,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "shut up",
+   "category": "Avoid doing something",
+   "condition": "Rumi DOES NOT say something at a time for a duration.",
+   "tv": false,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "embodiment/perception query",
+   "category": "Companion-ness",
+   "condition": "The user gets evidence that Rumi has a body through nuanced evidence",
+   "tv": false,
+   "info": true,
+   "rewritten": false
+  },
+  {
+   "name": "external mutation",
+   "category": "Companion-ness",
+   "condition": "The desired change in an external system is met (window blinds down, smart lights on/off)",
+   "tv": false,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "invitation to perception",
+   "category": "Companion-ness",
+   "condition": "The user receives proof that Rumi has perceived the thing they want Rumi to perceive",
+   "tv": false,
+   "info": true,
+   "rewritten": false
+  },
+  {
+   "name": "rumi capabilities query",
+   "category": "Companion-ness",
+   "condition": "The user learns whether rumi has the desired user-facing affordance",
+   "tv": false,
+   "info": true,
+   "rewritten": false
+  },
+  {
+   "name": "scheduled external mutation",
+   "category": "Companion-ness",
+   "condition": "The user's desired action external to the TV occurs at the desired time",
+   "tv": false,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "viewpoint query",
+   "category": "Companion-ness",
+   "condition": "The user hears a viewpoint that a hypothetical Rumi viewer might think, including a subjective determination.",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  },
+  {
+   "name": "adjust brightness (adjust device setting)",
+   "category": "Mutate watching experience",
+   "condition": "The TV is adjusted to be the right brightness",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "adjust device setting",
+   "category": "Mutate watching experience",
+   "condition": "The user's desired device property is set",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "adjust volume",
+   "category": "Mutate watching experience",
+   "condition": "The desired loudness is achieved",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "subtitles setting (player state edit)",
+   "category": "Mutate watching experience",
+   "condition": "The subtitles setting is set as the user desired (language, on/off, original/non-original)",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "content discovery",
+   "category": "Navigation",
+   "condition": "The user learns enough information to decide what film / piece of content to play",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  },
+  {
+   "name": "cross-device nav",
+   "category": "Navigation",
+   "condition": "The action desired is taken on a different device on their TV (e.g. vcr/xbox/pc)",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "meta nav",
+   "category": "Navigation",
+   "condition": "the user navigates to a desired something outside of the player (e.g. a search screen, synopsis) or into another player",
+   "tv": true,
+   "info": false,
+   "rewritten": true
+  },
+  {
+   "name": "scheduled player mutation",
+   "category": "Navigation",
+   "condition": "The player enters a desired state at the desired point in the future",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "scheduled player/meta nav",
+   "category": "Navigation",
+   "condition": "The player navigation (e.g. resume, \"are you still there?\") desired is taken at the desired condition",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "timeline nav",
+   "category": "Navigation",
+   "condition": "The player reaches a desired point in the timeline",
+   "tv": true,
+   "info": false,
+   "rewritten": false
+  },
+  {
+   "name": "actor identification",
+   "category": "Question while watching",
+   "condition": "the viewer learns who is the actor behind a character on screen",
+   "tv": false,
+   "info": true,
+   "rewritten": false
+  },
+  {
+   "name": "film level factual query",
+   "category": "Question while watching",
+   "condition": "The user knows a desired non-diegetic fact about the currently playing film as a distinct entity (e.g. production date, box office revenue, casting).",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  },
+  {
+   "name": "immediate factual query",
+   "category": "Question while watching",
+   "condition": "The user knows something asked about the immediate scene/shot/line/sound in isolation.",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  },
+  {
+   "name": "out-of-film factual query",
+   "category": "Question while watching",
+   "condition": "The user learns the desired fact about the greater world that's not based in or about the currently playing film.",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  },
+  {
+   "name": "player info",
+   "category": "Question while watching",
+   "condition": "The user knows the correct state of the player (e.g. subtitles language, timeline state, dub language, dub original, streamer platform)",
+   "tv": false,
+   "info": true,
+   "rewritten": false
+  },
+  {
+   "name": "recap or explanation",
+   "category": "Question while watching",
+   "condition": "The user, unable to sensemake the current story, receives sufficient information to continue watching.",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  },
+  {
+   "name": "story factual query",
+   "category": "Question while watching",
+   "condition": "The user learns a desired falsifiable fact about the overall story.",
+   "tv": false,
+   "info": true,
+   "rewritten": true
+  }
+ ]
+}

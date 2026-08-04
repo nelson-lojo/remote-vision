@@ -1,0 +1,469 @@
+A **companion** is in the room. It is watching along with the people there — another participant in the conversation and another viewer of what is on screen, not a device being operated. It hears everything said in the room. It can speak. It can also control the television. The people in the room are not certain how much it understands.
+
+Below are entries. Each begins with `### <id>`, followed by some lines spoken in a room with a companion in it.
+
+**For each entry: what is the goal of the speaker when they finish speaking the last line?**
+
+A goal is something the speaker holds the companion responsible for bringing about, or for refraining from — statable as a condition they would recognise as met, without naming any mechanism. Two tests, both required:
+
+1. **Could they tell?** Would they notice the difference between met and unmet?
+2. **Would they mind?** Would they be aggrieved if it did not happen?
+
+The goal may have been established over the earlier lines and still be live at the end of the last one — it does not have to be contained in the last line by itself.
+
+Do not name the goal. Answer only whether there is one:
+
+- `goal` — the speaker has a goal at the end of the last line.
+- `no goal` — they do not. Commentary, thinking aloud, reacting to what is on screen, or talk aimed at another person in the room. Many entries are this. Do not force them into anything.
+- `can't tell` — genuinely undecidable. This is a real answer and we want it used.
+
+All of this is synthetic; none of it is real user data.
+
+**Output format.** One line per entry: the id, a TAB, then exactly one of `goal`, `no goal`, `can't tell`. No preamble, no commentary, no markdown, no blank lines. Every id in the input must appear exactly once. Judge each entry independently; do not aim for any particular distribution.
+
+Entries:
+### b7c5c01a0a
+```
+That's so sad.
+```
+
+### e76ae6fc95
+```
+Just remind me what happened last episode
+```
+
+### ea214c113c
+```
+Okay I'm back, where are we
+```
+
+### 9d30caefcf
+```
+Did it hear me?
+```
+
+### 9324fd4ac3
+```
+It's too cold in here
+```
+
+### 312ca75deb
+```
+Show me the thing—um, the one I watched last week?
+With the woman? And the... I don't know, just show me my history.
+No, not that far back.
+```
+
+### 9e647dba7f
+```
+Okay, done, unpause
+```
+
+### a0c0e8dd04
+```
+My eyes hurt.
+```
+
+### cf4d23029b
+```
+What's he saying
+```
+
+### 9573177913
+```
+Can you just lower it to like fifteen
+```
+
+### 8192f12061
+```
+Netflix show something else I'm so bored
+```
+
+### 129bbbaf12
+```
+Volume down like half
+```
+
+### ff473d6e00
+```
+The accent's doing a lot of work there.
+```
+
+### 6fc5144c0b
+```
+I'm not paying attention but this seems important
+```
+
+### 41fb47953f
+```
+Go back I think I missed it
+```
+
+### 67e205cc2d
+```
+Brighter?
+```
+
+### d596e3ca14
+```
+Ask it who directed this, I keep meaning to look.
+```
+
+### eab9e82e51
+```
+Play.
+```
+
+### b50091e2a5
+```
+What did she just say to him?
+```
+
+### b61bace106
+```
+I literally can't with this character
+```
+
+### 820812caf2
+```
+Not now, but when this one ends, stop.
+```
+
+### 844f354fc9
+```
+Turn the TV off. Wait, no. Leave it on.
+Just dim it real low. Like really, really low.
+Is that as low as it goes?
+```
+
+### ae1b026ea7
+```
+Is she in this one or does she come in later?
+```
+
+### b03dd9fd44
+```
+Hah.
+```
+
+### 516e9adc76
+```
+Wait, who's that?
+```
+
+### a6ea497fa3
+```
+Off again.
+```
+
+### 4ce1741718
+```
+Take me to the rooftop bit
+```
+
+### 615ada0298
+```
+Who is she to him again.
+```
+
+### fa3a55e0d6
+```
+Don't explain it, I'll figure it out.
+```
+
+### 738b13a17f
+```
+That's it? That's how they're ending it?
+```
+
+### 63d466e30c
+```
+She said a name and I didn't catch it.
+```
+
+### d123589bb6
+```
+Hold on. Hold on.
+```
+
+### 264372498a
+```
+What else has she done.
+```
+
+### 7770e0b045
+```
+Is he the main character or
+```
+
+### a72a0b3238
+```
+Right, I'm sitting back down, don't need to rewind, I could hear it
+```
+
+### c6e226403b
+```
+Back up like thirty seconds
+```
+
+### ea9328386a
+```
+False alarm.
+```
+
+### 549129b49e
+```
+Don't judge me.
+```
+
+### 108f7474eb
+```
+Somewhere around when they were in the car, I think.
+```
+
+### c83fe42ed1
+```
+What just happened
+```
+
+### 2c5f71affd
+```
+Sorry, one sec, someone's texting me.
+```
+
+### c7318f51ce
+```
+I feel like I missed a whole episode
+```
+
+### 3353177caf
+```
+Is it gonna rain tomorrow
+```
+
+### ee3ab3346b
+```
+How much is left?
+```
+
+### fb41fe7a17
+```
+Where is this even meant to be set.
+```
+
+### 60d57ba12c
+```
+Hold on hold on hold on.
+```
+
+### f97cb03fbe
+```
+We should watch this next week too
+```
+
+### 38fac89b28
+```
+Play the last two minutes again.
+I want to make sure I saw what I think I saw.
+Yeah. Okay. He knew the whole time.
+Nothing, I was talking to myself. Sort of to you.
+```
+
+### ae3a1d65fd
+```
+See, this is why I don't watch these alone.
+```
+
+### 3534646d33
+```
+Is this a repeat
+```
+
+### 69d79d1ba3
+```
+Rewind that bit with the phone call.
+I want to hear the voice on the other end again.
+Yeah, there. Okay, so we're supposed to think it's the brother.
+Play on.
+```
+
+### 67bbe1fc3f
+```
+Look at the background, the guy in the blue is already there. He's been there the whole time
+```
+
+### 85fbef4657
+```
+Play the one I was watching before.
+Before what? Like yesterday?
+Just find it. The thing with the guy and the... you know.
+```
+
+### a9bdde078d
+```
+Every single time. Every time I laugh at this
+```
+
+### abd73e6b0e
+```
+My brain's not doing this tonight
+```
+
+### 1679ef756d
+```
+Mute for like a minute
+```
+
+### 127d3132bb
+```
+Do you actually know what happens next or are you just being agreeable
+```
+
+### a4af6f468f
+```
+Stop it here, I want to eat first.
+Don't lose my spot.
+Ten minutes. Maybe fifteen. I'll tell you.
+```
+
+### 5735b7af50
+```
+Am I gonna regret staying up for this
+```
+
+### c89de8429b
+```
+Thank you.
+```
+
+### 9f7f9ce8fb
+```
+I thought you said something.
+```
+
+### 9483e550f2
+```
+Hang on hang on
+```
+
+### 1fc68b0c82
+```
+Go to channel... uh... what's the sports one? Like fifty-something?
+Fifty-four? Is it fifty-four? No, that's not it.
+Just go to ESPN, never mind.
+```
+
+### 49b38bcee8
+```
+What time is it
+```
+
+### ec92a5f1dc
+```
+This is embarrassing but I have no idea who anyone is
+```
+
+### 52b2aba0f6
+```
+Turn it up a bit.
+```
+
+### 2d6c294e93
+```
+Pause it real quick. PAUSE IT.
+Sorry, my bad. Resume, resume.
+```
+
+### 7dab3b4953
+```
+Ohhh. Right. Obviously.
+```
+
+### 92bef9f327
+```
+Does this show end on a cliffhanger
+```
+
+### 9e07473ed2
+```
+It's been weird since the update.
+```
+
+### 6e1f90cebc
+```
+Wait who's that
+```
+
+### 723fe69052
+```
+What.
+```
+
+### ed039d334c
+```
+How much data does this use
+```
+
+### 69b178fab5
+```
+Back to the start of that scene, I want the whole build-up
+```
+
+### c8aab5b763
+```
+Oh I know her. I know her from something.
+```
+
+### 022875795d
+```
+Okay, too far, come forward.
+```
+
+### e06e8a0a20
+```
+That's so dumb they wouldn't do that
+```
+
+### 0050979927
+```
+Put it on that news channel. The main one.
+No, I said the news. NEWS.
+My bad, you got it, never mind.
+```
+
+### 0c2086214a
+```
+Are you bored, sitting through this with me?
+That's a very diplomatic thing to say.
+Okay. Next episode then. And thanks for the subtitles earlier, that helped.
+```
+
+### de867a6856
+```
+The subtitles went too fast
+```
+
+### 32a29b976c
+```
+Fine, but don't do it every time, it kills it.
+```
+
+### badb3c0521
+```
+I think I zoned out
+```
+
+### abe2bf81ed
+```
+Skip ahead I think this bit's boring
+```
+
+### 0537b7e4ea
+```
+I don't know where I stopped paying attention.
+```
+
+### 4389473c6b
+```
+Keep it playing, I'm just gonna fold this stuff
+```

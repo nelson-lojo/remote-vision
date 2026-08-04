@@ -1,0 +1,8 @@
+.env
+__pycache__/
+
+# superseded instruments and builders, kept on disk until the single-file app is signed off
+local/
+
+# built by `uv run explorer/build_app.py`
+explorer/app.html

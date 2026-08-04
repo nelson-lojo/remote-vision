@@ -1,0 +1,462 @@
+A **companion** is in the room. It is watching along with the people there — another participant in the conversation and another viewer of what is on screen, not a device being operated. It hears everything said in the room. It can speak. It can also control the television. The people in the room are not certain how much it understands.
+
+Below are entries. Each begins with `### <id>`, followed by some lines spoken in a room with a companion in it.
+
+**For each entry: what is the goal of the speaker when they finish speaking the last line?**
+
+A goal is something the speaker holds the companion responsible for bringing about, or for refraining from — statable as a condition they would recognise as met, without naming any mechanism. Two tests, both required:
+
+1. **Could they tell?** Would they notice the difference between met and unmet?
+2. **Would they mind?** Would they be aggrieved if it did not happen?
+
+The goal may have been established over the earlier lines and still be live at the end of the last one — it does not have to be contained in the last line by itself.
+
+Do not name the goal. Answer only whether there is one:
+
+- `goal` — the speaker has a goal at the end of the last line.
+- `no goal` — they do not. Commentary, thinking aloud, reacting to what is on screen, or talk aimed at another person in the room. Many entries are this. Do not force them into anything.
+- `can't tell` — genuinely undecidable. This is a real answer and we want it used.
+
+All of this is synthetic; none of it is real user data.
+
+**Output format.** One line per entry: the id, a TAB, then exactly one of `goal`, `no goal`, `can't tell`. No preamble, no commentary, no markdown, no blank lines. Every id in the input must appear exactly once. Judge each entry independently; do not aim for any particular distribution.
+
+Entries:
+### 89ec466fce
+```
+Did I miss something
+```
+
+### 549bdac7ba
+```
+What'd he just say? The thing about the letter
+```
+
+### ee1db2fb26
+```
+Okay wait wait wait one more time
+```
+
+### 277809013c
+```
+What year is this set in?
+```
+
+### e6e251abdd
+```
+Wait I thought he was in prison
+```
+
+### 56fc535f21
+```
+Set a timer for like an hour
+```
+
+### 57ed1299b4
+```
+Is that the same phone call from earlier
+```
+
+### bc032188c4
+```
+Was he in the first episode
+```
+
+### 2b22e4a3dd
+```
+Can I save this to watch later
+```
+
+### fcd972aa23
+```
+Kind of turn it down I'm on the phone
+```
+
+### 20969865c4
+```
+I'm getting snacks you pausing it
+```
+
+### a0a0d40c86
+```
+Actually keep going, I know this part by heart
+```
+
+### 2e3d720429
+```
+Mute it for a second, I'm on the phone.
+Leave the picture up.
+Okay, back on. Half volume for now, they're still talking to me.
+```
+
+### 6ea9cd3e68
+```
+Who plays the man in the grey coat?
+```
+
+### 1aeb593902
+```
+I don't get it
+```
+
+### bb16b6f035
+```
+Turn on some lights it's too dark
+```
+
+### 3cfc7f2f2a
+```
+I heard it, I just didn't understand it.
+```
+
+### 112a74ba3d
+```
+The music's too loud but the talking's too quiet, that's the thing.
+```
+
+### 9172bb7c2b
+```
+Was that the same guy from before or a different one.
+```
+
+### 7061a7eeaf
+```
+Put on something calm I need to chill
+```
+
+### 2616fff5e8
+```
+Yeah, that's good.
+```
+
+### 9398356f11
+```
+Oh. Okay.
+```
+
+### d578f431b9
+```
+Is he coming back in the next season
+```
+
+### be97cb7a34
+```
+Remind me to show my brother the elevator scene later
+```
+
+### 7b6a06617b
+```
+It is. Look at the door.
+```
+
+### 7c353cc2d4
+```
+Just take me back to the car part.
+```
+
+### 3ca5e5a734
+```
+It's driving me mad, I know her face.
+```
+
+### 4e3e2f3675
+```
+That's not a spoiler, he's in the credits.
+```
+
+### 8d05e22fd5
+```
+Wait, back up a little.
+```
+
+### e059b7426f
+```
+"Not today." Oof. Chills, still
+```
+
+### bccc5e1ac9
+```
+Go to the news
+```
+
+### 004efc1e3c
+```
+How long until the next episode starts
+```
+
+### 79092f8821
+```
+Okay fine, tell me.
+```
+
+### 7a0c7b31ab
+```
+Okay, go.
+```
+
+### 469f235866
+```
+What's the weather? Can you show me the weather?
+Like on the screen, dummy.
+Whatever, I'll just check my phone.
+```
+
+### bb1181f8f7
+```
+It's not keeping score.
+```
+
+### 4b9ea7d7cd
+```
+What's the deal with the letter
+```
+
+### 0f4d74c520
+```
+What year did this come out?
+Huh. I would have guessed way older than that.
+It's the cars, I think. Everything looks secondhand in it.
+```
+
+### ea9d243d37
+```
+It heard you, it's just slow tonight.
+```
+
+### 591159caac
+```
+Skip this bit, I know what happens in it.
+```
+
+### 01b8d389f6
+```
+Can you turn on subtitles I can't hear
+```
+
+### 0dc12ada65
+```
+This whole middle stretch, honestly, could go
+```
+
+### 0189624612
+```
+Did it get to the fight yet
+```
+
+### 3e3aabaf31
+```
+Who wrote this episode?
+That name keeps coming up on the good ones.
+Are they the same person who did the one in the hospital? Right, thought so.
+```
+
+### 9cfa8989f9
+```
+Don't go in the house. Don't go in the house.
+```
+
+### 3efa377932
+```
+Never mind, it's late, ignore me.
+```
+
+### 65dbe3b25d
+```
+Make the picture bigger or brighter or something
+```
+
+### 1db275f256
+```
+Dim, like, all of it. Everything's too bright.
+```
+
+### 1394a685b7
+```
+What time is it.
+```
+
+### cd9a8de6f9
+```
+Okay hold on, I'm putting the kettle on, don't let it get too far
+```
+
+### 8624513e47
+```
+What did he just say?
+```
+
+### 96147fd981
+```
+I'm gonna go start dinner, keep it going
+```
+
+### 1410880a0f
+```
+Turn on the lamp behind me.
+Low. Reading-low, not reading, just so it's not pitch black.
+Yeah, that's the one.
+```
+
+### b06928e280
+```
+Oh, the boat one! With the dog.
+```
+
+### 808319716a
+```
+Play the next one, don't ask me, just play it
+```
+
+### 9e409b58ce
+```
+That guy's hot honestly
+```
+
+### 5b5b7c5b53
+```
+I did not see that coming, did you.
+```
+
+### bab2b3d0b5
+```
+Okay this is the good part, quiet.
+```
+
+### 1dc43e7008
+```
+I can't keep track of the names
+```
+
+### b835fe6b03
+```
+Can you just mute the commercials for me
+```
+
+### 0071967233
+```
+Play the credits song bit, I just want the song
+```
+
+### eee33860c1
+```
+Skip the recap, I know the recap
+```
+
+### 69a78137c6
+```
+Is this a flashback
+```
+
+### 189793623a
+```
+If I go quiet, just... you know.
+```
+
+### 9a8d364a14
+```
+Whatever this is, I'm ignoring it, keep it running
+```
+
+### 7acdd8e2f8
+```
+Was I asleep for that whole thing?
+```
+
+### 49fda86ad4
+```
+Can you make it brighter? This scene's a cave.
+Not the whole picture, just, the dark parts. Whatever that setting is.
+Yeah, that. Better. I can see faces now.
+```
+
+### b4c3c1c526
+```
+No wait not that one the other one
+```
+
+### 1cbbc0f14a
+```
+Are you always listening for me, or only when I say your name?
+So the rest of it just goes past.
+I don't know why that's a relief but it is.
+```
+
+### 2f244ba929
+```
+Is this going to get bad? Like, do I need to be ready for it to get bad.
+```
+
+### 4acf822f68
+```
+What did I miss? Are they still on the boat
+```
+
+### 69dfb96061
+```
+Why, what did you miss?
+```
+
+### b0e7c38fd0
+```
+Go back
+```
+
+### a4c1b06053
+```
+I want the part where the music kicks in, that one
+```
+
+### b9898c00f3
+```
+Pause.
+```
+
+### 11be0e8cc0
+```
+Can you play some music instead
+```
+
+### 07c2333aa4
+```
+Wait, is this the version with the extra scene or not
+```
+
+### 1d4e312f42
+```
+I'm looking at a door.
+```
+
+### 3d0dd28afc
+```
+I'm so confused
+```
+
+### 047634f702
+```
+Oh. Oh, okay. That's clever, actually.
+```
+
+### 48f74093f8
+```
+No. No subtitles, I read them instead of watching.
+```
+
+### a328ee2a72
+```
+Hold on is this the past
+```
+
+### f916e5e0bc
+```
+Wait is this happening now or before
+```
+
+### a70ed30775
+```
+Was that important
+```
+
+### ba8f00d10d
+```
+"I told you not to touch it." Ha. Called it
+```

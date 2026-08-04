@@ -1,0 +1,470 @@
+A **companion** is in the room. It is watching along with the people there — another participant in the conversation and another viewer of what is on screen, not a device being operated. It hears everything said in the room. It can speak. It can also control the television. The people in the room are not certain how much it understands.
+
+Below are entries. Each begins with `### <id>`, followed by some lines spoken in a room with a companion in it.
+
+**For each entry: what is the goal of the speaker when they finish speaking the last line?**
+
+A goal is something the speaker holds the companion responsible for bringing about, or for refraining from — statable as a condition they would recognise as met, without naming any mechanism. Two tests, both required:
+
+1. **Could they tell?** Would they notice the difference between met and unmet?
+2. **Would they mind?** Would they be aggrieved if it did not happen?
+
+The goal may have been established over the earlier lines and still be live at the end of the last one — it does not have to be contained in the last line by itself.
+
+Do not name the goal. Answer only whether there is one:
+
+- `goal` — the speaker has a goal at the end of the last line.
+- `no goal` — they do not. Commentary, thinking aloud, reacting to what is on screen, or talk aimed at another person in the room. Many entries are this. Do not force them into anything.
+- `can't tell` — genuinely undecidable. This is a real answer and we want it used.
+
+All of this is synthetic; none of it is real user data.
+
+**Output format.** One line per entry: the id, a TAB, then exactly one of `goal`, `no goal`, `can't tell`. No preamble, no commentary, no markdown, no blank lines. Every id in the input must appear exactly once. Judge each entry independently; do not aim for any particular distribution.
+
+Entries:
+### 0763cc903f
+```
+Again.
+```
+
+### c1cb9a3f5d
+```
+Put it on something relaxing. Like, background stuff.
+I don't know, like nature sounds or lo-fi or—whatever you think.
+Not that. Literally anything but that.
+```
+
+### 0f37ef8eb0
+```
+Nineteen seventy-something, the cars are all wrong for later.
+```
+
+### a0cdd9952f
+```
+Did you see that did you see it
+```
+
+### ff60652cc8
+```
+I should not be starting a second half at this hour.
+```
+
+### 9a21b46be9
+```
+What did that last line say
+```
+
+### c6db2724ff
+```
+I wasn't watching for a second
+```
+
+### 17ada76bde
+```
+Subtitles.
+```
+
+### 195e366c2b
+```
+Alright go
+```
+
+### 7a059552f5
+```
+Right, where were we.
+```
+
+### 1a879b37e0
+```
+Wake me up when it gets good
+```
+
+### e51e1e7850
+```
+Turn the subtitles off now, they're gone from the boat scene.
+Actually keep them. It's easier.
+I thought they'd bother me and they don't.
+```
+
+### ae54023a1a
+```
+Sorry, I think I closed my eyes for a second.
+```
+
+### 17a617a5e3
+```
+This is so good I can't even
+```
+
+### efddf44ffa
+```
+Did that just answer the thing from before
+```
+
+### 8dc64673aa
+```
+Turn off the subtitles
+```
+
+### d08ffcb3a3
+```
+Leave it right there, I'll come back to it.
+```
+
+### 0c7e989798
+```
+I hate this I'm switching channels
+```
+
+### fd00958a8a
+```
+No, not that far — back a little.
+```
+
+### 8c938bd76f
+```
+That doesn't make sense to me
+```
+
+### 8658379da2
+```
+Go back. No, further back.
+FURTHER. Why do you keep stopping?
+Okay, yeah, that one, that's it.
+```
+
+### 932c0bc073
+```
+What was his name again the older one
+```
+
+### 5ae82cf07d
+```
+Can you make it brighter? Like, really bright.
+No, that's too bright now.
+Actually, can you go back to how it was?
+```
+
+### 247971de0e
+```
+Okay this is the last one, for real.
+```
+
+### ce343b5293
+```
+Actually no, take them off, they're covering her face.
+```
+
+### 587ac93225
+```
+Now it's shouting, that's different.
+```
+
+### 0ffa4672ea
+```
+Did we skip something
+```
+
+### 2852d1714a
+```
+Skip the intro.
+And if there's a recap after it, skip that too.
+No, wait, play the recap. I forgot half of last week.
+```
+
+### 778f7d3ce2
+```
+Don't say anything, don't say anything, this is the bit.
+```
+
+### a8cd4bc79b
+```
+Is that the same guy from the boat
+```
+
+### 278f8439db
+```
+Play that show. You know, the one with the guy.
+No, not that one. The other guy.
+Ugh, never mind, just play Netflix.
+```
+
+### e6fd3e011b
+```
+Resume.
+```
+
+### 2e202a1fb6
+```
+Fine. But when he gets in the car you'll see I was right.
+```
+
+### f6304758a7
+```
+Go back like five minutes I missed what he said
+```
+
+### d1aefca843
+```
+Can you record this? Or like, add it to my list so I remember?
+What do you mean you can't remember it?
+Okay, just... lower the volume and I'll figure it out myself.
+```
+
+### 423f379c34
+```
+It's nice having somebody in here.
+```
+
+### 99d5311bba
+```
+Turn it up two.
+```
+
+### 46b3d7eb09
+```
+Up two.
+```
+
+### 08dd2a3ab3
+```
+Is that the same guy from the beginning?
+```
+
+### d2a11da0f4
+```
+Is that the brother
+```
+
+### eb5c6b35fa
+```
+Nope, still can't place it.
+```
+
+### 8a828a6e33
+```
+I know I don't have to.
+```
+
+### 9c7d5dbe44
+```
+Rewind a little I was looking at my phone
+```
+
+### f6d903b960
+```
+There. See. Car.
+```
+
+### e0af2dad5c
+```
+No wait that was the one I wanted
+```
+
+### a58f1fb556
+```
+What do you even see, when it's on. Do you see it, or —
+```
+
+### 607ebd83a7
+```
+She's gonna slam the door. Slam. There it is
+```
+
+### 07d7bab6b9
+```
+Turn off the subtitles they're spoiling it
+```
+
+### 2a408506e2
+```
+Did he die? Is he dead?
+```
+
+### 6210097632
+```
+Skip the credits please
+```
+
+### 976fde7fac
+```
+Don't need the flashback, jump past it
+```
+
+### 7a0cb69e4a
+```
+Go to the one where they're all in the kitchen arguing
+```
+
+### 422c7e45ef
+```
+Shh, I want to hear this part.
+```
+
+### 3420051af9
+```
+Don't let it keep going if I go out.
+```
+
+### b4a511ac6c
+```
+Skip ahead a bit, this whole part with the sister is a slog
+```
+
+### e58681b062
+```
+How many episodes are there left
+```
+
+### 01680c639c
+```
+Switch to—oh, hold on—HOLD ON. Sorry. Can you replay that last part?
+Just the last like ten seconds.
+Okay, I'll tell you what I'm gonna need you to—okay, go.
+```
+
+### ee2c018ae1
+```
+Is this the series finale or
+```
+
+### 0728a771c5
+```
+Make it brighter
+```
+
+### 8b4cae4bef
+```
+Ha! No way.
+```
+
+### c19a1b4aad
+```
+Can you explain what's going on right now
+```
+
+### c497d5ba77
+```
+I'd have called the police in the first five minutes.
+```
+
+### 9a4b4a4821
+```
+What else has he been in?
+```
+
+### b697af76ea
+```
+Show me what's coming up this weekend
+```
+
+### b067947cb1
+```
+You can stay on, I don't mind.
+```
+
+### 91621520e4
+```
+Ugh. Don't tell me that.
+```
+
+### c83d481932
+```
+"It was never about the money." See, told you
+```
+
+### fa47758c96
+```
+No, don't answer that, I don't want to know.
+```
+
+### 41c72fb2e0
+```
+"Same time next week." Perfect. Perfect ending, every time
+```
+
+### fe990e68ee
+```
+Okay play it
+```
+
+### a8bee592e2
+```
+Twenty-two minutes.
+```
+
+### 2c36c0eb68
+```
+What's this show about
+```
+
+### a3998e83ec
+```
+My tea's gone cold, that's on me
+```
+
+### e415d0cc9e
+```
+Save this spot, I want to show it to Dani tomorrow
+```
+
+### 42a835fa9e
+```
+What's the temperature outside
+```
+
+### 01000dbbec
+```
+Can you... do that thing where it shows everything I haven't watched?
+Like my watchlist or whatever.
+Wait, I didn't add that. Delete that one.
+```
+
+### 80652c66aa
+```
+Volume down one. This bit's shouty.
+```
+
+### 2b7c201f61
+```
+Can you make subtitles? And make them bigger?
+BIGGER. Like, why are you not understanding me?
+Never mind, I'll adjust it manually.
+```
+
+### c93f9ba2c3
+```
+Is anyone else here to watch this
+```
+
+### 868cb2c3f0
+```
+Why is no one talking about this scene
+```
+
+### 7ee22f0100
+```
+Skip to the last five minutes, that's all I want tonight
+```
+
+### 909cc51052
+```
+What's the song in this scene?
+Can you write that down somewhere I'll find it later?
+The list is fine. Thanks.
+```
+
+### f6ba79a723
+```
+She doesn't know yet. Oh she has no idea
+```
+
+### a45ff13fcf
+```
+Who's the director
+```
+
+### a3700f1888
+```
+He's the brother.
+```

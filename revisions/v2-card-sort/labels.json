@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "version": 2,
+  "name": "adjudication",
+  "date": "2026-08-02",
+  "instrument": "chat review, thread visible",
+  "what": "13 entries the open-coding pass had given two labels, plus 8 content-discovery entries refined to a single label. Resolved a bifurcation where two tables (replace + append) disagreed about the same entries.",
+  "supersedes": 1,
+  "n": 19
+ },
+ "labels": {
+  "ec128acab7": "actor identification",
+  "46b3d7eb09": "adjust volume",
+  "e0af2dad5c": "content discovery",
+  "7a0cb69e4a": "timeline nav",
+  "e415d0cc9e": "scheduled external mutation",
+  "0071967233": "timeline nav",
+  "3c2400a42e": "external mutation",
+  "ba04673785": "adjust device setting",
+  "9573177913": "adjust volume",
+  "8192f12061": "content discovery",
+  "1679ef756d": "adjust volume",
+  "084068dd15": "scheduled player/meta nav",
+  "1f10fa44e6": "actor identification",
+  "108ee2fe8c": "content discovery",
+  "b697af76ea": "content discovery",
+  "b4c3c1c526": "content discovery",
+  "45bb3c4aa1": "content discovery",
+  "e890a7147f": "content discovery",
+  "7061a7eeaf": "content discovery"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "meta": {
+  "version": 2,
+  "artifact": "codebook",
+  "codebook": "v1",
+  "date": "2026-08-02",
+  "n_leaves": 26,
+  "note": "The codebook as it stood after the card sort: conditions exactly as coded, no strikes, no renames. This is what the apply-v1 rater run was given. Round 2 derived it at runtime; materialised here so the run is reproducible."
+ },
+ "categories": [
+  "Avoid doing something",
+  "Companion-ness",
+  "Mutate watching experience",
+  "Navigation",
+  "Question while watching"
+ ],
+ "leaves": [
+  {
+   "name": "don't mutate tv",
+   "category": "Avoid doing something",
+   "condition": "The user sees no mutation on the screen for the prescribed period",
+   "tv": false,
+   "info": false
+  },
+  {
+   "name": "shut up",
+   "category": "Avoid doing something",
+   "condition": "Rumi DOES NOT say something at a time for a duration.",
+   "tv": false,
+   "info": false
+  },
+  {
+   "name": "embodiment/perception query",
+   "category": "Companion-ness",
+   "condition": "The user gets evidence that Rumi has a body through nuanced evidence",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "external mutation",
+   "category": "Companion-ness",
+   "condition": "The desired change in an external system is met (window blinds down, smart lights on/off)",
+   "tv": false,
+   "info": false
+  },
+  {
+   "name": "invitation to perception",
+   "category": "Companion-ness",
+   "condition": "The user receives proof that Rumi has perceived the thing they want Rumi to perceive",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "rumi capabilities query",
+   "category": "Companion-ness",
+   "condition": "The user learns whether rumi has the desired user-facing affordance",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "scheduled external mutation",
+   "category": "Companion-ness",
+   "condition": "The user's desired action external to the TV occurs at the desired time",
+   "tv": false,
+   "info": false
+  },
+  {
+   "name": "speech style",
+   "category": "Companion-ness",
+   "condition": "Rumi's spoken audio is in a desired style (voice/diction/syntax/etc)",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "viewpoint query",
+   "category": "Companion-ness",
+   "condition": "The user hears a viewpoint that a hypothetical Rumi viewer might think",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "adjust brightness (adjust device setting)",
+   "category": "Mutate watching experience",
+   "condition": "The TV is adjusted to be the right brightness",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "adjust device setting",
+   "category": "Mutate watching experience",
+   "condition": "The user's desired device property is set",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "adjust volume",
+   "category": "Mutate watching experience",
+   "condition": "The desired loudness is achieved",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "subtitles setting (player state edit)",
+   "category": "Mutate watching experience",
+   "condition": "The subtitles setting is set as the user desired (language, on/off, original/non-original)",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "content discovery",
+   "category": "Navigation",
+   "condition": "The user learns about a desired film / piece of content while not watching it",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "cross-device nav",
+   "category": "Navigation",
+   "condition": "The action desired is taken on a different device on their TV (e.g. vcr/xbox/pc)",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "meta nav",
+   "category": "Navigation",
+   "condition": "the user navigates to a desired something outside of the player (e.g. a search screen, synopsis, etc)",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "scheduled player mutation",
+   "category": "Navigation",
+   "condition": "The player enters a desired state at the desired point in the future",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "scheduled player/meta nav",
+   "category": "Navigation",
+   "condition": "The player navigation (e.g. resume, \"are you still there?\") desired is taken at the desired condition",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "timeline nav",
+   "category": "Navigation",
+   "condition": "The player reaches a desired point in the timeline",
+   "tv": true,
+   "info": false
+  },
+  {
+   "name": "actor identification",
+   "category": "Question while watching",
+   "condition": "the viewer learns who is the actor behind a character on screen",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "film level factual query",
+   "category": "Question while watching",
+   "condition": "The user knows a fact about the film as a whole (e.g. production date, box office revenue, casting)",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "immediate factual question",
+   "category": "Question while watching",
+   "condition": "The user knows something asked about the immediate scene/shot/line/sound.",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "out-of-film factual question",
+   "category": "Question while watching",
+   "condition": "The user learns the desired fact that's not based in or about the film",
+   "tv": false,
+   "info": false
+  },
+  {
+   "name": "player info",
+   "category": "Question while watching",
+   "condition": "The user knows the correct state of the player (e.g. subtitles language, timeline state, dub language, dub original, streamer platform)",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "recap or explanation",
+   "category": "Question while watching",
+   "condition": "The user receives sufficient information to sensemake the current point in the story + to continue watching",
+   "tv": false,
+   "info": true
+  },
+  {
+   "name": "story factual query",
+   "category": "Question while watching",
+   "condition": "The user learns a desired fact about the story",
+   "tv": false,
+   "info": true
+  }
+ ]
+}

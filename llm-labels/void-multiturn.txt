@@ -1,0 +1,59 @@
+# Excluded from agreement testing: multi-line cards.
+# The tagger presented the whole exchange, so the human answered 'is there a
+# goal anywhere in this block', not 'what is the goal at the last line'.
+
+c2e5687379	in-session-exchanges:3	goal	actor identification
+e0f2ff26fd	in-session-exchanges:14	nogoal	
+16a5a23542	in-session-exchanges:1	goal	timeline nav
+114b13e7ed	unanchored-transcripts:1	goal	adjust volume
+e32874f83b	in-session-exchanges:25	goal	film level factual query
+affc9f8bd5	unanchored-transcripts:6	goal	cross-device nav
+dccf3c1366	in-session-exchanges:4	goal	subtitles setting (player state edit)
+c284a1043e	in-session-exchanges:13	goal	embodiment/perception query
+5cffc7ab2a	unanchored-transcripts:14	goal	cross-device nav+meta nav
+f077b79de2	unanchored-transcripts:8	goal	adjust volume
+9f686e2317	in-session-exchanges:5	goal	scheduled player/meta nav+film level factual query
+f6ab21b43f	unanchored-transcripts:9	goal	timeline nav
+c1cb9a3f5d	unanchored-transcripts:24	goal	content discovery
+e51e1e7850	in-session-exchanges:28	goal	subtitles setting (player state edit)
+8658379da2	unanchored-transcripts:16	goal	timeline nav
+5ae82cf07d	unanchored-transcripts:3	goal	adjust brightness (adjust device setting)
+2852d1714a	in-session-exchanges:9	goal	timeline nav
+278f8439db	unanchored-transcripts:2	goal	meta nav
+d1aefca843	unanchored-transcripts:25	goal	adjust volume+scheduled external mutation
+01680c639c	unanchored-transcripts:22	goal	timeline nav
+01000dbbec	unanchored-transcripts:17	goal	meta nav
+2b7c201f61	unanchored-transcripts:13	goal	subtitles setting (player state edit)
+909cc51052	in-session-exchanges:16	goal	out-of-film factual question
+2e3d720429	in-session-exchanges:19	goal	adjust volume
+469f235866	unanchored-transcripts:21	goal	out-of-film factual question+rumi capabilities query
+0f4d74c520	in-session-exchanges:7	goal	film level factual query
+3e3aabaf31	in-session-exchanges:27	goal	film level factual query+out-of-film factual question
+1410880a0f	in-session-exchanges:17	goal	external mutation
+49fda86ad4	in-session-exchanges:8	goal	adjust brightness (adjust device setting)
+1cbbc0f14a	in-session-exchanges:18	goal	embodiment/perception query
+40464cec89	in-session-exchanges:6	goal	timeline nav
+7a9a230353	unanchored-transcripts:18	goal	cross-device nav
+295c4c9e25	unanchored-transcripts:15	goal	content discovery
+f8181326cf	unanchored-transcripts:20	goal	adjust device setting
+689e2b4a54	in-session-exchanges:24	goal	adjust volume
+589d66c9fc	in-session-exchanges:15	goal	meta nav+out-of-film factual question
+63698fb5cb	in-session-exchanges:21	goal	timeline nav
+312ca75deb	unanchored-transcripts:5	goal	content discovery
+844f354fc9	unanchored-transcripts:11	goal	adjust brightness (adjust device setting)
+38fac89b28	in-session-exchanges:29	goal	timeline nav
+69d79d1ba3	in-session-exchanges:12	goal	timeline nav
+85fbef4657	unanchored-transcripts:12	goal	content discovery
+a4af6f468f	in-session-exchanges:26	goal	timeline nav
+1fc68b0c82	unanchored-transcripts:7	goal	meta nav
+2d6c294e93	unanchored-transcripts:4	goal	timeline nav
+0050979927	unanchored-transcripts:19	goal	meta nav
+0c2086214a	in-session-exchanges:30	goal	viewpoint query
+ada138865a	in-session-exchanges:11	goal	actor identification
+0a5aa6f8d8	in-session-exchanges:2	goal	adjust volume
+46c76c260f	unanchored-transcripts:10	goal	timeline nav+external mutation+rumi capabilities query
+e4dc4f6243	in-session-exchanges:22	goal	content discovery
+178666dc2b	in-session-exchanges:23	goal	content discovery
+ed86064847	unanchored-transcripts:23	goal	adjust device setting
+619521f82f	in-session-exchanges:10	goal	rumi capabilities query
+2bc6ab7be3	in-session-exchanges:20	goal	viewpoint query
