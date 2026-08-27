@@ -17,9 +17,9 @@ way (see `tagger.html`, below).
 | # | instrument | asked | n | raw answers | produced |
 |---|---|---|---|---|---|
 | I1 | `local/standalone-apps/tagger.html` | goal presence + open-coded name, per unit, shuffled, blind to persona and thread | 505 | — | [`revisions/v1-open-coding/labels.json`](../revisions/v1-open-coding/labels.json) |
-| I5 | `local/router-review.html` r1 | which leaf is the goal of the last line? blind to label, binding, group | 101 | `local/answers-round1.json` | 6 generator fixes |
-| I6 | `local/router-review.html` r2 | same, targeted at r1's fixes | 72 | `local/answers2.json` | agent-neutrality finding; `can't tell` generator |
-| I7 | `local/router-review.html` r3 | same, matched vocative design | 24 | `local/answers3.json` | kinship 8/9; `CONTESTED` category |
+| I5 | `local/router-review.html` r1 | which leaf is the goal of the last line? blind to label, binding, group | 101 | [`reviews/router-review-r1.json`](../reviews/router-review-r1.json) | 6 generator fixes |
+| I6 | `local/router-review.html` r2 | same, targeted at r1's fixes | 72 | [`reviews/router-review-r2.json`](../reviews/router-review-r2.json) | agent-neutrality finding; `can't tell` generator |
+| I7 | `local/router-review.html` r3 | same, matched vocative design | 24 | [`reviews/router-review-r3.json`](../reviews/router-review-r3.json) | kinship 8/9; `CONTESTED` category |
 
 **I1 is not regenerable.** The tagger that produced label v1 exists only as a file on
 disk; the payload it was built from is gone. Every κ in `results.md` is against v1, so
@@ -43,7 +43,7 @@ did would be a category error.
 | I2 | `local/standalone-apps/taxonomy.html` | drag-drop card sort of 27 classes into author-named categories | [`revisions/v2-card-sort/grouping.json`](../revisions/v2-card-sort/grouping.json) |
 | I3 | `local/standalone-apps/traces.html` | read rater traces, relabel in place | `revisions/v3-trace-review` (45 revisions), `v4-split-review` (2) |
 | I4 | [`../explorer/`](../explorer/) `app.html` | the four tabs above consolidated (Tag / Sort / Traces / Data) | supersedes I1–I3 |
-| I8 | `local/surface-review.html` | which goal is this surface a way of naming? | `local/surfaces.json` |
+| I8 | `local/surface-review.html` | which goal is this surface a way of naming? | [`reviews/surface-pass.json`](../reviews/surface-pass.json) |
 
 **I8 is authoring, not measurement**, even though it looks like I5–I7 and shares their
 ergonomics. There is no ground truth to recover — a surface does not have a correct

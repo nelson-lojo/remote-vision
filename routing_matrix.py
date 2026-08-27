@@ -49,6 +49,10 @@ CASES = {c["id"]: c for c in fx["cases"]}
 
 def load(name):
     p = ROOT / "local" / "routed" / f"{name}.jsonl"
+    if not p.exists():
+        sys.exit(f"no router decisions at {p.relative_to(ROOT)}.\n"
+                 f"  routing costs API calls and its output is gitignored. To produce it:\n"
+                 f"    python3 router.py {name}      # needs AZURE_OPENAI_API_KEY / GEMINI_API_KEY")
     return {r["id"]: (r.get("goal") or UNPARSED)
             for r in (json.loads(l) for l in p.read_text().splitlines())}
 
@@ -109,6 +113,9 @@ def main():
     names = sys.argv[1:] or sorted(
         p.stem for p in (ROOT / "local" / "routed").glob("*.jsonl"))
     names = [n for n in names if not n.startswith("-")]
+    if not names:
+        sys.exit("no routers found in local/routed/. Run `python3 router.py <name>` first;\n"
+                 "  `python3 router.py` with no argument lists the available routers.")
     mats = {}
     print(f"# Routing confusion — goal discernment only, {len(CASES)} cases")
     print("  Routing is utterance -> goal. Binding, resolution and fulfilment are a")

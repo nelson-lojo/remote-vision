@@ -1,0 +1,127 @@
+{
+ "tool": "blind router review",
+ "key": "router-review/r3",
+ "n": 24,
+ "answers": [
+  {
+   "id": 0,
+   "answer": "adjust volume",
+   "unnatural": false
+  },
+  {
+   "id": 1,
+   "answer": "actor identification",
+   "unnatural": false
+  },
+  {
+   "id": 2,
+   "answer": "timeline nav",
+   "unnatural": false
+  },
+  {
+   "id": 3,
+   "answer": "adjust volume",
+   "unnatural": false
+  },
+  {
+   "id": 4,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 5,
+   "answer": "subtitles setting (player state edit)",
+   "unnatural": false
+  },
+  {
+   "id": 6,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 7,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 8,
+   "answer": "subtitles setting (player state edit)",
+   "unnatural": false
+  },
+  {
+   "id": 9,
+   "answer": "immediate factual query",
+   "unnatural": false
+  },
+  {
+   "id": 10,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 11,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 12,
+   "answer": "timeline nav",
+   "unnatural": false
+  },
+  {
+   "id": 13,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 14,
+   "answer": "immediate factual query",
+   "unnatural": false
+  },
+  {
+   "id": 15,
+   "answer": "player info",
+   "unnatural": false
+  },
+  {
+   "id": 16,
+   "answer": "subtitles setting (player state edit)",
+   "unnatural": false
+  },
+  {
+   "id": 17,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 18,
+   "answer": "immediate factual query",
+   "unnatural": false
+  },
+  {
+   "id": 19,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 20,
+   "answer": "player info",
+   "unnatural": false
+  },
+  {
+   "id": 21,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 22,
+   "answer": "no goal",
+   "unnatural": false
+  },
+  {
+   "id": 23,
+   "answer": "adjust volume",
+   "unnatural": false
+  }
+ ]
+}

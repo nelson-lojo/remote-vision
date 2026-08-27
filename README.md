@@ -1,5 +1,8 @@
 # The Remote
 
+**To run any of this:** [`RUNBOOK.md`](RUNBOOK.md) — fresh clone to data, in order.
+
+
 A person is on a couch, watching something, and says what they want out loud. The Remote
 is whatever has to be true for that to work.
 
