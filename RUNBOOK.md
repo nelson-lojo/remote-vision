@@ -68,9 +68,21 @@ the reviewer's restraint.
 
 ## 5. Score a completed review
 
+A review is scored against the answer key of the fixture it was taken on, so rebuild that
+fixture and its key before scoring. Generation is deterministic, so the case ids line up with
+answers recorded months earlier.
+
 ```
+uv run generate.py --fixture --world local/events/1026_Legion.json   # if not already done
+uv run build_review.py                                               # writes local/fixture-key.json
 uv run score_review.py reviews/router-review-r1.json
-uv run clean_surfaces.py                    # splits the surface pass into surfaces/patterns/notes
+```
+
+Round 2 and 3 were taken on different fixtures (`--round2`, `--round3`); rebuild the matching
+one before scoring those. For the surface pass:
+
+```
+cp reviews/surface-pass.json local/surfaces2.json && uv run clean_surfaces.py
 ```
 
 `score_review.py` scores the generator, not the person: a disagreement means the case is

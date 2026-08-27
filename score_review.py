@@ -38,6 +38,13 @@ ans_path = next((a for a in sys.argv[1:] if not a.startswith("-")), None)
 if not ans_path:
     sys.exit(__doc__)
 
+if not KEYF.exists():
+    sys.exit(f"no answer key at {KEYF.relative_to(ROOT)}.\n"
+             f"  A review is scored against the key of the fixture it was taken on, so\n"
+             f"  rebuild that fixture and its key first:\n"
+             f"    uv run generate.py --fixture --world local/events/1026_Legion.json\n"
+             f"    uv run build_review.py\n"
+             f"  Generation is deterministic, so the ids will line up with the answers.")
 key = {k["id"]: k for k in json.loads(KEYF.read_text())["key"]}
 answers = json.loads(pathlib.Path(ans_path).read_text())["answers"]
 
