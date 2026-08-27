@@ -43,10 +43,21 @@ if not ans_path:
 # and 2 became unreproducible. A frozen key is the only honest denominator.
 _m = re.search(r"-r(\d+)", ans_path) if (re := __import__("re")) else None
 if _m:
-    cand = sorted((ROOT / "reviews" / "keys").glob(f"r{_m.group(1)}-*.json"))
-    if cand:
+    n_ans = len(json.loads(pathlib.Path(ans_path).read_text())["answers"])
+    cand = [c for c in sorted((ROOT / "reviews" / "keys").glob(f"r{_m.group(1)}-*.json"))
+            if f"-n{n_ans}-" in c.name]
+    if len(cand) == 1:
         KEYF = cand[0]
         print(f"# key: {KEYF.relative_to(ROOT)} (frozen at build time)\n")
+    elif len(cand) > 1:
+        sys.exit(f"{len(cand)} frozen keys match round {_m.group(1)} at n={n_ans}:\n  "
+                 + "\n  ".join(str(c.relative_to(ROOT)) for c in cand)
+                 + "\nPass one explicitly; guessing would pick a denominator at random.")
+    else:
+        sys.exit(f"no frozen key for round {_m.group(1)} at n={n_ans}.\n"
+                 f"  This round predates key freezing, so its reported numbers cannot be\n"
+                 f"  reproduced — the generator changed on the strength of its own findings.\n"
+                 f"  See RUNBOOK.md 'Score a completed review'. Findings: methodology.md §6.")
 
 if not KEYF.exists():
     sys.exit(f"no answer key at {KEYF.relative_to(ROOT)}.\n"

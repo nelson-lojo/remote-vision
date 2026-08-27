@@ -1072,7 +1072,7 @@ def fixture(world_path):
         for ep, extra in rows:
             cases.append({**to_case(ep), "group": g, "diag": extra})
     (LOCAL / "fixture.json").write_text(json.dumps(
-        {"meta": {"n": total, "seed": SEED, "world": world_path,
+        {"meta": {"n": total, "round": "fixture", "seed": SEED, "world": world_path,
                   "groups": {g: len(v) for g, v in groups.items()},
                   "note": "expected label is `goal`; negatives carry goal='no goal' "
                           "and an empty binding. Seek gists are AD-derived text — "

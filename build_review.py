@@ -24,6 +24,7 @@ Outputs (all gitignored — the seek cases carry AD-derived text):
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import pathlib
 import random
@@ -65,30 +66,52 @@ for n, i in enumerate(order):
      "key": key}, indent=1) + "\n")
 
 # ── freeze a committable copy of the key ───────────────────────────────────
-# A review is only scorable against the key of the fixture it was TAKEN on, and the
+# A review is scorable only against the key of the fixture it was TAKEN on, and the
 # generator keeps improving — which is the point of running reviews. Rounds 1 and 2
-# were scored against keys that lived only in gitignored local/, and both were
-# overwritten by a later rebuild, so their reported numbers can no longer be
-# reproduced from this repo. Freezing the key next to the answers is what stops that
-# happening again.
+# were scored against keys that lived only in gitignored `local/`, and a later rebuild
+# overwrote both, so their reported numbers can no longer be reproduced here. Freezing
+# the key beside the answers is what stops that recurring.
 #
-# `diag.query` is the one field carrying audio-description-derived text, so it is
-# dropped; everything else is labels, groups, bindings and timecodes.
-FROZEN = ROOT / "reviews" / "keys"
-FROZEN.mkdir(parents=True, exist_ok=True)
-frozen = [{**k, "diag": {a: b for a, b in (k.get("diag") or {}).items()
-                         if a != "query"}} for k in key]
-stamp = f"r{ROUND}-n{len(key)}"
-(FROZEN / f"{stamp}.json").write_text(json.dumps(
-    {"meta": {"round": ROUND, "n": len(key), "shuffle_seed": SEED,
-              "generator_commit": __import__("subprocess").run(
-                  ["git", "rev-parse", "--short", "HEAD"], capture_output=True,
-                  text=True, cwd=ROOT).stdout.strip() or "unknown",
-              "note": "Frozen at build time. AD-derived `diag.query` removed. Score "
-                      "an answer file against THIS, not against a regenerated key."},
-     "key": frozen}, indent=1) + "\n")
-print(f"  froze reviews/keys/{stamp}.json  (generator "
-      f"{json.loads((FROZEN / f'{stamp}.json').read_text())['meta']['generator_commit']})")
+# Three properties, each earned by a specific way this went wrong:
+#   · numbered rounds only — the general `--fixture` has no round, and naming by round
+#     alone let it freeze itself as "r1", producing a plausible key for a round it was
+#     not the key of
+#   · content-addressed — the digest is over (case, expected label), so a key built
+#     from a different generator cannot occupy the same filename
+#   · write-once — a frozen key that can be overwritten is not frozen
+#
+# `diag.query` carries audio-description-derived text and is dropped; everything else
+# is labels, groups, bindings and timecodes.
+if str(ROUND).isdigit():
+    import hashlib
+    import subprocess
+
+    FROZEN = ROOT / "reviews" / "keys"
+    FROZEN.mkdir(parents=True, exist_ok=True)
+
+    frozen = [{**k, "diag": {a: b for a, b in (k.get("diag") or {}).items()
+                             if a != "query"}}
+              for k in key]
+    digest = hashlib.sha256(
+        json.dumps([(k["src_id"], k["expected"]) for k in key],
+                   sort_keys=True).encode()).hexdigest()[:8]
+    stamp = f"r{ROUND}-n{len(key)}-{digest}"
+    dest = FROZEN / f"{stamp}.json"
+
+    if dest.exists():
+        print(f"  key reviews/keys/{stamp}.json already frozen — left untouched")
+    else:
+        commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"],
+                                capture_output=True, text=True,
+                                cwd=ROOT).stdout.strip() or "unknown"
+        dest.write_text(json.dumps(
+            {"meta": {"round": ROUND, "n": len(key), "shuffle_seed": SEED,
+                      "generator_commit": commit,
+                      "note": "Frozen at build time. AD-derived `diag.query` removed. "
+                              "Score an answer file against THIS, never against a "
+                              "regenerated key."},
+             "key": frozen}, indent=1) + "\n")
+        print(f"  froze reviews/keys/{stamp}.json  (generator {commit})")
 
 HTML = """<meta charset="utf-8">
 <title>Blind router review</title>

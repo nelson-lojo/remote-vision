@@ -3,8 +3,8 @@
   "round": 3,
   "n": 24,
   "shuffle_seed": 20260812,
-  "generator_commit": "15f6539",
-  "note": "Frozen at build time. AD-derived `diag.query` removed. Score an answer file against THIS, not against a regenerated key."
+  "generator_commit": "4687d3e",
+  "note": "Frozen at build time. AD-derived `diag.query` removed. Score an answer file against THIS, not a regenerated key."
  },
  "key": [
   {
