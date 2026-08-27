@@ -38,6 +38,16 @@ ans_path = next((a for a in sys.argv[1:] if not a.startswith("-")), None)
 if not ans_path:
     sys.exit(__doc__)
 
+# Prefer a FROZEN key committed beside the answers. Scoring against a regenerated key
+# silently measures the current generator against old answers — which is how rounds 1
+# and 2 became unreproducible. A frozen key is the only honest denominator.
+_m = re.search(r"-r(\d+)", ans_path) if (re := __import__("re")) else None
+if _m:
+    cand = sorted((ROOT / "reviews" / "keys").glob(f"r{_m.group(1)}-*.json"))
+    if cand:
+        KEYF = cand[0]
+        print(f"# key: {KEYF.relative_to(ROOT)} (frozen at build time)\n")
+
 if not KEYF.exists():
     sys.exit(f"no answer key at {KEYF.relative_to(ROOT)}.\n"
              f"  A review is scored against the key of the fixture it was taken on, so\n"

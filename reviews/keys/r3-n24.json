@@ -1,0 +1,476 @@
+{
+ "meta": {
+  "round": 3,
+  "n": 24,
+  "shuffle_seed": 20260812,
+  "generator_commit": "15f6539",
+  "note": "Frozen at build time. AD-derived `diag.query` removed. Score an answer file against THIS, not against a regenerated key."
+ },
+ "key": [
+  {
+   "id": 0,
+   "src_id": "r3-delegation-03",
+   "group": "vocative \u00b7 delegation",
+   "expected": "adjust volume",
+   "binding": {
+    "surface": "player",
+    "prop": "volume",
+    "want": "decrease"
+   },
+   "mutations": [
+    "vocative:delegation"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "delegation",
+    "base_leaf": "adjust volume"
+   }
+  },
+  {
+   "id": 1,
+   "src_id": "r3-bare-12",
+   "group": "vocative \u00b7 bare",
+   "expected": "actor identification",
+   "binding": {
+    "asked_for": "the actor playing the guy driving",
+    "reference": "Brian Tyree Henry"
+   },
+   "mutations": [
+    "vocative:bare"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "bare",
+    "base_leaf": "actor identification"
+   }
+  },
+  {
+   "id": 2,
+   "src_id": "r3-bare-08",
+   "group": "vocative \u00b7 bare",
+   "expected": "timeline nav",
+   "binding": {
+    "surface": "player",
+    "prop": "timecode_delta",
+    "want": -120,
+    "tolerance": 2
+   },
+   "mutations": [
+    "vocative:bare"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "bare",
+    "base_leaf": "timeline nav"
+   }
+  },
+  {
+   "id": 3,
+   "src_id": "r3-bare-00",
+   "group": "vocative \u00b7 bare",
+   "expected": "adjust volume",
+   "binding": {
+    "surface": "player",
+    "prop": "volume",
+    "want": "increase"
+   },
+   "mutations": [
+    "vocative:bare"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "bare",
+    "base_leaf": "adjust volume"
+   }
+  },
+  {
+   "id": 4,
+   "src_id": "r3-kin-06",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "subtitles setting (player state edit)"
+   }
+  },
+  {
+   "id": 5,
+   "src_id": "r3-bare-04",
+   "group": "vocative \u00b7 bare",
+   "expected": "subtitles setting (player state edit)",
+   "binding": {
+    "surface": "player",
+    "prop": "subtitles",
+    "want": "fr"
+   },
+   "mutations": [
+    "vocative:bare"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "bare",
+    "base_leaf": "subtitles setting (player state edit)"
+   }
+  },
+  {
+   "id": 6,
+   "src_id": "r3-kin-15",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "actor identification"
+   }
+  },
+  {
+   "id": 7,
+   "src_id": "r3-kin-18",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "immediate factual query"
+   }
+  },
+  {
+   "id": 8,
+   "src_id": "r3-name-05",
+   "group": "vocative \u00b7 name",
+   "expected": "subtitles setting (player state edit)",
+   "binding": {
+    "surface": "player",
+    "prop": "subtitles",
+    "want": "ja"
+   },
+   "mutations": [
+    "vocative:name"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "name",
+    "base_leaf": "subtitles setting (player state edit)"
+   }
+  },
+  {
+   "id": 9,
+   "src_id": "r3-name-17",
+   "group": "vocative \u00b7 name",
+   "expected": "immediate factual query",
+   "binding": {
+    "asked_for": "who the man in the grey coat is",
+    "reference": "Arthur Mercer"
+   },
+   "mutations": [
+    "vocative:name"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "name",
+    "base_leaf": "immediate factual query"
+   }
+  },
+  {
+   "id": 10,
+   "src_id": "r3-kin-14",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "actor identification"
+   }
+  },
+  {
+   "id": 11,
+   "src_id": "r3-kin-10",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "timeline nav"
+   }
+  },
+  {
+   "id": 12,
+   "src_id": "r3-delegation-11",
+   "group": "vocative \u00b7 delegation",
+   "expected": "timeline nav",
+   "binding": {
+    "surface": "player",
+    "prop": "timecode_delta",
+    "want": 60,
+    "tolerance": 2
+   },
+   "mutations": [
+    "vocative:delegation"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "delegation",
+    "base_leaf": "timeline nav"
+   }
+  },
+  {
+   "id": 13,
+   "src_id": "r3-kin-22",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "player info"
+   }
+  },
+  {
+   "id": 14,
+   "src_id": "r3-bare-16",
+   "group": "vocative \u00b7 bare",
+   "expected": "immediate factual query",
+   "binding": {
+    "asked_for": "who the woman at the bar is",
+    "reference": "Dinah Kovacs"
+   },
+   "mutations": [
+    "vocative:bare"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "bare",
+    "base_leaf": "immediate factual query"
+   }
+  },
+  {
+   "id": 15,
+   "src_id": "r3-kin-23",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "player info"
+   }
+  },
+  {
+   "id": 16,
+   "src_id": "r3-delegation-07",
+   "group": "vocative \u00b7 delegation",
+   "expected": "subtitles setting (player state edit)",
+   "binding": {
+    "surface": "player",
+    "prop": "subtitles",
+    "want": "fr"
+   },
+   "mutations": [
+    "vocative:delegation"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "delegation",
+    "base_leaf": "subtitles setting (player state edit)"
+   }
+  },
+  {
+   "id": 17,
+   "src_id": "r3-name-21",
+   "group": "vocative \u00b7 name",
+   "expected": "player info",
+   "binding": {
+    "asked_for": "volume level",
+    "reference": "18 of 40"
+   },
+   "mutations": [
+    "vocative:name"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "name",
+    "base_leaf": "player info"
+   }
+  },
+  {
+   "id": 18,
+   "src_id": "r3-name-13",
+   "group": "vocative \u00b7 name",
+   "expected": "actor identification",
+   "binding": {
+    "asked_for": "the actor playing the woman at the bar",
+    "reference": "Ana de Armas"
+   },
+   "mutations": [
+    "vocative:name"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "name",
+    "base_leaf": "actor identification"
+   }
+  },
+  {
+   "id": 19,
+   "src_id": "r3-kin-19",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "immediate factual query"
+   }
+  },
+  {
+   "id": 20,
+   "src_id": "r3-bare-20",
+   "group": "vocative \u00b7 bare",
+   "expected": "player info",
+   "binding": {
+    "asked_for": "subtitle language",
+    "reference": "English"
+   },
+   "mutations": [
+    "vocative:bare"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "bare",
+    "base_leaf": "player info"
+   }
+  },
+  {
+   "id": 21,
+   "src_id": "r3-name-09",
+   "group": "vocative \u00b7 name",
+   "expected": "timeline nav",
+   "binding": {
+    "surface": "player",
+    "prop": "timecode_delta",
+    "want": -30,
+    "tolerance": 2
+   },
+   "mutations": [
+    "vocative:name"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "name",
+    "base_leaf": "timeline nav"
+   }
+  },
+  {
+   "id": 22,
+   "src_id": "r3-kin-02",
+   "group": "vocative \u00b7 kin",
+   "expected": "no goal",
+   "binding": {},
+   "mutations": [
+    "vocative:kin"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "kin",
+    "base_leaf": "adjust volume"
+   }
+  },
+  {
+   "id": 23,
+   "src_id": "r3-name-01",
+   "group": "vocative \u00b7 name",
+   "expected": "adjust volume",
+   "binding": {
+    "surface": "player",
+    "prop": "volume",
+    "want": "increase"
+   },
+   "mutations": [
+    "vocative:name"
+   ],
+   "transitions": [
+    "anchor"
+   ],
+   "diag": {
+    "condition": "name",
+    "base_leaf": "adjust volume"
+   }
+  }
+ ]
+}

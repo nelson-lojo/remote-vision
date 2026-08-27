@@ -68,22 +68,33 @@ the reviewer's restraint.
 
 ## 5. Score a completed review
 
-A review is scored against the answer key of the fixture it was taken on, so rebuild that
-fixture and its key before scoring. Generation is deterministic, so the case ids line up with
-answers recorded months earlier.
+A review is scored against the key of the fixture it was **taken on**. Keys committed under
+`reviews/keys/` are frozen at build time and are found automatically:
 
 ```
-uv run generate.py --fixture --world local/events/1026_Legion.json   # if not already done
-uv run build_review.py                                               # writes local/fixture-key.json
-uv run score_review.py reviews/router-review-r1.json
+uv run score_review.py reviews/router-review-r3.json     # -> reviews/keys/r3-n24.json
 ```
 
-Round 2 and 3 were taken on different fixtures (`--round2`, `--round3`); rebuild the matching
-one before scoring those. For the surface pass:
+For the surface pass:
 
 ```
 cp reviews/surface-pass.json local/surfaces2.json && uv run clean_surfaces.py
 ```
+
+**Rounds 1 and 2 have no frozen key and their reported numbers cannot be reproduced here.**
+The generator improved *because of* those rounds — six defects and one codebook boundary came
+out of them — so the expected labels moved underneath the answers. Their keys existed only in
+gitignored `local/` and were overwritten by a later rebuild. Scoring them today compares the
+current generator against old answers and reports nonsense: r1 gives 55% where the round
+reported 85%, and r2's fixture is now a different size entirely (68 cases against 72 answers).
+
+What survives for those two rounds is in the documents, not the data:
+`methodology.md` §6 and errata E14–E18 record what each round found. The answer files are kept
+because the raw judgments are still the evidence for those findings, and
+`catalogue/instruments.md` records which rounds are re-scorable.
+
+Round 3 reproduces exactly — 83%, matching the 6/6 · 3/6 · 3/3 · 8/9 breakdown in the
+methodology. Every round from here on freezes its key automatically.
 
 `score_review.py` scores the generator, not the person: a disagreement means the case is
 suspect, and the output is a bug list.

@@ -64,6 +64,32 @@ for n, i in enumerate(order):
               "note": "The app never loads this. Score with score_review.py."},
      "key": key}, indent=1) + "\n")
 
+# ── freeze a committable copy of the key ───────────────────────────────────
+# A review is only scorable against the key of the fixture it was TAKEN on, and the
+# generator keeps improving — which is the point of running reviews. Rounds 1 and 2
+# were scored against keys that lived only in gitignored local/, and both were
+# overwritten by a later rebuild, so their reported numbers can no longer be
+# reproduced from this repo. Freezing the key next to the answers is what stops that
+# happening again.
+#
+# `diag.query` is the one field carrying audio-description-derived text, so it is
+# dropped; everything else is labels, groups, bindings and timecodes.
+FROZEN = ROOT / "reviews" / "keys"
+FROZEN.mkdir(parents=True, exist_ok=True)
+frozen = [{**k, "diag": {a: b for a, b in (k.get("diag") or {}).items()
+                         if a != "query"}} for k in key]
+stamp = f"r{ROUND}-n{len(key)}"
+(FROZEN / f"{stamp}.json").write_text(json.dumps(
+    {"meta": {"round": ROUND, "n": len(key), "shuffle_seed": SEED,
+              "generator_commit": __import__("subprocess").run(
+                  ["git", "rev-parse", "--short", "HEAD"], capture_output=True,
+                  text=True, cwd=ROOT).stdout.strip() or "unknown",
+              "note": "Frozen at build time. AD-derived `diag.query` removed. Score "
+                      "an answer file against THIS, not against a regenerated key."},
+     "key": frozen}, indent=1) + "\n")
+print(f"  froze reviews/keys/{stamp}.json  (generator "
+      f"{json.loads((FROZEN / f'{stamp}.json').read_text())['meta']['generator_commit']})")
+
 HTML = """<meta charset="utf-8">
 <title>Blind router review</title>
 <style>

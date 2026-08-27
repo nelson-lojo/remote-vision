@@ -26,6 +26,14 @@ disk; the payload it was built from is gone. Every κ in `results.md` is against
 the instrument that made it should be published under a discoverable name before the
 workbench replaces it for good ([`../DATA.md`](../DATA.md)).
 
+**Re-scorable: I7 only.** A review is scorable only against the key of the fixture it was
+taken on. I7's key is frozen at `reviews/keys/r3-n24.json` and reproduces 83%. **I5 and I6
+are not re-scorable** — their keys lived only in gitignored `local/` and were overwritten
+once the generator was improved on the strength of their own findings, so the labels moved
+underneath the answers. Their raw answers are still committed, because they remain the
+evidence for what those rounds found; the findings themselves are in `methodology.md` §6.
+Every round built after 2026-08-27 freezes its key beside the answers automatically.
+
 **I5–I7 share a design and differ only in content**, which is deliberate: three rounds
 with one instrument is a much weaker confound than three instruments. The one
 instrument change between rounds was the localStorage key, and it was a bug fix —
