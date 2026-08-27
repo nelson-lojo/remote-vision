@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "what": "Derived index over the MAD-eval audio-description annotations. Counts and timing statistics only \u2014 NO description text.",
+  "why_no_text": "AD sentences are a copyrighted derivative work. Text stays in local/ (gitignored) per DATA.md; this index is what is safe to publish.",
+  "source": "github.com/Jyxarthur/AutoAD-Zero (Apache-2.0), resources/annotations/madeval_anno.csv",
+  "upstream": "MAD (Soldan et al., CVPR 2022) \u2014 annotations themselves are NDA-gated at github.com/Soldelli/MAD; this subset is not.",
+  "retrieved": "2026-08-11",
+  "films": 10,
+  "cues": 6520,
+  "also_available": {
+   "tvad_anno.csv": "2,983 cues, 2 series, has text",
+   "cmdad_anno.csv": "7,316 cues, 98 films, TIMINGS ONLY \u2014 no text column"
+  },
+  "caveat": "A cue's timestamp is when the description was SPOKEN, not when the event happened; AD is written into dialogue gaps. Anchor backwards to a shot boundary \u2014 see ad_pipeline.py."
+ },
+ "films": {
+  "1005_Signs": {
+   "imdb_id": "tt0286106",
+   "duration_s": 6391.2,
+   "cues": 778,
+   "cue_len_median_s": 3.02,
+   "gap_median_s": 0.73,
+   "words_median": 9,
+   "coverage_pct": 45.5,
+   "first_cue_s": 126.6,
+   "last_cue_s": 6063.6
+  },
+  "1026_Legion": {
+   "imdb_id": "tt1038686",
+   "duration_s": 6008.0,
+   "cues": 749,
+   "cue_len_median_s": 2.34,
+   "gap_median_s": 1.53,
+   "words_median": 7,
+   "coverage_pct": 35.3,
+   "first_cue_s": 102.1,
+   "last_cue_s": 5553.3
+  },
+  "1027_Les_Miserables": {
+   "imdb_id": "tt1707386",
+   "duration_s": 9474.8,
+   "cues": 540,
+   "cue_len_median_s": 2.57,
+   "gap_median_s": 2.45,
+   "words_median": 7,
+   "coverage_pct": 19.2,
+   "first_cue_s": 48.3,
+   "last_cue_s": 8916.1
+  },
+  "1051_Harry_Potter_and_the_goblet_of_fire": {
+   "imdb_id": "tt0330373",
+   "duration_s": 9426.0,
+   "cues": 898,
+   "cue_len_median_s": 4.26,
+   "gap_median_s": 0.08,
+   "words_median": 8,
+   "coverage_pct": 47.0,
+   "first_cue_s": 5.8,
+   "last_cue_s": 8613.8
+  },
+  "3009_BATTLE_LOS_ANGELES": {
+   "imdb_id": "tt1217613",
+   "duration_s": 6971.4,
+   "cues": 660,
+   "cue_len_median_s": 3.66,
+   "gap_median_s": 1.27,
+   "words_median": 7,
+   "coverage_pct": 38.1,
+   "first_cue_s": 187.2,
+   "last_cue_s": 6609.6
+  },
+  "3015_CHARLIE_ST_CLOUD": {
+   "imdb_id": "tt1438254",
+   "duration_s": 5957.4,
+   "cues": 566,
+   "cue_len_median_s": 3.48,
+   "gap_median_s": 0.92,
+   "words_median": 8,
+   "coverage_pct": 36.9,
+   "first_cue_s": 181.0,
+   "last_cue_s": 5555.1
+  },
+  "3031_HANSEL_GRETEL_WITCH_HUNTERS": {
+   "imdb_id": "tt1428538",
+   "duration_s": 5876.4,
+   "cues": 568,
+   "cue_len_median_s": 3.36,
+   "gap_median_s": 0.85,
+   "words_median": 9,
+   "coverage_pct": 43.0,
+   "first_cue_s": 171.0,
+   "last_cue_s": 5462.8
+  },
+  "3032_HOW_DO_YOU_KNOW": {
+   "imdb_id": "tt1341188",
+   "duration_s": 7245.6,
+   "cues": 751,
+   "cue_len_median_s": 3.1,
+   "gap_median_s": 0.14,
+   "words_median": 7,
+   "coverage_pct": 40.3,
+   "first_cue_s": 181.2,
+   "last_cue_s": 7027.7
+  },
+  "3034_IDES_OF_MARCH": {
+   "imdb_id": "tt1124035",
+   "duration_s": 6071.4,
+   "cues": 437,
+   "cue_len_median_s": 4.0,
+   "gap_median_s": 0.1,
+   "words_median": 9,
+   "coverage_pct": 36.0,
+   "first_cue_s": 181.8,
+   "last_cue_s": 5675.9
+  },
+  "3074_THE_ROOMMATE": {
+   "imdb_id": "tt1265990",
+   "duration_s": 5476.8,
+   "cues": 573,
+   "cue_len_median_s": 3.52,
+   "gap_median_s": 1.0,
+   "words_median": 8,
+   "coverage_pct": 40.8,
+   "first_cue_s": 302.0,
+   "last_cue_s": 5223.3
+  }
+ }
+}

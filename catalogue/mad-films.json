@@ -1,0 +1,5933 @@
+{
+ "meta": {
+  "what": "The 650 films in MAD, with IMDb ids and MAD's official splits.",
+  "why": "MAD's repo omits the title list; without it the streaming intersection cannot be computed before the NDA is signed. The NDA gates annotations, not titles.",
+  "source": "https://github.com/TengdaHan/AutoAD  datasets/mad2imdb.json + mad_split.json",
+  "source_note": "AutoAD (Han et al.) is a separate group's follow-on to MAD. The repo declares no SPDX licence; committed here are factual identifiers only (title, IMDb id, split) -- no MAD annotation content, nothing NDA-bound.",
+  "retrieved": "2026-08-11",
+  "n_keys": 650,
+  "n_unique_imdb": 638,
+  "split_sizes": {
+   "EVAL": 10,
+   "TRAIN": 488,
+   "V1-VAL": 50,
+   "V1-TEST": 112
+  },
+  "cautions": [
+   "SPLITS OVERLAP: EVAL's 10 films also appear in TRAIN/V1-*. `splits` is a list.",
+   "12 keys share an IMDb id with another key (see shares_imdb_with) -- dedupe by imdb_id before counting.",
+   "Titles are reconstructed from directory keys; casing/punctuation approximate. Resolve by imdb_id, never by title."
+  ]
+ },
+ "films": [
+  {
+   "mad_key": "0001_American_Beauty",
+   "title": "American Beauty",
+   "imdb_id": "tt0169547",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0002_As_Good_As_It_Gets",
+   "title": "As Good As It Gets",
+   "imdb_id": "tt0119822",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0003_CASABLANCA",
+   "title": "Casablanca",
+   "imdb_id": "tt0034583",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0004_Charade",
+   "title": "Charade",
+   "imdb_id": "tt0056923",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0005_Chinatown",
+   "title": "Chinatown",
+   "imdb_id": "tt0071315",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0006_Clerks",
+   "title": "Clerks",
+   "imdb_id": "tt0109445",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0007_DIE_NACHT_DES_JAEGERS",
+   "title": "Die Nacht Des Jaegers",
+   "imdb_id": "tt0048424",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0008_Fargo",
+   "title": "Fargo",
+   "imdb_id": "tt0116282",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0009_Forrest_Gump",
+   "title": "Forrest Gump",
+   "imdb_id": "tt0109830",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0010_Frau_Ohne_Gewissen",
+   "title": "Frau Ohne Gewissen",
+   "imdb_id": "tt0036775",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "4156"
+   ]
+  },
+  {
+   "mad_key": "0011_Gandhi",
+   "title": "Gandhi",
+   "imdb_id": "tt0083987",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0012_Get_Shorty",
+   "title": "Get Shorty",
+   "imdb_id": "tt0113161",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0013_Halloween",
+   "title": "Halloween",
+   "imdb_id": "tt0077651",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0014_Ist_das_Leben_nicht_schoen",
+   "title": "Ist das Leben nicht schoen",
+   "imdb_id": "tt0038650",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0016_O_Brother_Where_Art_Thou",
+   "title": "O Brother Where Art Thou",
+   "imdb_id": "tt0190590",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0017_Pianist",
+   "title": "Pianist",
+   "imdb_id": "tt0253474",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "12923"
+   ]
+  },
+  {
+   "mad_key": "0019_Pulp_Fiction",
+   "title": "Pulp Fiction",
+   "imdb_id": "tt0110912",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0020_Raising_Arizona",
+   "title": "Raising Arizona",
+   "imdb_id": "tt0093822",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0021_Rear_Window",
+   "title": "Rear Window",
+   "imdb_id": "tt0047396",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0022_Reservoir_Dogs",
+   "title": "Reservoir Dogs",
+   "imdb_id": "tt0105236",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0023_THE_BUTTERFLY_EFFECT",
+   "title": "The Butterfly Effect",
+   "imdb_id": "tt0289879",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0026_The_Big_Fish",
+   "title": "The Big Fish",
+   "imdb_id": "tt0319061",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0027_The_Big_Lebowski",
+   "title": "The Big Lebowski",
+   "imdb_id": "tt0118715",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": [
+    "13146"
+   ]
+  },
+  {
+   "mad_key": "0028_The_Crying_Game",
+   "title": "The Crying Game",
+   "imdb_id": "tt0104036",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0029_The_Graduate",
+   "title": "The Graduate",
+   "imdb_id": "tt0061722",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0030_The_Hustler",
+   "title": "The Hustler",
+   "imdb_id": "tt0054997",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0031_The_Lost_Weekend",
+   "title": "The Lost Weekend",
+   "imdb_id": "tt0037884",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0032_The_Princess_Bride",
+   "title": "The Princess Bride",
+   "imdb_id": "tt0093779",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0033_Amadeus",
+   "title": "Amadeus",
+   "imdb_id": "tt0086879",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0038_Psycho",
+   "title": "Psycho",
+   "imdb_id": "tt0054215",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0041_The_Sixth_Sense",
+   "title": "The Sixth Sense",
+   "imdb_id": "tt0167404",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0043_Thelma_and_Luise",
+   "title": "Thelma and Luise",
+   "imdb_id": "tt0103074",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0046_Chasing_Amy",
+   "title": "Chasing Amy",
+   "imdb_id": "tt0118842",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0049_Hannah_and_her_sisters",
+   "title": "Hannah and her sisters",
+   "imdb_id": "tt0091167",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0050_Indiana_Jones_and_the_last_crusade",
+   "title": "Indiana Jones and the last crusade",
+   "imdb_id": "tt0097576",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0051_Men_in_black",
+   "title": "Men in black",
+   "imdb_id": "tt0119654",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "0053_Rendezvous_mit_Joe_Black",
+   "title": "Rendezvous mit Joe Black",
+   "imdb_id": "tt0119643",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1001_Flight",
+   "title": "Flight",
+   "imdb_id": "tt1907668",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "3025_FLIGHT"
+   ]
+  },
+  {
+   "mad_key": "1002_Harry_Potter_and_the_Half-Blood_Prince",
+   "title": "Harry Potter and the Half-Blood Prince",
+   "imdb_id": "tt0417741",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1003_How_to_Lose_Friends_and_Alienate_People",
+   "title": "How to Lose Friends and Alienate People",
+   "imdb_id": "tt0455538",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1004_Juno",
+   "title": "Juno",
+   "imdb_id": "tt0467406",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1005_Signs",
+   "title": "Signs",
+   "imdb_id": "tt0286106",
+   "splits": [
+    "EVAL",
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1006_Slumdog_Millionaire",
+   "title": "Slumdog Millionaire",
+   "imdb_id": "tt1010048",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1007_Spider-Man1",
+   "title": "Spider-Man1",
+   "imdb_id": "tt0145487",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1008_Spider-Man2",
+   "title": "Spider-Man2",
+   "imdb_id": "tt0316654",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1009_Spider-Man3",
+   "title": "Spider-Man3",
+   "imdb_id": "tt0413300",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1010_TITANIC",
+   "title": "Titanic",
+   "imdb_id": "tt0120338",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": [
+    "3082_TITANIC1",
+    "3083_TITANIC2"
+   ]
+  },
+  {
+   "mad_key": "1011_The_Help",
+   "title": "The Help",
+   "imdb_id": "tt1454029",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1012_Unbreakable",
+   "title": "Unbreakable",
+   "imdb_id": "tt0217869",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "12585"
+   ]
+  },
+  {
+   "mad_key": "10142",
+   "title": "10142",
+   "imdb_id": "tt6977338",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10149",
+   "title": "10149",
+   "imdb_id": "tt0264464",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1014_2012",
+   "title": "2012",
+   "imdb_id": "tt1190080",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "2745"
+   ]
+  },
+  {
+   "mad_key": "1015_27_Dresses",
+   "title": "27 Dresses",
+   "imdb_id": "tt0988595",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1017_Bad_Santa",
+   "title": "Bad Santa",
+   "imdb_id": "tt0307987",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1018_Body_Of_Lies",
+   "title": "Body Of Lies",
+   "imdb_id": "tt0758774",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1019_Confessions_Of_A_Shopaholic",
+   "title": "Confessions Of A Shopaholic",
+   "imdb_id": "tt1093908",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10202",
+   "title": "10202",
+   "imdb_id": "tt0096446",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1020_Crazy_Stupid_Love",
+   "title": "Crazy Stupid Love",
+   "imdb_id": "tt1570728",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1026_Legion",
+   "title": "Legion",
+   "imdb_id": "tt1038686",
+   "splits": [
+    "EVAL",
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1027_Les_Miserables",
+   "title": "Les Miserables",
+   "imdb_id": "tt1707386",
+   "splits": [
+    "EVAL",
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1028_No_Reservations",
+   "title": "No Reservations",
+   "imdb_id": "tt0481141",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1031_Quantum_of_Solace",
+   "title": "Quantum of Solace",
+   "imdb_id": "tt0830515",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10322",
+   "title": "10322",
+   "imdb_id": "tt0311289",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1033_Sherlock_Holmes_A_Game_of_Shadows",
+   "title": "Sherlock Holmes A Game of Shadows",
+   "imdb_id": "tt1515091",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1034_Super_8",
+   "title": "Super 8",
+   "imdb_id": "tt1650062",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1035_The_Adjustment_Bureau",
+   "title": "The Adjustment Bureau",
+   "imdb_id": "tt1385826",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1037_The_Curious_Case_Of_Benjamin_Button",
+   "title": "The Curious Case Of Benjamin Button",
+   "imdb_id": "tt0421715",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1038_The_Great_Gatsby",
+   "title": "The Great Gatsby",
+   "imdb_id": "tt1343092",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1039_The_Queen",
+   "title": "The Queen",
+   "imdb_id": "tt0436697",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1040_The_Ugly_Truth",
+   "title": "The Ugly Truth",
+   "imdb_id": "tt1142988",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "3086_UGLY_TRUTH"
+   ]
+  },
+  {
+   "mad_key": "1042_Up_In_The_Air",
+   "title": "Up In The Air",
+   "imdb_id": "tt1193138",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1043_Vantage_Point",
+   "title": "Vantage Point",
+   "imdb_id": "tt0443274",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1045_An_education",
+   "title": "An education",
+   "imdb_id": "tt1174732",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1046_Australia",
+   "title": "Australia",
+   "imdb_id": "tt0455824",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1047_Defiance",
+   "title": "Defiance",
+   "imdb_id": "tt1034303",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1048_Gran_Torino",
+   "title": "Gran Torino",
+   "imdb_id": "tt1205489",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1050_Harry_Potter_and_the_deathly_hallows_Disk_One",
+   "title": "Harry Potter and the deathly hallows Disk One",
+   "imdb_id": "tt0926084",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1051_Harry_Potter_and_the_goblet_of_fire",
+   "title": "Harry Potter and the goblet of fire",
+   "imdb_id": "tt0330373",
+   "splits": [
+    "EVAL",
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10527",
+   "title": "10527",
+   "imdb_id": "tt0463998",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1052_Harry_Potter_and_the_order_of_phoenix",
+   "title": "Harry Potter and the order of phoenix",
+   "imdb_id": "tt0373889",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10536",
+   "title": "10536",
+   "imdb_id": "tt0475293",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1054_Harry_Potter_and_the_prisoner_of_azkaban",
+   "title": "Harry Potter and the prisoner of azkaban",
+   "imdb_id": "tt0304141",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1055_Marley_and_me",
+   "title": "Marley and me",
+   "imdb_id": "tt0822832",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1057_Seven_pounds",
+   "title": "Seven pounds",
+   "imdb_id": "tt0814314",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1058_The_Damned_united",
+   "title": "The Damned united",
+   "imdb_id": "tt1226271",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1059_The_devil_wears_prada",
+   "title": "The devil wears prada",
+   "imdb_id": "tt0458352",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1060_Yes_man",
+   "title": "Yes man",
+   "imdb_id": "tt1068680",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1061_Harry_Potter_and_the_deathly_hallows_Disk_Two",
+   "title": "Harry Potter and the deathly hallows Disk Two",
+   "imdb_id": "tt1201607",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "1062_Day_the_Earth_stood_still",
+   "title": "Day the Earth stood still",
+   "imdb_id": "tt0970416",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10784",
+   "title": "10784",
+   "imdb_id": "tt0339291",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10813",
+   "title": "10813",
+   "imdb_id": "tt0048280",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10836",
+   "title": "10836",
+   "imdb_id": "tt0866439",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10861",
+   "title": "10861",
+   "imdb_id": "tt0369610",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10894",
+   "title": "10894",
+   "imdb_id": "tt0085549",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "10965",
+   "title": "10965",
+   "imdb_id": "tt0116136",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11003",
+   "title": "11003",
+   "imdb_id": "tt0286716",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11010",
+   "title": "11010",
+   "imdb_id": "tt0114898",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11099",
+   "title": "11099",
+   "imdb_id": "tt0892769",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11129",
+   "title": "11129",
+   "imdb_id": "tt0325980",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11139",
+   "title": "11139",
+   "imdb_id": "tt0120915",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11140",
+   "title": "11140",
+   "imdb_id": "tt0121765",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11143",
+   "title": "11143",
+   "imdb_id": "tt0121766",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11147",
+   "title": "11147",
+   "imdb_id": "tt0080684",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11148",
+   "title": "11148",
+   "imdb_id": "tt0086190",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11154",
+   "title": "11154",
+   "imdb_id": "tt0418279",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11318",
+   "title": "11318",
+   "imdb_id": "tt1323594",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11321",
+   "title": "11321",
+   "imdb_id": "tt0077631",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11345",
+   "title": "11345",
+   "imdb_id": "tt0183790",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11396",
+   "title": "11396",
+   "imdb_id": "tt0120689",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11430",
+   "title": "11430",
+   "imdb_id": "tt0103772",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11438",
+   "title": "11438",
+   "imdb_id": "tt1059786",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11530",
+   "title": "11530",
+   "imdb_id": "tt1305591",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11620",
+   "title": "11620",
+   "imdb_id": "tt2980516",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11727",
+   "title": "11727",
+   "imdb_id": "tt0433035",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11796",
+   "title": "11796",
+   "imdb_id": "tt0107076",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "11962",
+   "title": "11962",
+   "imdb_id": "tt0290334",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12010",
+   "title": "12010",
+   "imdb_id": "tt0369339",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12079",
+   "title": "12079",
+   "imdb_id": "tt1340800",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12090",
+   "title": "12090",
+   "imdb_id": "tt0147800",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12125",
+   "title": "12125",
+   "imdb_id": "tt0425112",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12131",
+   "title": "12131",
+   "imdb_id": "tt4972582",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12132",
+   "title": "12132",
+   "imdb_id": "tt0071562",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12144",
+   "title": "12144",
+   "imdb_id": "tt0338013",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12147",
+   "title": "12147",
+   "imdb_id": "tt0477302",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12148",
+   "title": "12148",
+   "imdb_id": "tt0450259",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12186",
+   "title": "12186",
+   "imdb_id": "tt0163025",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12211",
+   "title": "12211",
+   "imdb_id": "tt0075686",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12220",
+   "title": "12220",
+   "imdb_id": "tt0365748",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12222",
+   "title": "12222",
+   "imdb_id": "tt0450385",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12263",
+   "title": "12263",
+   "imdb_id": "tt0125439",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12273",
+   "title": "12273",
+   "imdb_id": "tt1458175",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12294",
+   "title": "12294",
+   "imdb_id": "tt0114369",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12324",
+   "title": "12324",
+   "imdb_id": "tt1099212",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12358",
+   "title": "12358",
+   "imdb_id": "tt0431308",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12504",
+   "title": "12504",
+   "imdb_id": "tt0338094",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12563",
+   "title": "12563",
+   "imdb_id": "tt0319262",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12585",
+   "title": "12585",
+   "imdb_id": "tt0217869",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "1012_Unbreakable"
+   ]
+  },
+  {
+   "mad_key": "12618",
+   "title": "12618",
+   "imdb_id": "tt0454921",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12653",
+   "title": "12653",
+   "imdb_id": "tt0099253",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12658",
+   "title": "12658",
+   "imdb_id": "tt0103956",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12743",
+   "title": "12743",
+   "imdb_id": "tt0097637",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12852",
+   "title": "12852",
+   "imdb_id": "tt0388795",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12869",
+   "title": "12869",
+   "imdb_id": "tt0762107",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12900",
+   "title": "12900",
+   "imdb_id": "tt1823664",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12906",
+   "title": "12906",
+   "imdb_id": "tt1343727",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12911",
+   "title": "12911",
+   "imdb_id": "tt1013753",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "12923",
+   "title": "12923",
+   "imdb_id": "tt0253474",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "0017_Pianist"
+   ]
+  },
+  {
+   "mad_key": "12958",
+   "title": "12958",
+   "imdb_id": "tt0058385",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13018",
+   "title": "13018",
+   "imdb_id": "tt0094226",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13027",
+   "title": "13027",
+   "imdb_id": "tt1895587",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13031",
+   "title": "13031",
+   "imdb_id": "tt0084434",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13045",
+   "title": "13045",
+   "imdb_id": "tt0212720",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13140",
+   "title": "13140",
+   "imdb_id": "tt0457510",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13146",
+   "title": "13146",
+   "imdb_id": "tt0118715",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "0027_The_Big_Lebowski"
+   ]
+  },
+  {
+   "mad_key": "13159",
+   "title": "13159",
+   "imdb_id": "tt0207201",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13165",
+   "title": "13165",
+   "imdb_id": "tt0101393",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13187",
+   "title": "13187",
+   "imdb_id": "tt0112453",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13191",
+   "title": "13191",
+   "imdb_id": "tt2170299",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "13201",
+   "title": "13201",
+   "imdb_id": "tt0086250",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2723",
+   "title": "2723",
+   "imdb_id": "tt0115433",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2730",
+   "title": "2730",
+   "imdb_id": "tt1413492",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2731",
+   "title": "2731",
+   "imdb_id": "tt2024544",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2735",
+   "title": "2735",
+   "imdb_id": "tt4172430",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2738",
+   "title": "2738",
+   "imdb_id": "tt0450232",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2745",
+   "title": "2745",
+   "imdb_id": "tt1190080",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "1014_2012"
+   ]
+  },
+  {
+   "mad_key": "2750",
+   "title": "2750",
+   "imdb_id": "tt2304459",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2758",
+   "title": "2758",
+   "imdb_id": "tt0103596",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2768",
+   "title": "2768",
+   "imdb_id": "tt0453562",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2778",
+   "title": "2778",
+   "imdb_id": "tt3799372",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2787",
+   "title": "2787",
+   "imdb_id": "tt1136608",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "3023_DISTRICT_9"
+   ]
+  },
+  {
+   "mad_key": "2800",
+   "title": "2800",
+   "imdb_id": "tt1067106",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2801",
+   "title": "2801",
+   "imdb_id": "tt0087056",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2814",
+   "title": "2814",
+   "imdb_id": "tt4731136",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2818",
+   "title": "2818",
+   "imdb_id": "tt1753383",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2854",
+   "title": "2854",
+   "imdb_id": "tt3416532",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2869",
+   "title": "2869",
+   "imdb_id": "tt6054650",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2870",
+   "title": "2870",
+   "imdb_id": "tt6644200",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2873",
+   "title": "2873",
+   "imdb_id": "tt1837562",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2911",
+   "title": "2911",
+   "imdb_id": "tt1826590",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2913",
+   "title": "2913",
+   "imdb_id": "tt2194499",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2928",
+   "title": "2928",
+   "imdb_id": "tt6495770",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2934",
+   "title": "2934",
+   "imdb_id": "tt6306064",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2944",
+   "title": "2944",
+   "imdb_id": "tt1815862",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2948",
+   "title": "2948",
+   "imdb_id": "tt0027260",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2970",
+   "title": "2970",
+   "imdb_id": "tt0470982",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2986",
+   "title": "2986",
+   "imdb_id": "tt1698641",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2992",
+   "title": "2992",
+   "imdb_id": "tt1014759",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "2996",
+   "title": "2996",
+   "imdb_id": "tt2316204",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3001",
+   "title": "3001",
+   "imdb_id": "tt0042192",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3001_21_JUMP_STREET",
+   "title": "21 Jump Street",
+   "imdb_id": "tt1232829",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3002_30_MINUTES_OR_LESS",
+   "title": "30 Minutes Or Less",
+   "imdb_id": "tt1622547",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3003_40_YEAR_OLD_VIRGIN",
+   "title": "40 Year Old Virgin",
+   "imdb_id": "tt0405422",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3004_500_DAYS_OF_SUMMER",
+   "title": "500 Days Of Summer",
+   "imdb_id": "tt1022603",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3005_ABRAHAM_LINCOLN_VAMPIRE_HUNTER",
+   "title": "Abraham Lincoln Vampire Hunter",
+   "imdb_id": "tt1611224",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3007_A_THOUSAND_WORDS",
+   "title": "A Thousand Words",
+   "imdb_id": "tt0763831",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3008_BAD_TEACHER",
+   "title": "Bad Teacher",
+   "imdb_id": "tt1284575",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3009_BATTLE_LOS_ANGELES",
+   "title": "Battle Los Angeles",
+   "imdb_id": "tt1217613",
+   "splits": [
+    "EVAL",
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3012_BRUNO",
+   "title": "Bruno",
+   "imdb_id": "tt0889583",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3013_BURLESQUE",
+   "title": "Burlesque",
+   "imdb_id": "tt1126591",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3014",
+   "title": "3014",
+   "imdb_id": "tt5294550",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3014_CAPTAIN_AMERICA",
+   "title": "Captain America",
+   "imdb_id": "tt0458339",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3015_CHARLIE_ST_CLOUD",
+   "title": "Charlie St Cloud",
+   "imdb_id": "tt1438254",
+   "splits": [
+    "EVAL",
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3016_CHASING_MAVERICKS",
+   "title": "Chasing Mavericks",
+   "imdb_id": "tt1629757",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3017_CHRONICLE",
+   "title": "Chronicle",
+   "imdb_id": "tt1706593",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3018_CINDERELLA_MAN",
+   "title": "Cinderella Man",
+   "imdb_id": "tt0352248",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3020",
+   "title": "3020",
+   "imdb_id": "tt3640424",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3020_DEAR_JOHN",
+   "title": "Dear John",
+   "imdb_id": "tt0989757",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3021",
+   "title": "3021",
+   "imdb_id": "tt4649416",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3021_DEATH_AT_A_FUNERAL",
+   "title": "Death At A Funeral",
+   "imdb_id": "tt0795368",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3022_DINNER_FOR_SCHMUCKS",
+   "title": "Dinner For Schmucks",
+   "imdb_id": "tt0427152",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3023",
+   "title": "3023",
+   "imdb_id": "tt1243974",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3023_DISTRICT_9",
+   "title": "District 9",
+   "imdb_id": "tt1136608",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "2787"
+   ]
+  },
+  {
+   "mad_key": "3024_EASY_A",
+   "title": "Easy A",
+   "imdb_id": "tt1282140",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3025_FLIGHT",
+   "title": "Flight",
+   "imdb_id": "tt1907668",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "1001_Flight"
+   ]
+  },
+  {
+   "mad_key": "3026_FRIENDS_WITH_BENEFITS",
+   "title": "Friends With Benefits",
+   "imdb_id": "tt1632708",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3028_GHOST_RIDER_SPIRIT_OF_VENGEANCE",
+   "title": "Ghost Rider Spirit Of Vengeance",
+   "imdb_id": "tt1071875",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3030_GROWN_UPS",
+   "title": "Grown Ups",
+   "imdb_id": "tt1375670",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3031_HANSEL_GRETEL_WITCH_HUNTERS",
+   "title": "Hansel Gretel Witch Hunters",
+   "imdb_id": "tt1428538",
+   "splits": [
+    "EVAL",
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3032_HOW_DO_YOU_KNOW",
+   "title": "How Do You Know",
+   "imdb_id": "tt1341188",
+   "splits": [
+    "EVAL",
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3033",
+   "title": "3033",
+   "imdb_id": "tt1231580",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3033_HUGO",
+   "title": "Hugo",
+   "imdb_id": "tt0970179",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3034_IDES_OF_MARCH",
+   "title": "Ides Of March",
+   "imdb_id": "tt1124035",
+   "splits": [
+    "EVAL",
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3035_INSIDE_MAN",
+   "title": "Inside Man",
+   "imdb_id": "tt0454848",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3036_IN_TIME",
+   "title": "In Time",
+   "imdb_id": "tt1637688",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3037_IRON_MAN2",
+   "title": "Iron Man2",
+   "imdb_id": "tt1228705",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3038_ITS_COMPLICATED",
+   "title": "Its Complicated",
+   "imdb_id": "tt1230414",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3039_JACK_AND_JILL",
+   "title": "Jack And Jill",
+   "imdb_id": "tt0810913",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "9515"
+   ]
+  },
+  {
+   "mad_key": "3040",
+   "title": "3040",
+   "imdb_id": "tt1961175",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3040_JULIE_AND_JULIA",
+   "title": "Julie And Julia",
+   "imdb_id": "tt1135503",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3041_JUST_GO_WITH_IT",
+   "title": "Just Go With It",
+   "imdb_id": "tt1564367",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3042_KARATE_KID",
+   "title": "Karate Kid",
+   "imdb_id": "tt1155076",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3043_KATY_PERRY_PART_OF_ME",
+   "title": "Katy Perry Part Of Me",
+   "imdb_id": "tt2215719",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3045_LAND_OF_THE_LOST",
+   "title": "Land Of The Lost",
+   "imdb_id": "tt0071005",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3046_LARRY_CROWNE",
+   "title": "Larry Crowne",
+   "imdb_id": "tt1583420",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3047_LIFE_OF_PI",
+   "title": "Life Of Pi",
+   "imdb_id": "tt0454876",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3048_LITTLE_FOCKERS",
+   "title": "Little Fockers",
+   "imdb_id": "tt0970866",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3049",
+   "title": "3049",
+   "imdb_id": "tt1800241",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3049_MORNING_GLORY",
+   "title": "Morning Glory",
+   "imdb_id": "tt1126618",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3050",
+   "title": "3050",
+   "imdb_id": "tt3532216",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3050_MR_POPPERS_PENGUINS",
+   "title": "Mr Poppers Penguins",
+   "imdb_id": "tt1396218",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3051_NANNY_MCPHEE_RETURNS",
+   "title": "Nanny Mcphee Returns",
+   "imdb_id": "tt1415283",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3052_NO_STRINGS_ATTACHED",
+   "title": "No Strings Attached",
+   "imdb_id": "tt1411238",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3053_PARENTAL_GUIDANCE",
+   "title": "Parental Guidance",
+   "imdb_id": "tt1047540",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3054_PERCY_JACKSON_LIGHTENING_THIEF",
+   "title": "Percy Jackson Lightening Thief",
+   "imdb_id": "tt0814255",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3055_PROMETHEUS",
+   "title": "Prometheus",
+   "imdb_id": "tt1446714",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3056_PUBLIC_ENEMIES",
+   "title": "Public Enemies",
+   "imdb_id": "tt1152836",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3058_RUBY_SPARKS",
+   "title": "Ruby Sparks",
+   "imdb_id": "tt1839492",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3059",
+   "title": "3059",
+   "imdb_id": "tt2179136",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3060",
+   "title": "3060",
+   "imdb_id": "tt3316948",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3060_SANCTUM",
+   "title": "Sanctum",
+   "imdb_id": "tt0881320",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3061_SNOW_FLOWER",
+   "title": "Snow Flower",
+   "imdb_id": "tt1541995",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3062_SORCERERS_APPRENTICE",
+   "title": "Sorcerers Apprentice",
+   "imdb_id": "tt0963966",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3063_SOUL_SURFER",
+   "title": "Soul Surfer",
+   "imdb_id": "tt1596346",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3066",
+   "title": "3066",
+   "imdb_id": "tt0043278",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3066_THE_ADVENTURES_OF_TINTIN",
+   "title": "The Adventures Of Tintin",
+   "imdb_id": "tt0983193",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3067_THE_ART_OF_GETTING_BY",
+   "title": "The Art Of Getting By",
+   "imdb_id": "tt1645080",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3069_THE_BOUNTY_HUNTER",
+   "title": "The Bounty Hunter",
+   "imdb_id": "tt1038919",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3070",
+   "title": "3070",
+   "imdb_id": "tt6322922",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3070_THE_CALL",
+   "title": "The Call",
+   "imdb_id": "tt1911644",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3071_THE_DESCENDANTS",
+   "title": "The Descendants",
+   "imdb_id": "tt1033575",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3072_THE_GIRL_WITH_THE_DRAGON_TATTOO",
+   "title": "The Girl With The Dragon Tattoo",
+   "imdb_id": "tt1568346",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3073_THE_GUILT_TRIP",
+   "title": "The Guilt Trip",
+   "imdb_id": "tt1694020",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3074_THE_ROOMMATE",
+   "title": "The Roommate",
+   "imdb_id": "tt1265990",
+   "splits": [
+    "EVAL",
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3075_THE_SITTER",
+   "title": "The Sitter",
+   "imdb_id": "tt1366344",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3076_THE_SOCIAL_NETWORK",
+   "title": "The Social Network",
+   "imdb_id": "tt1285016",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3077_THE_VOW",
+   "title": "The Vow",
+   "imdb_id": "tt1606389",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3078_THE_WATCH",
+   "title": "The Watch",
+   "imdb_id": "tt1298649",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3079_THINK_LIKE_A_MAN",
+   "title": "Think Like A Man",
+   "imdb_id": "tt1621045",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3081_THOR",
+   "title": "Thor",
+   "imdb_id": "tt0800369",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3082_TITANIC1",
+   "title": "Titanic1",
+   "imdb_id": "tt0120338",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "1010_TITANIC",
+    "3083_TITANIC2"
+   ]
+  },
+  {
+   "mad_key": "3083_TITANIC2",
+   "title": "Titanic2",
+   "imdb_id": "tt0120338",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "1010_TITANIC",
+    "3082_TITANIC1"
+   ]
+  },
+  {
+   "mad_key": "3084_TOOTH_FAIRY",
+   "title": "Tooth Fairy",
+   "imdb_id": "tt0808510",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3085_TRUE_GRIT",
+   "title": "True Grit",
+   "imdb_id": "tt1403865",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3086_UGLY_TRUTH",
+   "title": "Ugly Truth",
+   "imdb_id": "tt1142988",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": [
+    "1040_The_Ugly_Truth"
+   ]
+  },
+  {
+   "mad_key": "3087_WE_BOUGHT_A_ZOO",
+   "title": "We Bought A Zoo",
+   "imdb_id": "tt1389137",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3088_WHATS_YOUR_NUMBER",
+   "title": "Whats Your Number",
+   "imdb_id": "tt0770703",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3089_XMEN_FIRST_CLASS",
+   "title": "Xmen First Class",
+   "imdb_id": "tt1270798",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3090_YOUNG_ADULT",
+   "title": "Young Adult",
+   "imdb_id": "tt1625346",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3091_ZOMBIELAND",
+   "title": "Zombieland",
+   "imdb_id": "tt1156398",
+   "splits": [
+    "V1-TEST"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3092_ZOOKEEPER",
+   "title": "Zookeeper",
+   "imdb_id": "tt1222817",
+   "splits": [
+    "V1-VAL"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3103",
+   "title": "3103",
+   "imdb_id": "tt1781769",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3106",
+   "title": "3106",
+   "imdb_id": "tt5140878",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3113",
+   "title": "3113",
+   "imdb_id": "tt2798920",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3114",
+   "title": "3114",
+   "imdb_id": "tt2401878",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3117",
+   "title": "3117",
+   "imdb_id": "tt1549572",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3129",
+   "title": "3129",
+   "imdb_id": "tt5206170",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3138",
+   "title": "3138",
+   "imdb_id": "tt1519461",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3146",
+   "title": "3146",
+   "imdb_id": "tt2543164",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3153",
+   "title": "3153",
+   "imdb_id": "tt1430607",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "9535"
+   ]
+  },
+  {
+   "mad_key": "3160",
+   "title": "3160",
+   "imdb_id": "tt2094766",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3170",
+   "title": "3170",
+   "imdb_id": "tt0230011",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3171",
+   "title": "3171",
+   "imdb_id": "tt2406566",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3209",
+   "title": "3209",
+   "imdb_id": "tt3890160",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3239",
+   "title": "3239",
+   "imdb_id": "tt1171222",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3253",
+   "title": "3253",
+   "imdb_id": "tt3628584",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3276",
+   "title": "3276",
+   "imdb_id": "tt4622512",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3277",
+   "title": "3277",
+   "imdb_id": "tt1532958",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3295",
+   "title": "3295",
+   "imdb_id": "tt2771200",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3314",
+   "title": "3314",
+   "imdb_id": "tt3174376",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3339",
+   "title": "3339",
+   "imdb_id": "tt1482393",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3340",
+   "title": "3340",
+   "imdb_id": "tt2224075",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3354",
+   "title": "3354",
+   "imdb_id": "tt2245084",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3376",
+   "title": "3376",
+   "imdb_id": "tt2562232",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3393",
+   "title": "3393",
+   "imdb_id": "tt1825683",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3401",
+   "title": "3401",
+   "imdb_id": "tt7349662",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3408",
+   "title": "3408",
+   "imdb_id": "tt1856101",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3414",
+   "title": "3414",
+   "imdb_id": "tt1620935",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3417",
+   "title": "3417",
+   "imdb_id": "tt0454084",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3447",
+   "title": "3447",
+   "imdb_id": "tt3722062",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3464",
+   "title": "3464",
+   "imdb_id": "tt4629266",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3480",
+   "title": "3480",
+   "imdb_id": "tt5884230",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3482",
+   "title": "3482",
+   "imdb_id": "tt3704700",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3500",
+   "title": "3500",
+   "imdb_id": "tt5716464",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3509",
+   "title": "3509",
+   "imdb_id": "tt3682448",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3510",
+   "title": "3510",
+   "imdb_id": "tt0398808",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3513",
+   "title": "3513",
+   "imdb_id": "tt1473832",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3521",
+   "title": "3521",
+   "imdb_id": "tt5805752",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3548",
+   "title": "3548",
+   "imdb_id": "tt6339042",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3575",
+   "title": "3575",
+   "imdb_id": "tt3707106",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3590",
+   "title": "3590",
+   "imdb_id": "tt5726616",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3599",
+   "title": "3599",
+   "imdb_id": "tt0092718",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3611",
+   "title": "3611",
+   "imdb_id": "tt2091256",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3625",
+   "title": "3625",
+   "imdb_id": "tt2989524",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3720",
+   "title": "3720",
+   "imdb_id": "tt1823672",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3743",
+   "title": "3743",
+   "imdb_id": "tt0371606",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3759",
+   "title": "3759",
+   "imdb_id": "tt0493405",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3773",
+   "title": "3773",
+   "imdb_id": "tt4575576",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3820",
+   "title": "3820",
+   "imdb_id": "tt2380307",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3834",
+   "title": "3834",
+   "imdb_id": "tt4682786",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3837",
+   "title": "3837",
+   "imdb_id": "tt2126235",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3858",
+   "title": "3858",
+   "imdb_id": "tt3322364",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3905",
+   "title": "3905",
+   "imdb_id": "tt2428170",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3911",
+   "title": "3911",
+   "imdb_id": "tt2554274",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3922",
+   "title": "3922",
+   "imdb_id": "tt3268340",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "3977",
+   "title": "3977",
+   "imdb_id": "tt4555426",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4001",
+   "title": "4001",
+   "imdb_id": "tt3053228",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4007",
+   "title": "4007",
+   "imdb_id": "tt2101341",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4010",
+   "title": "4010",
+   "imdb_id": "tt1431045",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4017",
+   "title": "4017",
+   "imdb_id": "tt5463162",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4031",
+   "title": "4031",
+   "imdb_id": "tt1137450",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4043",
+   "title": "4043",
+   "imdb_id": "tt1860357",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4053",
+   "title": "4053",
+   "imdb_id": "tt1172049",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4061",
+   "title": "4061",
+   "imdb_id": "tt1837636",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4071",
+   "title": "4071",
+   "imdb_id": "tt5390504",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4080",
+   "title": "4080",
+   "imdb_id": "tt3172532",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4082",
+   "title": "4082",
+   "imdb_id": "tt6003368",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4143",
+   "title": "4143",
+   "imdb_id": "tt4160708",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4156",
+   "title": "4156",
+   "imdb_id": "tt0036775",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "0010_Frau_Ohne_Gewissen"
+   ]
+  },
+  {
+   "mad_key": "4200",
+   "title": "4200",
+   "imdb_id": "tt2096672",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4204",
+   "title": "4204",
+   "imdb_id": "tt5013056",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4210",
+   "title": "4210",
+   "imdb_id": "tt4701724",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4253",
+   "title": "4253",
+   "imdb_id": "tt1535108",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4266",
+   "title": "4266",
+   "imdb_id": "tt0375735",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4299",
+   "title": "4299",
+   "imdb_id": "tt0413099",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4303",
+   "title": "4303",
+   "imdb_id": "tt7026672",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4305",
+   "title": "4305",
+   "imdb_id": "tt2937696",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4368",
+   "title": "4368",
+   "imdb_id": "tt1966359",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4377",
+   "title": "4377",
+   "imdb_id": "tt2671706",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4378",
+   "title": "4378",
+   "imdb_id": "tt3411444",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4390",
+   "title": "4390",
+   "imdb_id": "tt5711148",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4423",
+   "title": "4423",
+   "imdb_id": "tt3401882",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4434",
+   "title": "4434",
+   "imdb_id": "tt2039338",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4451",
+   "title": "4451",
+   "imdb_id": "tt0119137",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4455",
+   "title": "4455",
+   "imdb_id": "tt2381941",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4460",
+   "title": "4460",
+   "imdb_id": "tt2112152",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4480",
+   "title": "4480",
+   "imdb_id": "tt1100089",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4489",
+   "title": "4489",
+   "imdb_id": "tt1142977",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4528",
+   "title": "4528",
+   "imdb_id": "tt2294629",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4535",
+   "title": "4535",
+   "imdb_id": "tt3977462",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4551",
+   "title": "4551",
+   "imdb_id": "tt2704998",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4576",
+   "title": "4576",
+   "imdb_id": "tt0322389",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4578",
+   "title": "4578",
+   "imdb_id": "tt1981128",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4587",
+   "title": "4587",
+   "imdb_id": "tt5052448",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4596",
+   "title": "4596",
+   "imdb_id": "tt1219827",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4597",
+   "title": "4597",
+   "imdb_id": "tt6111628",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4608",
+   "title": "4608",
+   "imdb_id": "tt4481414",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4611",
+   "title": "4611",
+   "imdb_id": "tt0210070",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4618",
+   "title": "4618",
+   "imdb_id": "tt3564472",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4634",
+   "title": "4634",
+   "imdb_id": "tt4824308",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4635",
+   "title": "4635",
+   "imdb_id": "tt6652708",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4638",
+   "title": "4638",
+   "imdb_id": "tt2404233",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4644",
+   "title": "4644",
+   "imdb_id": "tt2568862",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4664",
+   "title": "4664",
+   "imdb_id": "tt1653665",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4670",
+   "title": "4670",
+   "imdb_id": "tt2417712",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4671",
+   "title": "4671",
+   "imdb_id": "tt1051904",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4684",
+   "title": "4684",
+   "imdb_id": "tt4270516",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4702",
+   "title": "4702",
+   "imdb_id": "tt0947810",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4709",
+   "title": "4709",
+   "imdb_id": "tt2724532",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4719",
+   "title": "4719",
+   "imdb_id": "tt3896198",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4728",
+   "title": "4728",
+   "imdb_id": "tt0031398",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4740",
+   "title": "4740",
+   "imdb_id": "tt2119532",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4741",
+   "title": "4741",
+   "imdb_id": "tt0475290",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4753",
+   "title": "4753",
+   "imdb_id": "tt4856322",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4772",
+   "title": "4772",
+   "imdb_id": "tt0424136",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4778",
+   "title": "4778",
+   "imdb_id": "tt3072482",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4797",
+   "title": "4797",
+   "imdb_id": "tt0395571",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4798",
+   "title": "4798",
+   "imdb_id": "tt0124718",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4813",
+   "title": "4813",
+   "imdb_id": "tt2582782",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4815",
+   "title": "4815",
+   "imdb_id": "tt0411477",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4839",
+   "title": "4839",
+   "imdb_id": "tt4846340",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4880",
+   "title": "4880",
+   "imdb_id": "tt3671542",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4884",
+   "title": "4884",
+   "imdb_id": "tt4419364",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4888",
+   "title": "4888",
+   "imdb_id": "tt1981637",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4901",
+   "title": "4901",
+   "imdb_id": "tt0097523",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4902",
+   "title": "4902",
+   "imdb_id": "tt0119310",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4914",
+   "title": "4914",
+   "imdb_id": "tt1535438",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4925",
+   "title": "4925",
+   "imdb_id": "tt5478478",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4929",
+   "title": "4929",
+   "imdb_id": "tt2967224",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4933",
+   "title": "4933",
+   "imdb_id": "tt2510894",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4936",
+   "title": "4936",
+   "imdb_id": "tt0837562",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4950",
+   "title": "4950",
+   "imdb_id": "tt1292566",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4962",
+   "title": "4962",
+   "imdb_id": "tt6573444",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4970",
+   "title": "4970",
+   "imdb_id": "tt5022702",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4977",
+   "title": "4977",
+   "imdb_id": "tt0097550",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4982",
+   "title": "4982",
+   "imdb_id": "tt6791096",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "4992",
+   "title": "4992",
+   "imdb_id": "tt1490785",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5014",
+   "title": "5014",
+   "imdb_id": "tt3416828",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5041",
+   "title": "5041",
+   "imdb_id": "tt1390411",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5055",
+   "title": "5055",
+   "imdb_id": "tt1628841",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5063",
+   "title": "5063",
+   "imdb_id": "tt1942884",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5074",
+   "title": "5074",
+   "imdb_id": "tt1969062",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5093",
+   "title": "5093",
+   "imdb_id": "tt5726086",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5101",
+   "title": "5101",
+   "imdb_id": "tt0816692",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5118",
+   "title": "5118",
+   "imdb_id": "tt3221698",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5139",
+   "title": "5139",
+   "imdb_id": "tt3393786",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5144",
+   "title": "5144",
+   "imdb_id": "tt1619029",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5217",
+   "title": "5217",
+   "imdb_id": "tt3348730",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5236",
+   "title": "5236",
+   "imdb_id": "tt4425200",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5237",
+   "title": "5237",
+   "imdb_id": "tt0040495",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5257",
+   "title": "5257",
+   "imdb_id": "tt2283362",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5259",
+   "title": "5259",
+   "imdb_id": "tt1640484",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5265",
+   "title": "5265",
+   "imdb_id": "tt1617661",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5270",
+   "title": "5270",
+   "imdb_id": "tt4881806",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5283",
+   "title": "5283",
+   "imdb_id": "tt0974015",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5293",
+   "title": "5293",
+   "imdb_id": "tt4139124",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5308",
+   "title": "5308",
+   "imdb_id": "tt1650554",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5335",
+   "title": "5335",
+   "imdb_id": "tt1972591",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5366",
+   "title": "5366",
+   "imdb_id": "tt3731562",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5367",
+   "title": "5367",
+   "imdb_id": "tt3850590",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5369",
+   "title": "5369",
+   "imdb_id": "tt4302938",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5417",
+   "title": "5417",
+   "imdb_id": "tt1216492",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5420",
+   "title": "5420",
+   "imdb_id": "tt3892172",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5432",
+   "title": "5432",
+   "imdb_id": "tt0486761",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5449",
+   "title": "5449",
+   "imdb_id": "tt5442430",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5461",
+   "title": "5461",
+   "imdb_id": "tt5619332",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5469",
+   "title": "5469",
+   "imdb_id": "tt4786282",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5473",
+   "title": "5473",
+   "imdb_id": "tt0275847",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5477",
+   "title": "5477",
+   "imdb_id": "tt0443272",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5494",
+   "title": "5494",
+   "imdb_id": "tt2361317",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5506",
+   "title": "5506",
+   "imdb_id": "tt3300542",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5510",
+   "title": "5510",
+   "imdb_id": "tt0490166",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5511",
+   "title": "5511",
+   "imdb_id": "tt1091191",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5522",
+   "title": "5522",
+   "imdb_id": "tt1276104",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5563",
+   "title": "5563",
+   "imdb_id": "tt5164432",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5565",
+   "title": "5565",
+   "imdb_id": "tt4669986",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5568",
+   "title": "5568",
+   "imdb_id": "tt1366338",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5574",
+   "title": "5574",
+   "imdb_id": "tt2872732",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5575",
+   "title": "5575",
+   "imdb_id": "tt0049456",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5577",
+   "title": "5577",
+   "imdb_id": "tt1870425",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5583",
+   "title": "5583",
+   "imdb_id": "tt1392190",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5594",
+   "title": "5594",
+   "imdb_id": "tt3471098",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5605",
+   "title": "5605",
+   "imdb_id": "tt2023587",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5607",
+   "title": "5607",
+   "imdb_id": "tt6911608",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5634",
+   "title": "5634",
+   "imdb_id": "tt2929690",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5641",
+   "title": "5641",
+   "imdb_id": "tt5175450",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5649",
+   "title": "5649",
+   "imdb_id": "tt5301662",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5677",
+   "title": "5677",
+   "imdb_id": "tt4046784",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5678",
+   "title": "5678",
+   "imdb_id": "tt4500922",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5682",
+   "title": "5682",
+   "imdb_id": "tt2097298",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5685",
+   "title": "5685",
+   "imdb_id": "tt2582496",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5700",
+   "title": "5700",
+   "imdb_id": "tt0290002",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5735",
+   "title": "5735",
+   "imdb_id": "tt0329374",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5737",
+   "title": "5737",
+   "imdb_id": "tt0238414",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5743",
+   "title": "5743",
+   "imdb_id": "tt4981636",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5749",
+   "title": "5749",
+   "imdb_id": "tt2649554",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5752",
+   "title": "5752",
+   "imdb_id": "tt2823054",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5758",
+   "title": "5758",
+   "imdb_id": "tt1647668",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5762",
+   "title": "5762",
+   "imdb_id": "tt2293640",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5792",
+   "title": "5792",
+   "imdb_id": "tt1935859",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5807",
+   "title": "5807",
+   "imdb_id": "tt2872462",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5814",
+   "title": "5814",
+   "imdb_id": "tt4209788",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5818",
+   "title": "5818",
+   "imdb_id": "tt2241351",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5819",
+   "title": "5819",
+   "imdb_id": "tt1210166",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5828",
+   "title": "5828",
+   "imdb_id": "tt3095734",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5852",
+   "title": "5852",
+   "imdb_id": "tt3045616",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5865",
+   "title": "5865",
+   "imdb_id": "tt0339412",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5872",
+   "title": "5872",
+   "imdb_id": "tt0119718",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5873",
+   "title": "5873",
+   "imdb_id": "tt0123179",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5898",
+   "title": "5898",
+   "imdb_id": "tt0279967",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5900",
+   "title": "5900",
+   "imdb_id": "tt0408306",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5913",
+   "title": "5913",
+   "imdb_id": "tt3402236",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5923",
+   "title": "5923",
+   "imdb_id": "tt5518906",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5950",
+   "title": "5950",
+   "imdb_id": "tt0110612",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "5958",
+   "title": "5958",
+   "imdb_id": "tt5474644",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6012",
+   "title": "6012",
+   "imdb_id": "tt2369135",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6013",
+   "title": "6013",
+   "imdb_id": "tt3531824",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6022",
+   "title": "6022",
+   "imdb_id": "tt6408226",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6048",
+   "title": "6048",
+   "imdb_id": "tt2011159",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6055",
+   "title": "6055",
+   "imdb_id": "tt4550098",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6057",
+   "title": "6057",
+   "imdb_id": "tt2024469",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6076",
+   "title": "6076",
+   "imdb_id": "tt3110958",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6086",
+   "title": "6086",
+   "imdb_id": "tt1483013",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6090",
+   "title": "6090",
+   "imdb_id": "tt5164214",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6137",
+   "title": "6137",
+   "imdb_id": "tt3829920",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6153",
+   "title": "6153",
+   "imdb_id": "tt4158876",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6154",
+   "title": "6154",
+   "imdb_id": "tt1204977",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6156",
+   "title": "6156",
+   "imdb_id": "tt1018765",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6177",
+   "title": "6177",
+   "imdb_id": "tt1563742",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6186",
+   "title": "6186",
+   "imdb_id": "tt2557478",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6194",
+   "title": "6194",
+   "imdb_id": "tt3332064",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6224",
+   "title": "6224",
+   "imdb_id": "tt1355644",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6232",
+   "title": "6232",
+   "imdb_id": "tt4572514",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6319",
+   "title": "6319",
+   "imdb_id": "tt2058673",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6334",
+   "title": "6334",
+   "imdb_id": "tt3960412",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6394",
+   "title": "6394",
+   "imdb_id": "tt4341582",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6402",
+   "title": "6402",
+   "imdb_id": "tt0110932",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6491",
+   "title": "6491",
+   "imdb_id": "tt1855325",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6521",
+   "title": "6521",
+   "imdb_id": "tt1318514",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6607",
+   "title": "6607",
+   "imdb_id": "tt4466894",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6613",
+   "title": "6613",
+   "imdb_id": "tt4441150",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6617",
+   "title": "6617",
+   "imdb_id": "tt6951892",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6629",
+   "title": "6629",
+   "imdb_id": "tt1700841",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6636",
+   "title": "6636",
+   "imdb_id": "tt2140373",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6655",
+   "title": "6655",
+   "imdb_id": "tt0446029",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6656",
+   "title": "6656",
+   "imdb_id": "tt1727776",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6672",
+   "title": "6672",
+   "imdb_id": "tt1217213",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6685",
+   "title": "6685",
+   "imdb_id": "tt1020072",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6701",
+   "title": "6701",
+   "imdb_id": "tt1121096",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6706",
+   "title": "6706",
+   "imdb_id": "tt1956620",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6741",
+   "title": "6741",
+   "imdb_id": "tt2296777",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6769",
+   "title": "6769",
+   "imdb_id": "tt3397884",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6770",
+   "title": "6770",
+   "imdb_id": "tt5052474",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6775",
+   "title": "6775",
+   "imdb_id": "tt0490215",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6810",
+   "title": "6810",
+   "imdb_id": "tt1564585",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6811",
+   "title": "6811",
+   "imdb_id": "tt5758778",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6816",
+   "title": "6816",
+   "imdb_id": "tt2072233",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6819",
+   "title": "6819",
+   "imdb_id": "tt4573516",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6832",
+   "title": "6832",
+   "imdb_id": "tt4184878",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6833",
+   "title": "6833",
+   "imdb_id": "tt2398241",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6837",
+   "title": "6837",
+   "imdb_id": "tt2334871",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6859",
+   "title": "6859",
+   "imdb_id": "tt3778644",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6869",
+   "title": "6869",
+   "imdb_id": "tt0108186",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6870",
+   "title": "6870",
+   "imdb_id": "tt3210686",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6878",
+   "title": "6878",
+   "imdb_id": "tt5688932",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6890",
+   "title": "6890",
+   "imdb_id": "tt1164647",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6952",
+   "title": "6952",
+   "imdb_id": "tt2527338",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6959",
+   "title": "6959",
+   "imdb_id": "tt2488496",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6992",
+   "title": "6992",
+   "imdb_id": "tt3316960",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "6994",
+   "title": "6994",
+   "imdb_id": "tt0348124",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7001",
+   "title": "7001",
+   "imdb_id": "tt4624424",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7005",
+   "title": "7005",
+   "imdb_id": "tt0480011",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7007",
+   "title": "7007",
+   "imdb_id": "tt4191054",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7026",
+   "title": "7026",
+   "imdb_id": "tt0491175",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7036",
+   "title": "7036",
+   "imdb_id": "tt3263904",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7050",
+   "title": "7050",
+   "imdb_id": "tt7690670",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7055",
+   "title": "7055",
+   "imdb_id": "tt0859635",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7131",
+   "title": "7131",
+   "imdb_id": "tt1291150",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7195",
+   "title": "7195",
+   "imdb_id": "tt1872181",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7196",
+   "title": "7196",
+   "imdb_id": "tt1440728",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7243",
+   "title": "7243",
+   "imdb_id": "tt1596363",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7682",
+   "title": "7682",
+   "imdb_id": "tt0800080",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "7882",
+   "title": "7882",
+   "imdb_id": "tt4501454",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8152",
+   "title": "8152",
+   "imdb_id": "tt4052882",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8276",
+   "title": "8276",
+   "imdb_id": "tt1324999",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8295",
+   "title": "8295",
+   "imdb_id": "tt3488710",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8346",
+   "title": "8346",
+   "imdb_id": "tt0993846",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8496",
+   "title": "8496",
+   "imdb_id": "tt2109248",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8578",
+   "title": "8578",
+   "imdb_id": "tt7334528",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8587",
+   "title": "8587",
+   "imdb_id": "tt1496025",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8589",
+   "title": "8589",
+   "imdb_id": "tt3462710",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8593",
+   "title": "8593",
+   "imdb_id": "tt4761916",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8598",
+   "title": "8598",
+   "imdb_id": "tt0186654",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8601",
+   "title": "8601",
+   "imdb_id": "tt7153766",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8608",
+   "title": "8608",
+   "imdb_id": "tt6499752",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8616",
+   "title": "8616",
+   "imdb_id": "tt1524930",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8618",
+   "title": "8618",
+   "imdb_id": "tt2239822",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8637",
+   "title": "8637",
+   "imdb_id": "tt1976009",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8734",
+   "title": "8734",
+   "imdb_id": "tt0103241",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8766",
+   "title": "8766",
+   "imdb_id": "tt2582802",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8767",
+   "title": "8767",
+   "imdb_id": "tt3553442",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "8811",
+   "title": "8811",
+   "imdb_id": "tt1072748",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9110",
+   "title": "9110",
+   "imdb_id": "tt0087469",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9277",
+   "title": "9277",
+   "imdb_id": "tt2911666",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9380",
+   "title": "9380",
+   "imdb_id": "tt4807408",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9384",
+   "title": "9384",
+   "imdb_id": "tt4154664",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9386",
+   "title": "9386",
+   "imdb_id": "tt8085790",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9387",
+   "title": "9387",
+   "imdb_id": "tt4126476",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9419",
+   "title": "9419",
+   "imdb_id": "tt1253864",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9421",
+   "title": "9421",
+   "imdb_id": "tt0384642",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9451",
+   "title": "9451",
+   "imdb_id": "tt0371746",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9456",
+   "title": "9456",
+   "imdb_id": "tt4154756",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9460",
+   "title": "9460",
+   "imdb_id": "tt6483364",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9461",
+   "title": "9461",
+   "imdb_id": "tt7083526",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9462",
+   "title": "9462",
+   "imdb_id": "tt6348138",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9481",
+   "title": "9481",
+   "imdb_id": "tt4154796",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9482",
+   "title": "9482",
+   "imdb_id": "tt2126355",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9488",
+   "title": "9488",
+   "imdb_id": "tt0265298",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9502",
+   "title": "9502",
+   "imdb_id": "tt0234215",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9504",
+   "title": "9504",
+   "imdb_id": "tt0094898",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9509",
+   "title": "9509",
+   "imdb_id": "tt6722030",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9510",
+   "title": "9510",
+   "imdb_id": "tt1946502",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9515",
+   "title": "9515",
+   "imdb_id": "tt0810913",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "3039_JACK_AND_JILL"
+   ]
+  },
+  {
+   "mad_key": "9519",
+   "title": "9519",
+   "imdb_id": "tt5884052",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9526",
+   "title": "9526",
+   "imdb_id": "tt0437086",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9528",
+   "title": "9528",
+   "imdb_id": "tt4913966",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9529",
+   "title": "9529",
+   "imdb_id": "tt5461944",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9535",
+   "title": "9535",
+   "imdb_id": "tt1430607",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": [
+    "3153"
+   ]
+  },
+  {
+   "mad_key": "9552",
+   "title": "9552",
+   "imdb_id": "tt0450405",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9555",
+   "title": "9555",
+   "imdb_id": "tt0120630",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9575",
+   "title": "9575",
+   "imdb_id": "tt1588173",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9576",
+   "title": "9576",
+   "imdb_id": "tt0073195",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9583",
+   "title": "9583",
+   "imdb_id": "tt0115820",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9595",
+   "title": "9595",
+   "imdb_id": "tt1399103",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9606",
+   "title": "9606",
+   "imdb_id": "tt2294449",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9615",
+   "title": "9615",
+   "imdb_id": "tt5113040",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9617",
+   "title": "9617",
+   "imdb_id": "tt1298644",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9618",
+   "title": "9618",
+   "imdb_id": "tt3741700",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9619",
+   "title": "9619",
+   "imdb_id": "tt7752126",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9620",
+   "title": "9620",
+   "imdb_id": "tt8385474",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9638",
+   "title": "9638",
+   "imdb_id": "tt0107120",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9642",
+   "title": "9642",
+   "imdb_id": "tt0995039",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9644",
+   "title": "9644",
+   "imdb_id": "tt5635086",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9647",
+   "title": "9647",
+   "imdb_id": "tt2283336",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9654",
+   "title": "9654",
+   "imdb_id": "tt0972785",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9659",
+   "title": "9659",
+   "imdb_id": "tt6146586",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9676",
+   "title": "9676",
+   "imdb_id": "tt4701182",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9689",
+   "title": "9689",
+   "imdb_id": "tt2717822",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9719",
+   "title": "9719",
+   "imdb_id": "tt3654796",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9724",
+   "title": "9724",
+   "imdb_id": "tt0407304",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9732",
+   "title": "9732",
+   "imdb_id": "tt8079248",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9733",
+   "title": "9733",
+   "imdb_id": "tt3361792",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9735",
+   "title": "9735",
+   "imdb_id": "tt0146316",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9737",
+   "title": "9737",
+   "imdb_id": "tt6320628",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9738",
+   "title": "9738",
+   "imdb_id": "tt0198781",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9741",
+   "title": "9741",
+   "imdb_id": "tt0298814",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9747",
+   "title": "9747",
+   "imdb_id": "tt0129290",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9750",
+   "title": "9750",
+   "imdb_id": "tt0290095",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9751",
+   "title": "9751",
+   "imdb_id": "tt0413895",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9754",
+   "title": "9754",
+   "imdb_id": "tt7456310",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9756",
+   "title": "9756",
+   "imdb_id": "tt0047296",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9761",
+   "title": "9761",
+   "imdb_id": "tt0389790",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9773",
+   "title": "9773",
+   "imdb_id": "tt0117218",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9774",
+   "title": "9774",
+   "imdb_id": "tt8350360",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9785",
+   "title": "9785",
+   "imdb_id": "tt0249462",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9799",
+   "title": "9799",
+   "imdb_id": "tt0120749",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9846",
+   "title": "9846",
+   "imdb_id": "tt0091042",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9896",
+   "title": "9896",
+   "imdb_id": "tt2713180",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9906",
+   "title": "9906",
+   "imdb_id": "tt0319343",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9920",
+   "title": "9920",
+   "imdb_id": "tt3315342",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  },
+  {
+   "mad_key": "9952",
+   "title": "9952",
+   "imdb_id": "tt0099653",
+   "splits": [
+    "TRAIN"
+   ],
+   "shares_imdb_with": []
+  }
+ ]
+}

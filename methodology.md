@@ -40,7 +40,10 @@ the check must give both annotators the *same* material.
 Seven stages in two phases. **①–⑤ are exploratory data familiarization**: build a corpus you
 didn't write, then get close enough to it to know what's in it and what to call things.
 **⑥–⑦ are the coding**, done by a human against that corpus. Expect to run ③–⑤ twice; we did,
-and the first pass was wrong.
+and the first pass was wrong. Stages ⑧–⑨ measure agreement; **⑩–⑪ generate evaluation cases
+from the finished codebook and review them blind** (§6) — the first use of the taxonomy for
+something other than describing the corpus, and the stage that found boundaries the corpus
+never stressed.
 
 Neither phase substitutes for the other. Skip familiarization and you open-code a corpus
 whose register you never fixed, so whole goal classes are missing before you start (E6).
@@ -415,7 +418,7 @@ contradict its own condition sentence is a data-entry error, not a finding.
 
 **E12 · A rater harness that exits zero with the work unfinished.** Reasoning tokens draw on
 the same output budget as the answer. At high effort our raters spent ~550 tokens per item, so
-an 85-item batch needed ~48k against a 16k cap; the reply truncated to empty, the harness
+an 85-item batch needed ~48k against a 16k cap; the reply truncated to empty, the rater harness
 parsed nothing, and the run **exited successfully** with a third of its items missing. It was
 caught by eyeballing row counts. Two fixes, and only the second generalizes: size the cap for
 reasoning plus answer, and **bisect whatever comes back unlabelled** — relabel the missing
@@ -431,6 +434,24 @@ without paying for the run again — and the reading we took from the labels alo
 (§4). **But persist the readable fields, not the response object:** one provider returns a
 ~41KB opaque reasoning signature per call, which is 96% of the payload and inspectable by
 nobody.
+
+**E13 · Batching destroys independence, and it is not fixable by prompting.** Our first full
+presence run sent 85 entries per call to save tokens. Every judgment in a call then conditions
+on the others: the rater sets a threshold once and applies it down the block, so a call that
+opens with three commentary lines labels the fourth more like commentary than it would alone.
+We noticed only because per-call variance was too structured — the *same* entry flipped
+depending on which entries it travelled with.
+
+The damage is worse than noise. We had already written the instability up as a finding about
+one model family before recognising it as our own artifact; the labels alone could not
+distinguish "this family applies a different rule" from "we asked the question 85 at a time."
+
+**One call per entry is structural, not promptable.** No instruction makes a model forget the
+other 84 items in its context. The token cost is the price of the measurement: with a shared
+prefix the run is ~2× the naive cost, and independence is the thing being bought. The batched
+run is kept at [`llm-labels/presencev3/`](llm-labels/presencev3/) because it *is* the evidence
+for this, and comparing it against `presencev4` is the cheapest way to see the size of the
+effect.
 
 **E11 · The coding tool stripped part of the data.** One corpus file carried an inline
 addressee marker on every line, recording who the speaker was talking to. The tagger treated
@@ -754,3 +775,134 @@ gap between them is this study's main result about its own method: an agent hand
 definition reproduces the definition's shape, and a human handed the same definition and no
 categories does not. That gap is the reason familiarization can't be the last step — not a
 reason to skip it.
+
+## 6. Generating cases from the taxonomy
+
+Two stages past the coding, and the first use of the taxonomy for something other than
+describing the corpus. **⑩ generates evaluation cases from the codebook; ⑪ reviews them
+blind.** The pair is a loop: ⑪ finds defects in ⑩, and — this is the part worth having —
+it also finds defects in the *codebook*, because generation stresses boundaries the corpus
+never happened to contain.
+
+**⑩ Generate the label first and the sentence from it.** Hand-authoring a case gives you an
+utterance and leaves you to label it, which is the same annotation problem again at a smaller
+scale. Sampling slot values, deriving the expected outcome from those slots, and only then
+filling a syntactic frame gives all three at once — and the label cannot drift from the
+sentence, because the sentence was derived from the label.
+[`generate.py`](generate.py) does this in three layers:
+
+- **grammar** — slots plus several frames per leaf, so the same meaning appears in
+  structurally different sentences;
+- **mutation** — surface transforms that must preserve the label, composed at most one per
+  family (two ASR corruptions on a short utterance stop being a recognition error);
+- **retrospective expansion** — [arXiv 2607.20734](https://arxiv.org/abs/2607.20734): place
+  the generated case as the *final* turn and synthesise history backwards through argument
+  reveal, argument revision and function switch. Because the last turn is the anchor by
+  construction, the expected outcome computed in layer one still scores it. Their three
+  transitions land on three of our open problems — reveal is goal elicitation, revision is
+  the user who does not yet know what they want, and switch produces a goal boundary with a
+  known cut point.
+
+**Every transform must validate its own output.** Three of the four defect classes below are
+the same failure: a transform that fired without checking what it produced.
+
+**⑪ Review blind, and make the blindness structural.** The reviewer sees the turns and nothing
+else — no label, binding, group, mutation name or transition tag in the page, with the answer
+key written to a file the app never loads ([`build_review.py`](build_review.py)). Hiding the
+labels in the UI is not enough; they must be absent from the payload, or the review is only as
+blind as the reviewer's willingness not to look.
+
+**Score the generator, not the person.** A disagreement means the case is suspect — either the
+utterance does not express the goal it was built from, or the label is wrong.
+[`score_review.py`](score_review.py) reports it as a bug list. Where the human *agrees*, the
+case is well-formed and the label recoverable, so a model that misses it is wrong rather than
+unlucky; that is what makes the set usable as an eval at all.
+
+### What three rounds found
+
+101 general cases, then 72 targeted at the first round's fixes, then 24 in a matched design.
+Recovery went 85% → 88%, but the useful number is per-group: by round two every group except
+the adversarials was at or near 100%, which is what let round three be 24 cases instead of
+another hundred.
+
+**Generation finds codebook boundaries the corpus never stressed.** `"who's the man in the
+grey coat"` was generated as `actor identification` and a blind router assigned it
+`immediate factual query` 4/4 — while frames naming an actor went 0/4 the other way. The
+codebook is right and the generator was wrong: an unspecified *who is that* defaults to the
+**character**, and asking who a character is is an immediate-level film query. The corpus never
+forced the distinction because it never contained a matched pair. The fix produced one: same
+referent, one discriminating word, both leaves in the same blind set.
+
+**Some transforms cannot change the label, and the codebook says so.** Conditions are
+**agent-neutral outcome states** — *"the desired loudness is achieved"*, not *"Rumi achieves
+it"*. So a transform that changes **who acts** cannot flip the label: the speaker could still
+tell, and would still mind. `"tell your brother to turn the sound up"` kept its goal 4/4 and
+0/3 across two rounds. Only a transform that changes whether the outcome is *wanted* can flip
+it — self-cancellation, hypothetical mention, reporting a request not made, all of which held.
+
+**A vocative is the exception, and only for kin.** A first name does not remove the goal
+(0/3 in a matched design), but *mum* / *dad* does — 8/9, across both 📺 mutate leaves (3/3) and
+ℹ️ query leaves (5/6), so it is not confounded with the facet. A known parent/child relation
+selects the addressee in a way a first name does not. This began as the coder's unprompted
+n=1 remark and survived a round designed to kill it.
+
+**Labelled negatives are the payoff.** Goal *presence* is the weakest thing this study
+measures (κ ≈ 0.53 at stage ⑨), and the corpus contains few `no goal` cases anyone is confident
+about. Building a negative *from* a positive gives certainty by construction. One of them also
+produced the label the corpus could not: reported speech — `she just said "turn it up"` — drew
+`can't tell` 4/4, twice, so quoting a request is a **`can't tell` generator**, which is the one
+answer we had no way to synthesise.
+
+<details><summary><b>Errata E14–E18</b> — the generation stages</summary>
+
+**E14 · Shared vocabulary reunited two banks that were deliberately split.** Label-preserving
+and label-changing transforms live in separate sets precisely so one cannot be mistaken for the
+other. That did not prevent `"hey, "` appearing in both — as an address term in one and a
+third-party vocative in the other — so one surface form carried two opposite expected labels,
+and a blind router recovered the original goal 3/3. Splitting the *sets* is not enough; the
+**vocabulary** must be named constants with a disjointness assert at import. Inline literals
+make the collision invisible.
+
+**E15 · Transforms that do not validate their own output.** A pronoun substitution produced
+`"who's him"` (object case in subject position). A clause trim produced `"rewind to where
+charlie who wears a name badge"` — it cut at the comma and took the relative clause, leaving
+the main predicate behind. A keyword compressor produced `"the bit with plunked and
+stanchions"`, having selected the *longest* words, which is a proxy for rarity and therefore
+games the uniqueness check it was supposed to pass. In each case the transform fired and
+emitted; none checked whether the result was still a sentence, still unique, or still the same
+meaning. **A transform that cannot reject its own output will emit unanswerable cases and
+report them as coverage.**
+
+**E16 · Frames sampled independently of the values they must combine with.** Five occurrences
+before it was treated as the default case: a character description paired with another
+character's actor; a flip frame paired with the wrong `asked_for`; a degree slot that had to
+sit both before and after its adjective; a politeness prefix on a declarative
+(`"could you thirty seconds back, please"`); and a lookup key used as a noun phrase
+(`"what's the how far in we are"`). **Co-variation is the default assumption in a grammar, not
+the exception** — if a frame is valid for only some slot values, the frame and the values are
+one choice.
+
+**E17 · Compression must be re-checked for uniqueness, not just applied.** Shortening a
+retrieval query can destroy the referent, which makes the case *unanswerable* rather than
+*harder*. A third to a half of the most-compressed queries fail this check and are discarded.
+Discarding them silently is the correct behaviour; emitting them would look like a hard test
+set and measure nothing.
+
+**E18 · Some cases have no label, and must not be scored.** A non-kin name vocative split the
+coder 2/6, inconsistently within the same name, and no rule separates the two halves. Asserting
+a label in either bank would manufacture agreement or disagreement that is not there. Such
+cases are still worth generating — they are exactly where one wants to ask whether models split
+the way a human does — but that is a **distribution** question, not an accuracy question, and
+they are excluded from every percentage. A third bucket is cheaper than a wrong label.
+
+</details>
+
+### What the generated set does not cover
+
+Five leaves have grammars. The `judge-sufficiency` class is deliberately absent: its conditions
+assert a change in the user's head with no referent to check against, so generating cases there
+would produce fixtures with no verdict ([`evals.md`](evals.md)). `can't tell` has no generator
+of its own beyond the reported-speech route, and certainty by construction is the one thing that
+label cannot have. And the seek cases inherit their source's defects — some MAD-eval
+transcription is ungrammatical (`"Jeep thrown up on a cubicle"`), which puts a floor on how
+natural the retrieval queries can read.
