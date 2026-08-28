@@ -61,6 +61,11 @@ rather than by re-running. A reader who can't open them can't check those claims
 
 ## Not on the remote
 
+`local/` also holds the generated fixtures, the blind-review app, its answer key, the three
+rounds of answers, and the AD event streams — the last of these carry copyrighted description
+text, and the fixtures quote it. Only the derived index (`catalogue/ad-index.json`) and the
+film list (`catalogue/mad-films.json`) are committed.
+
 `local/` holds the three superseded standalone tools and the builder they used. Two of them
 render pre-rename leaf names and pre-v3 labels, so opening one misrepresents the study; they
 stay on disk only until the single-file workbench is signed off. `local/standalone-apps/tagger.html`
@@ -79,6 +84,20 @@ under a discoverable name if the workbench replaces it for good.
 | `reconcile.py` | round-one reconciliation and the disagreement agenda |
 | `kappa_matrix.py`, `apply_plots.py` | the heatmaps and their CSVs |
 | `explorer/build_app.py` | assembles the workbench from one payload |
+| `router.py` | routing decisions from a model — one call per case, resumable |
+| `routing_matrix.py` | routing confusion over the full goal space, plus the heatmap |
+| `run_eval.py` | end-to-end: fake player, perfect/faulty/model routers, fault injection |
+| `surfaces_draft.py` | my assignment of surfaces to leaves, and the ones I could not settle |
+| `clean_surfaces.py` | splits a surface pass into surfaces, patterns and notes |
+| `build_sort.py`, `build_surfaces.py`, `build_leafsurf.py`, `build_picker.py` | surface-elicitation instruments; see `catalogue/instruments.md` |
+| `generate.py` | builds eval cases from the codebook — label first, sentence second (§6) |
+| `build_review.py` | blind router-review app; answer key written where the app cannot read it |
+| `score_review.py` | scores a review against the generator, not the person |
+| `ad_pipeline.py` | audio description → typed timecoded event stream |
+| `fetch_ad.py` | pulls the public AD annotations, builds `local/events/` |
+| `catalogue.py` | which AD-annotated films stream on Netflix today |
+| `evalspec.py` | how each leaf's outcome gets checked, and what must be bound first |
+| `eval_harness.py` | prototype outcome-eval harness (structure only) |
 | `slim_traces.py` | normalises traces to readable fields |
 
 ## Two things to know before quoting a number

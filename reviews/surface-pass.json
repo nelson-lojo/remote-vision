@@ -1,0 +1,512 @@
+{
+ "tool": "leaf surfaces",
+ "key": "leaf-surfaces/v1",
+ "leaves": {
+  "don't mutate tv": {
+   "surfaces": [
+    "touching the settings",
+    "doing anything",
+    "stop setting",
+    "don't change",
+    "changing things"
+   ],
+   "added": [
+    "stop setting",
+    "don't change"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "shut up": {
+   "surfaces": [
+    "interrupting",
+    "saying anything",
+    "don't tell me",
+    "shut up"
+   ],
+   "added": [
+    "don't tell me",
+    "shut up"
+   ],
+   "seen": true,
+   "dropped": [
+    "talking",
+    "the noise you make"
+   ]
+  },
+  "embodiment/perception query": {
+   "surfaces": [
+    "whether you can hear me",
+    "whether you're watching",
+    "what's it like"
+   ],
+   "added": [
+    "are you able to",
+    "can you",
+    "what's it like"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "external mutation": {
+   "surfaces": [
+    "my lights",
+    "my blinds",
+    "my a/c",
+    "my phone"
+   ],
+   "added": [
+    "my lights",
+    "my blinds",
+    "my a/c"
+   ],
+   "seen": true,
+   "dropped": [
+    "the lights",
+    "the lamp",
+    "the overhead",
+    "the big light",
+    "the side light",
+    "the blinds",
+    "the curtains",
+    "the shades",
+    "the heating",
+    "the aircon",
+    "the fan",
+    "the temperature",
+    "the front door",
+    "the doorbell"
+   ]
+  },
+  "invitation to perception": {
+   "surfaces": [
+    "look at",
+    "can you see",
+    "watch this",
+    "look closely",
+    "did you catch"
+   ],
+   "added": [
+    "look at",
+    "can you see",
+    "watch this",
+    "look closely",
+    "did you catch"
+   ],
+   "seen": true,
+   "dropped": [
+    "whether you saw that",
+    "his face",
+    "the background"
+   ]
+  },
+  "rumi capabilities query": {
+   "surfaces": [
+    "what you're able to do",
+    "your features",
+    "are you able to",
+    "what you can do"
+   ],
+   "added": [
+    "are you able to"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "scheduled external mutation": {
+   "surfaces": [
+    "an hour (but this applies to all scheduling)"
+   ],
+   "added": [
+    "an hour (but this applies to all scheduling)"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "viewpoint query": {
+   "surfaces": [
+    "your opinion",
+    "what you reckon",
+    "(this seems like a good default for a hierarchical classifier rather than a straight shot. like if we know it's a *query* but it doesn't fall into the rest, this is a safe fallback)"
+   ],
+   "added": [
+    "(this seems like a good default for a hierarchical classifier rather than a straight shot. like if we know it's a *query* but it doesn't fall into the rest, this is a safe fallback)"
+   ],
+   "seen": true,
+   "dropped": [
+    "what you think"
+   ]
+  },
+  "adjust brightness (adjust device setting)": {
+   "surfaces": [
+    "the brightness",
+    "the display",
+    "the backlight",
+    "the contrast",
+    "my tv"
+   ],
+   "added": [
+    "my tv"
+   ],
+   "seen": true,
+   "dropped": [
+    "the screen"
+   ]
+  },
+  "adjust device setting": {
+   "surfaces": [
+    "the picture size",
+    "HDR",
+    "the colour",
+    "the aspect"
+   ],
+   "added": [],
+   "seen": true,
+   "dropped": [
+    "the audio track",
+    "the dub",
+    "the english track",
+    "the original language",
+    "the speed",
+    "the playback speed",
+    "the frame rate",
+    "the black bars",
+    "the zoom"
+   ]
+  },
+  "adjust volume": {
+   "surfaces": [
+    "the sound",
+    "the loudness",
+    "the levels",
+    "turn it up",
+    "turn it down",
+    "make it louder",
+    "make it quiter",
+    "volume",
+    "the volume"
+   ],
+   "added": [
+    "turn it up",
+    "turn it down",
+    "louder",
+    "quieter",
+    "make it louder",
+    "make it quiter",
+    "volume"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "subtitles setting (player state edit)": {
+   "surfaces": [
+    "the subs",
+    "the captions",
+    "the closed captions",
+    "the CC",
+    "the transcript",
+    "the subtitles"
+   ],
+   "added": [
+    "the transcript"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "content discovery": {
+   "surfaces": [
+    "the watchlist",
+    "my watchlist",
+    "where's x playing",
+    "what should we watch",
+    "what movie",
+    "my list"
+   ],
+   "added": [
+    "my watchlist",
+    "where's x playing",
+    "what should we watch",
+    "what movie"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "cross-device nav": {
+   "surfaces": [
+    "the Xbox",
+    "to cable",
+    "HDMI 2",
+    "my tablet",
+    "my _ speaker (kitchen, jbl, etc)"
+   ],
+   "added": [
+    "to cable",
+    "my tablet",
+    "my x speaker",
+    "my _ speaker (kitchen, jbl, etc)"
+   ],
+   "seen": true,
+   "dropped": [
+    "the console",
+    "the PlayStation",
+    "the cable box",
+    "the DVD player",
+    "the other input",
+    "the source",
+    "the TV itself",
+    "the bedroom TV",
+    "the tablet"
+   ]
+  },
+  "meta nav": {
+   "surfaces": [
+    "the info page",
+    "the about page",
+    "search",
+    "the search screen",
+    "the search bar",
+    "the main menu",
+    "the home screen",
+    "the episode list",
+    "the other episodes",
+    "the settings menu",
+    "the other app",
+    "the other streamer",
+    "Netflix",
+    "iPlayer",
+    "the app",
+    "hulu",
+    "hbo",
+    "disney plus",
+    "the subtitle settings"
+   ],
+   "added": [
+    "hulu",
+    "hbo",
+    "disney plus"
+   ],
+   "seen": true,
+   "dropped": [
+    "home",
+    "the season",
+    "settings",
+    "the audio settings"
+   ]
+  },
+  "scheduled player mutation": {
+   "surfaces": [
+    "auto-play",
+    "(inherit also all the player mutation surfaces)"
+   ],
+   "added": [
+    "auto-play",
+    "(inherit also all the player mutation surfaces)"
+   ],
+   "seen": true,
+   "dropped": [
+    "the auto-play",
+    "the next episode countdown"
+   ]
+  },
+  "scheduled player/meta nav": {
+   "surfaces": [
+    "queue up",
+    "the next one"
+   ],
+   "added": [
+    "queue up"
+   ],
+   "seen": true,
+   "dropped": [
+    "continue watching"
+   ]
+  },
+  "timeline nav": {
+   "surfaces": [
+    "the last bit",
+    "the beginning",
+    "the start",
+    "the previous scene",
+    "the next scene",
+    "that scene",
+    "the credits",
+    "the end credits",
+    "the intro",
+    "the opening",
+    "the title sequence",
+    "the bit you just skipped",
+    "the bit before",
+    "the part where",
+    "that one part where",
+    "to when"
+   ],
+   "added": [
+    "the bit before",
+    "the part where",
+    "that one part where",
+    "to when"
+   ],
+   "seen": true,
+   "dropped": [
+    "the timeline",
+    "the scrubber",
+    "this scene",
+    "chapter two",
+    "the ad break",
+    "the bit before the ads",
+    "the part where they meet"
+   ]
+  },
+  "actor identification": {
+   "surfaces": [
+    "who plays",
+    "the guy from",
+    "the actor",
+    "the actress",
+    "this actor"
+   ],
+   "added": [
+    "that actor",
+    "who plays",
+    "the guy from",
+    "this actor"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "film level factual query": {
+   "surfaces": [
+    "the director",
+    "the release date",
+    "the budget",
+    "the box office",
+    "the cast",
+    "the crew",
+    "the rating",
+    "the soundtrack",
+    "the reviews",
+    "this rated",
+    "the reviews",
+    "the year"
+   ],
+   "added": [
+    "the reviews"
+   ],
+   "seen": true,
+   "dropped": [
+    "the runtime",
+    "the certificate"
+   ]
+  },
+  "immediate factual query": {
+   "surfaces": [
+    "her",
+    "him",
+    "the guy who just spoke",
+    "{this|that} {guy|dude|man|lady|woman|girl|boy|kid}",
+    "the woman at the bar",
+    "the {guy|dude|man|...} that just",
+    "the one who just",
+    "the {guy|one|dude|man|...} in",
+    "this character ...",
+    "the <some property reference about the person in the story>",
+    "the man in the grey coat"
+   ],
+   "added": [
+    "this guy",
+    "this dude",
+    "this lady",
+    "this woman",
+    "{this|that} {guy|dude|man|lady|woman|girl|boy|kid}",
+    "the {guy|dude|man|...} that just",
+    "the one who just",
+    "the one in",
+    "the {guy|one|dude|man|...} in",
+    "this character ...",
+    "the <some property reference about the person in the story>"
+   ],
+   "seen": true,
+   "dropped": [
+    "that guy",
+    "the character",
+    "the one in the hat",
+    "the villain",
+    "the main guy",
+    "the one who died"
+   ]
+  },
+  "out-of-film factual query": {
+   "surfaces": [
+    "the real story behind it",
+    "his other films",
+    "her other films",
+    "where else I've seen her",
+    "the show she was in",
+    "where else have i seen",
+    "the book it's based on"
+   ],
+   "added": [
+    "where else have i seen"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "player info": {
+   "surfaces": [
+    "how far in we are",
+    "how much is left",
+    "the runtime left",
+    "the position",
+    "what language is this",
+    "the episode"
+   ],
+   "added": [
+    "what language is this"
+   ],
+   "seen": true,
+   "dropped": [
+    "where we are"
+   ]
+  },
+  "recap or explanation": {
+   "surfaces": [
+    "what just happened",
+    "what I missed",
+    "the part I missed",
+    "why she did that",
+    "explain that",
+    "can you explain",
+    "what did i miss",
+    "that to me"
+   ],
+   "added": [
+    "explain that",
+    "can you explain",
+    "what did i miss"
+   ],
+   "seen": true,
+   "dropped": []
+  },
+  "story factual query": {
+   "surfaces": [
+    "(you'll probably need the film content to build this ...)"
+   ],
+   "added": [
+    "(you'll probably need the film content to build this ...)"
+   ],
+   "seen": true,
+   "dropped": [
+    "the plot",
+    "the story",
+    "the story so far",
+    "the twist"
+   ]
+  }
+ },
+ "confusable": {
+  "the reviews": [
+   "film level factual query",
+   "film level factual query"
+  ]
+ }
+}

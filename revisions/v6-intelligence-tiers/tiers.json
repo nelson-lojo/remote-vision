@@ -1,0 +1,279 @@
+{
+ "meta": {
+  "version": 6,
+  "artifact": "intelligence-tiers",
+  "date": "2026-08-04",
+  "instrument": "coder assignment against the locked v5 codebook",
+  "note": "What class of model each goal needs to be satisfiable. Orthogonal to the taxonomy: a tier is a claim about implementation, not about satisfaction, so it cuts across the five categories rather than nesting inside them.",
+  "tiers": [
+   {
+    "name": "cloud cascade",
+    "rank": 0,
+    "hardware": "big LLMs, cascaded"
+   },
+   {
+    "name": "cloud realtime",
+    "rank": 1,
+    "hardware": "speech-to-speech models"
+   },
+   {
+    "name": "household",
+    "rank": 2,
+    "hardware": "consumer GPU"
+   },
+   {
+    "name": "mobile",
+    "rank": 3,
+    "hardware": "<8 Apple GPU cores"
+   },
+   {
+    "name": "fuzzy",
+    "rank": 4,
+    "hardware": "0/1/2 GPU cores"
+   },
+   {
+    "name": "rules",
+    "rank": 5,
+    "hardware": "CPU, no ML"
+   }
+  ],
+  "conventions": {
+   "tiers": "one entry = decided; two entries = see composite/undecided",
+   "composite": "true means both tiers are needed together, not either-or",
+   "undecided": "the coder marked it uncertain; needs a decision"
+  }
+ },
+ "leaves": [
+  {
+   "name": "don't mutate tv",
+   "category": "Avoid doing something",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "shut up",
+   "category": "Avoid doing something",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "embodiment/perception query",
+   "category": "Companion-ness",
+   "tiers": [
+    "cloud realtime"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "external mutation",
+   "category": "Companion-ness",
+   "tiers": [
+    "household"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "invitation to perception",
+   "category": "Companion-ness",
+   "tiers": [
+    "fuzzy",
+    "household"
+   ],
+   "composite": true,
+   "undecided": false
+  },
+  {
+   "name": "rumi capabilities query",
+   "category": "Companion-ness",
+   "tiers": [
+    "cloud realtime"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "scheduled external mutation",
+   "category": "Companion-ness",
+   "tiers": [
+    "household"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "viewpoint query",
+   "category": "Companion-ness",
+   "tiers": [
+    "cloud realtime"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "adjust brightness (adjust device setting)",
+   "category": "Mutate watching experience",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "adjust device setting",
+   "category": "Mutate watching experience",
+   "tiers": [
+    "mobile",
+    "household"
+   ],
+   "composite": false,
+   "undecided": true
+  },
+  {
+   "name": "adjust volume",
+   "category": "Mutate watching experience",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "subtitles setting (player state edit)",
+   "category": "Mutate watching experience",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "content discovery",
+   "category": "Navigation",
+   "tiers": [
+    "cloud realtime"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "cross-device nav",
+   "category": "Navigation",
+   "tiers": [
+    "household"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "meta nav",
+   "category": "Navigation",
+   "tiers": [
+    "fuzzy"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "scheduled player mutation",
+   "category": "Navigation",
+   "tiers": [
+    "mobile",
+    "household"
+   ],
+   "composite": false,
+   "undecided": true
+  },
+  {
+   "name": "scheduled player/meta nav",
+   "category": "Navigation",
+   "tiers": [
+    "mobile",
+    "household"
+   ],
+   "composite": false,
+   "undecided": true
+  },
+  {
+   "name": "timeline nav",
+   "category": "Navigation",
+   "tiers": [
+    "fuzzy",
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": true
+  },
+  {
+   "name": "actor identification",
+   "category": "Question while watching",
+   "tiers": [
+    "rules"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "film level factual query",
+   "category": "Question while watching",
+   "tiers": [
+    "mobile",
+    "household"
+   ],
+   "composite": false,
+   "undecided": true
+  },
+  {
+   "name": "immediate factual query",
+   "category": "Question while watching",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "out-of-film factual query",
+   "category": "Question while watching",
+   "tiers": [
+    "household"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "player info",
+   "category": "Question while watching",
+   "tiers": [
+    "mobile"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "recap or explanation",
+   "category": "Question while watching",
+   "tiers": [
+    "household"
+   ],
+   "composite": false,
+   "undecided": false
+  },
+  {
+   "name": "story factual query",
+   "category": "Question while watching",
+   "tiers": [
+    "household"
+   ],
+   "composite": false,
+   "undecided": false
+  }
+ ]
+}
